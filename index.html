@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SparkShine Auto Detailing - Home</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Poppins:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error": "#ba1a1a",
+                        "on-primary-fixed": "#001b3e",
+                        "on-primary-fixed-variant": "#24477a",
+                        "error-container": "#ffdad6",
+                        "primary-fixed-dim": "#aac7ff",
+                        "surface-container-high": "#e8e5ff",
+                        "on-primary-container": "#8cace5",
+                        "outline-variant": "#c3c6d1",
+                        "on-surface-variant": "#43474f",
+                        "on-surface": "#1a1a2e",
+                        "secondary-fixed": "#88f3ff",
+                        "inverse-primary": "#aac7ff",
+                        "tertiary-fixed-dim": "#ffb786",
+                        "secondary": "#006971",
+                        "on-tertiary-fixed": "#311300",
+                        "surface": "#fcf8ff",
+                        "inverse-surface": "#2f2e43",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-bright": "#fcf8ff",
+                        "primary-container": "#1b3f72",
+                        "tertiary-container": "#673000",
+                        "secondary-fixed-dim": "#3ed9e9",
+                        "surface-container-low": "#f5f2ff",
+                        "surface-container-highest": "#e2e0fc",
+                        "background": "#fcf8ff",
+                        "on-secondary": "#ffffff",
+                        "surface-tint": "#3e5f93",
+                        "on-secondary-fixed-variant": "#004f56",
+                        "primary": "#002957",
+                        "tertiary-fixed": "#ffdcc6",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed": "#001f23",
+                        "on-background": "#1a1a2e",
+                        "inverse-on-surface": "#f2efff",
+                        "surface-container": "#efecff",
+                        "secondary-container": "#5aedfd",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#dad7f3",
+                        "on-tertiary": "#ffffff",
+                        "surface-variant": "#e2e0fc",
+                        "primary-fixed": "#d6e3ff",
+                        "outline": "#747780",
+                        "on-error": "#ffffff",
+                        "tertiary": "#461f00",
+                        "on-tertiary-fixed-variant": "#723600",
+                        "on-secondary-container": "#006a72",
+                        "on-tertiary-container": "#ff8d31"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-md": "16px",
+                        "section-mobile": "48px",
+                        "margin-mobile": "20px",
+                        "stack-lg": "32px",
+                        "stack-sm": "8px",
+                        "gutter": "24px",
+                        "section-desktop": "96px",
+                        "margin-desktop": "64px"
+                    },
+                    "fontFamily": {
+                        "display-lg-mobile": ["Poppins"],
+                        "display-lg": ["Poppins"],
+                        "headline-md": ["Poppins"],
+                        "headline-lg": ["Poppins"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "display-lg-mobile": ["36px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "display-lg": ["56px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "1.4", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .dark .glass-panel {
+            background: rgba(26, 26, 46, 0.7);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .stagger-1 { transition-delay: 100ms; }
+        .stagger-2 { transition-delay: 200ms; }
+        .stagger-3 { transition-delay: 300ms; }
+    </style>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col dark:bg-on-background dark:text-background">
+<!-- Navigation -->
+<nav class="bg-surface/80 dark:bg-inverse-surface/80 dark:bg-on-background/80 backdrop-blur-xl fixed top-0 w-full z-50 shadow-sm border-b border-white/10 flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-screen-2xl mx-auto">
+<div class="font-display-lg text-headline-md tracking-tight text-primary dark:text-primary-fixed">SparkShine</div>
+<div class="hidden xl:flex gap-gutter">
+<a class="text-secondary font-bold border-b-2 border-secondary pb-1 hover:text-secondary transition-colors font-label-md text-label-md cursor-pointer hover:scale-105 active:scale-95 duration-200" href="index.html">Home</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors font-label-md text-label-md cursor-pointer hover:scale-105 active:scale-95 duration-200" href="home2.html">Home 2</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors font-label-md text-label-md cursor-pointer hover:scale-105 active:scale-95 duration-200" href="services.html">Services</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors font-label-md text-label-md cursor-pointer hover:scale-105 active:scale-95 duration-200" href="gallery.html">Gallery</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors font-label-md text-label-md cursor-pointer hover:scale-105 active:scale-95 duration-200" href="blog.html">Blog</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors font-label-md text-label-md cursor-pointer hover:scale-105 active:scale-95 duration-200" href="appointment.html">Booking</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors font-label-md text-label-md cursor-pointer hover:scale-105 active:scale-95 duration-200" href="contact.html">Contact</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="hidden sm:block bg-secondary text-on-secondary px-4 py-2 rounded font-label-md text-label-md hover:scale-105 transition-transform duration-200 shadow-[0_0_15px_rgba(0,105,113,0.3)]">Book Detail</button>
+<span class="hidden xl:block material-symbols-outlined cursor-pointer text-primary dark:text-primary-fixed hover:text-secondary transition-colors" data-icon="light_mode">light_mode</span>
+<span class="hidden xl:block material-symbols-outlined cursor-pointer text-primary dark:text-primary-fixed hover:text-secondary transition-colors ml-2" data-action="toggle_rtl" title="Toggle RTL">translate</span>
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed text-[28px] xl:hidden cursor-pointer ml-2" onclick="document.getElementById('mobileNav').classList.toggle('translate-x-full')">menu</span>
+</div>
+</nav>
+<!-- SideNavBar (Mobile Off-canvas) -->
+<div class="xl:hidden fixed right-0 top-0 h-full w-64 z-[60] bg-surface dark:bg-on-background shadow-xl border-l border-white/10 flex flex-col py-stack-md px-margin-mobile transition-transform duration-300 translate-x-full" id="mobileNav">
+<div class="flex justify-between items-center mb-stack-lg">
+<div>
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed">SparkShine</div>
+<div class="font-label-md text-on-surface-variant dark:text-surface-variant text-sm">Premium Auto Detailing</div>
+</div>
+<span class="material-symbols-outlined text-on-surface dark:text-surface cursor-pointer" onclick="document.getElementById('mobileNav').classList.add('translate-x-full')">close</span>
+</div>
+<div class="flex flex-col gap-2 flex-grow">
+<a class="flex items-center gap-4 bg-secondary-container dark:bg-secondary text-on-secondary-container dark:text-on-secondary rounded-lg px-4 py-3 transition-all duration-200 ease-in-out" href="index.html">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-md">Home</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant dark:text-surface-variant px-4 py-3 hover:bg-surface-container-high dark:bg-inverse-surface dark:hover:bg-primary-container transition-colors duration-200 ease-in-out" href="services.html">
+<span class="material-symbols-outlined">settings_suggest</span>
+<span class="font-label-md">Services</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant dark:text-surface-variant px-4 py-3 hover:bg-surface-container-high dark:bg-inverse-surface dark:hover:bg-primary-container transition-colors duration-200 ease-in-out" href="gallery.html">
+<span class="material-symbols-outlined">auto_awesome</span>
+<span class="font-label-md">Gallery</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant dark:text-surface-variant px-4 py-3 hover:bg-surface-container-high dark:bg-inverse-surface dark:hover:bg-primary-container transition-colors duration-200 ease-in-out" href="blog.html">
+<span class="material-symbols-outlined">edit_note</span>
+<span class="font-label-md">Blog</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant dark:text-surface-variant px-4 py-3 hover:bg-surface-container-high dark:bg-inverse-surface dark:hover:bg-primary-container transition-colors duration-200 ease-in-out" href="appointment.html">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="font-label-md">Booking</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant dark:text-surface-variant px-4 py-3 hover:bg-surface-container-high dark:bg-inverse-surface dark:hover:bg-primary-container transition-colors duration-200 ease-in-out" href="contact.html">
+<span class="material-symbols-outlined">contact_support</span>
+<span class="font-label-md">Contact</span>
+</a>
+</div>
+<button onclick="window.location.href='appointment.html'" class="w-full bg-secondary text-on-secondary py-3 rounded-lg font-label-md mt-auto shadow-md">Book Now</button>
+<div class="flex justify-around mt-stack-md pt-stack-md border-t border-outline-variant/20">
+<a class="flex flex-col items-center text-on-surface-variant dark:text-surface-variant cursor-pointer" data-icon="light_mode">
+<span class="material-symbols-outlined">light_mode</span>
+<span class="text-xs mt-1">Theme</span>
+</a>
+<a class="flex flex-col items-center text-on-surface-variant dark:text-surface-variant cursor-pointer" data-action="toggle_rtl" title="Toggle RTL">
+<span class="material-symbols-outlined">translate</span>
+<span class="text-xs mt-1">Lang</span>
+</a>
+<a class="flex flex-col items-center text-on-surface-variant dark:text-surface-variant" href="signup.html">
+<span class="material-symbols-outlined">login</span>
+<span class="text-xs mt-1">Login</span>
+</a>
+<a class="flex flex-col items-center text-on-surface-variant dark:text-surface-variant" href="register.html">
+<span class="material-symbols-outlined">person_add</span>
+<span class="text-xs mt-1">Sign Up</span>
+</a>
+</div>
+</div>
+<!-- Hero Section -->
+<section data-aos="fade-up" class="relative min-h-[90vh] flex items-center justify-center pt-24 overflow-hidden">
+<!-- STITCH_SHADER_START:ANIMATION_33 class="absolute inset-0 w-full h-full -z-10" -->
+<div class="absolute inset-0 w-full h-full -z-10" style="display:block;">
+<canvas id="shader-canvas-ANIMATION_33" style="display:block;width:100%;height:100%"></canvas>
+<script>
+(function() {
+  const canvas = document.getElementById('shader-canvas-ANIMATION_33');
+
+  // Sync the WebGL drawing-buffer size with the CSS-driven layout size.
+  // This fires on initial layout and whenever the element is resized.
+  function syncSize() {
+    const w = canvas.clientWidth  || 1280;
+    const h = canvas.clientHeight || 720;
+    if (canvas.width !== w || canvas.height !== h) {
+      canvas.width  = w;
+      canvas.height = h;
+    }
+  }
+  if (typeof ResizeObserver !== 'undefined') {
+    new ResizeObserver(syncSize).observe(canvas);
+  }
+  syncSize();
+
+  const gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
+  if (!gl) return;
+  const vs = `attribute vec2 a_position;
+varying vec2 v_texCoord;
+void main() {
+  v_texCoord = a_position * 0.5 + 0.5;
+  gl_Position = vec4(a_position, 0.0, 1.0);
+}`;
+  const fs = `precision highp float;
+varying vec2 v_texCoord;
+uniform float u_time;
+uniform vec2 u_resolution;
+
+void main() {
+    vec2 uv = v_texCoord;
+    
+    // Create a slow, flowing liquid metal / deep blue paint effect
+    float time = u_time * 0.2;
+    
+    vec3 color1 = vec3(0.066, 0.153, 0.298); // #1B3F72 Deep Sapphire Blue
+    vec3 color2 = vec3(0.0, 0.76, 0.82);    // #00C2D1 Electric Aqua
+    vec3 color3 = vec3(0.02, 0.05, 0.1);     // Darker navy
+    
+    float noise = sin(uv.x * 3.0 + time) * cos(uv.y * 2.0 - time * 0.8);
+    noise += sin(uv.y * 4.0 + time * 1.2) * cos(uv.x * 3.5 + time * 0.5);
+    noise = noise * 0.5 + 0.5;
+    
+    vec3 finalColor = mix(color1, color2, noise * 0.4);
+    finalColor = mix(finalColor, color3, pow(1.0 - noise, 3.0) * 0.6);
+    
+    // Add a subtle metallic sheen/reflection highlight
+    float sheen = pow(max(0.0, sin(uv.x * 10.0 + uv.y * 5.0 + time * 2.0)), 20.0) * 0.15;
+    finalColor += sheen;
+    
+    gl_FragColor = vec4(finalColor, 1.0);
+}`;
+  function cs(type, src) {
+    const s = gl.createShader(type);
+    gl.shaderSource(s, src);
+    gl.compileShader(s);
+    return s;
+  }
+  const prog = gl.createProgram();
+  gl.attachShader(prog, cs(gl.VERTEX_SHADER, vs));
+  gl.attachShader(prog, cs(gl.FRAGMENT_SHADER, fs));
+  gl.linkProgram(prog);
+  gl.useProgram(prog);
+  const buf = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, 1,1]), gl.STATIC_DRAW);
+  const pos = gl.getAttribLocation(prog, 'a_position');
+  gl.enableVertexAttribArray(pos);
+  gl.vertexAttribPointer(pos, 2, gl.FLOAT, false, 0, 0);
+  const uTime = gl.getUniformLocation(prog, 'u_time');
+  const uRes = gl.getUniformLocation(prog, 'u_resolution');
+  const uMouse = gl.getUniformLocation(prog, 'u_mouse');
+
+  // u_mouse is in pixel coordinates matching u_resolution (ShaderToy convention).
+  // Shaders that need normalized coords should use: u_mouse / u_resolution.
+  let mouse = { x: canvas.width / 2, y: canvas.height / 2 };
+  window.addEventListener('mousemove', (event) => {
+    const rect = canvas.getBoundingClientRect();
+    if (rect.width && rect.height) {
+      const nx = (event.clientX - rect.left) / rect.width;
+      const ny = 1.0 - (event.clientY - rect.top) / rect.height;
+      mouse.x = nx * canvas.width;
+      mouse.y = ny * canvas.height;
+    }
+  });
+
+  function render(t) {
+    if (typeof ResizeObserver === 'undefined') syncSize();
+    gl.viewport(0, 0, canvas.width, canvas.height);
+    if (uTime) gl.uniform1f(uTime, t * 0.001);
+    if (uRes) gl.uniform2f(uRes, canvas.width, canvas.height);
+    if (uMouse) gl.uniform2f(uMouse, mouse.x, mouse.y);
+    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    requestAnimationFrame(render);
+  }
+  render(0);
+})();
+</script>
+</div>
+<!-- STITCH_SHADER_END:ANIMATION_33 -->
+<div class="relative z-10 text-center max-w-4xl px-margin-mobile md:px-margin-desktop glass-panel p-stack-lg rounded-xl reveal active">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary dark:text-primary-fixed mb-stack-sm">Redefining Automotive Perfection</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant dark:text-surface-variant mb-stack-lg max-w-2xl mx-auto">Experience the pinnacle of car care with our master-grade detailing, ceramic protection, and restoration services.</p>
+<div class="flex flex-col sm:flex-row justify-center gap-stack-md">
+<button class="bg-secondary text-on-secondary px-8 py-3 rounded-lg font-label-md text-label-md hover:scale-[1.02] transition-transform duration-300 shadow-[0_0_20px_rgba(0,105,113,0.4)]">View Packages</button>
+<button class="border-2 border-primary text-primary dark:text-primary-fixed px-8 py-3 rounded-lg font-label-md text-label-md hover:bg-primary/5 transition-colors duration-300">Book Appointment</button>
+</div>
+</div>
+</section>
+<!-- The SparkShine Standard -->
+<section data-aos="fade-up" class="py-section-mobile md:py-section-desktop px-margin-mobile md:px-margin-desktop bg-surface-container-lowest dark:bg-inverse-surface dark:bg-inverse-surface max-w-screen-2xl mx-auto w-full">
+<div class="text-center mb-stack-lg reveal">
+<h2 class="font-headline-lg text-headline-lg text-primary dark:text-primary-fixed">The SparkShine Standard</h2>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant mt-stack-sm">Precision in every detail.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Card 1 -->
+<div class="bg-surface dark:bg-on-background p-stack-lg rounded-xl border border-surface-variant dark:border-white/10 shadow-[0_10px_30px_rgba(27,63,114,0.05)] hover:-translate-y-2 transition-transform duration-300 reveal stagger-1">
+<span class="material-symbols-outlined text-4xl text-secondary mb-stack-sm" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<h3 class="font-headline-md text-headline-md text-primary dark:text-primary-fixed mb-stack-sm">Precision Polishing</h3>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant">Restoring clarity and depth to your clear coat, removing imperfections for a flawless finish.</p>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface dark:bg-on-background p-stack-lg rounded-xl border border-surface-variant dark:border-white/10 shadow-[0_10px_30px_rgba(27,63,114,0.05)] hover:-translate-y-2 transition-transform duration-300 reveal stagger-2">
+<span class="material-symbols-outlined text-4xl text-secondary mb-stack-sm" style="font-variation-settings: 'FILL' 1;">shield</span>
+<h3 class="font-headline-md text-headline-md text-primary dark:text-primary-fixed mb-stack-sm">Ceramic Shield</h3>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant">Advanced nanoceramic coatings providing years of durable protection and extreme gloss.</p>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface dark:bg-on-background p-stack-lg rounded-xl border border-surface-variant dark:border-white/10 shadow-[0_10px_30px_rgba(27,63,114,0.05)] hover:-translate-y-2 transition-transform duration-300 reveal stagger-3">
+<span class="material-symbols-outlined text-4xl text-secondary mb-stack-sm" style="font-variation-settings: 'FILL' 1;">chair</span>
+<h3 class="font-headline-md text-headline-md text-primary dark:text-primary-fixed mb-stack-sm">Interior Mastery</h3>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant">Deep cleaning, conditioning, and protection for all interior surfaces, restoring a factory-fresh feel.</p>
+</div>
+</div>
+</section>
+<!-- Unrivaled Results -->
+<section data-aos="fade-up" class="relative h-[60vh] md:h-[80vh] w-full overflow-hidden reveal">
+<div class="absolute inset-0 bg-primary/20 z-10"></div>
+<img alt="Detailing Studio" class="absolute inset-0 w-full h-full object-cover object-center fixed-bg" data-alt="A high-end, modern auto detailing studio. The space is impeccably clean with bright, diffused white LED lighting arranged in geometric patterns overhead. A pristine, glossy deep blue sports car sits in the center, reflecting the lights perfectly. The environment feels clinical yet luxurious, emphasizing precision and premium service. The color palette is dominated by cool whites, greys, and the vibrant blue of the vehicle." src="https://lh3.googleusercontent.com/aida/AP1WRLs82VBFlYiMdnfrLlunmWYd7RGUMPVZrHKTsNB6qORun7nPQYgp8hY9b49L0-bke5hDufy2QEOuFrogSWHlcqrvNs64KDSyDkfFFD3xvHGqjS3i15fjaQ8xaQ4HmXEYDbXcITJtNJN7egNEOvc-qrzQspN5oN7Ssv3xHol59oIbnGgzd13zMFDOb6XTRkXdXoX-6vYaumhMaK3KfhsH3nTOnN8fLFIV-yOaX9SuKy2VPVA_UtT0i6NK3g" style="transform: scale(1.1);"/>
+<div class="relative z-20 h-full flex items-center justify-center">
+<h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary dark:text-primary-fixed text-center glass-panel px-stack-lg py-stack-md rounded-xl backdrop-blur-md">Unrivaled Results</h2>
+</div>
+</section>
+<!-- The Science of Shine -->
+<section data-aos="fade-up" class="py-section-mobile md:py-section-desktop px-margin-mobile md:px-margin-desktop bg-surface dark:bg-on-background max-w-screen-2xl mx-auto w-full">
+<div class="flex flex-col lg:flex-row gap-margin-desktop items-center">
+<div class="w-full lg:w-1/2 reveal flex flex-col items-center text-center lg:items-start lg:text-left">
+<h2 class="font-headline-lg text-headline-lg text-primary dark:text-primary-fixed mb-stack-md">The Science of Shine</h2>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant mb-stack-sm">Paint correction is more than just buffing; it's a meticulous process of leveling the clear coat to remove scratches, swirl marks, and oxidation.</p>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant mb-stack-lg">Our technicians use advanced lighting, compounding techniques, and premium polishers to reveal the true potential of your vehicle's paintwork before sealing it with long-lasting protection.</p>
+<ul class="space-y-2 inline-block text-left">
+<li class="flex items-center gap-2 font-body-md text-body-md text-primary dark:text-primary-fixed"><span class="material-symbols-outlined text-secondary">check_circle</span> Multi-stage compounding</li>
+<li class="flex items-center gap-2 font-body-md text-body-md text-primary dark:text-primary-fixed"><span class="material-symbols-outlined text-secondary">check_circle</span> Micro-marring removal</li>
+<li class="flex items-center gap-2 font-body-md text-body-md text-primary dark:text-primary-fixed"><span class="material-symbols-outlined text-secondary">check_circle</span> High-gloss jeweling</li>
+</ul>
+</div>
+<div class="w-full lg:w-1/2 reveal">
+<img alt="Paint Correction Process" class="rounded-xl shadow-lg w-full h-auto object-cover" data-alt="Close up shot of a detailing professional meticulously polishing the hood of a sleek, dark-colored luxury car. The reflection on the paint is mirror-like, showing the bright, structured lighting of the studio. The technician is wearing dark professional attire and using a high-end dual-action polisher. The focus is on the extreme gloss and flawless finish of the corrected paint surface." src="https://lh3.googleusercontent.com/aida/AP1WRLuFOG8pI3kLYTAj8hzU5ZQ2o6nCHSd49pBU4XwoODRRHH9Gtsvapz21tjVaQ2mVEQ2xsPXG2K5DcvZwzEDTX2pcUVcxrx8b3yrsGQR-uAkNL8tqx3a7sHZ4IohokmVs0ZNYJJnbg6-mN1km_rtE4w_FQmuqikn0-BIWNA-v4z-PeU1AajsM9RVaDkp_Lr3AIpYHVT9OCj0DGMZ7r44iwzj7C-87Qbjk1W6EG6Pqfs4eN1IlkdXddeBmlw"/>
+</div>
+</div>
+</section>
+<!-- Trust Indicators -->
+<section data-aos="fade-up" class="py-section-mobile md:py-section-desktop bg-surface-container-low dark:bg-inverse-surface dark:bg-inverse-surface px-margin-mobile md:px-margin-desktop">
+<div class="max-w-screen-2xl mx-auto">
+<div class="flex flex-wrap justify-center gap-margin-desktop mb-section-mobile reveal">
+<div class="text-center">
+<div class="font-display-lg text-headline-lg text-secondary">10k+</div>
+<div class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant mt-2">Vehicles Detailed</div>
+</div>
+<div class="text-center">
+<div class="font-display-lg text-headline-lg text-secondary">15+</div>
+<div class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant mt-2">Years Experience</div>
+</div>
+<div class="text-center">
+<div class="font-display-lg text-headline-lg text-secondary">5.0</div>
+<div class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant mt-2">Star Average Rating</div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter reveal stagger-1">
+<div class="bg-surface dark:bg-on-background p-stack-lg rounded-xl border border-surface-variant dark:border-white/10">
+<div class="flex items-center gap-2 mb-4 text-secondary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant italic mb-4">"Absolutely incredible attention to detail. My Porsche looks better than the day it left the showroom. The ceramic coating is flawless."</p>
+<p class="font-label-md text-label-md text-primary dark:text-primary-fixed">- Michael T.</p>
+</div>
+<div class="bg-surface dark:bg-on-background p-stack-lg rounded-xl border border-surface-variant dark:border-white/10">
+<div class="flex items-center gap-2 mb-4 text-secondary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant italic mb-4">"Professional, meticulous, and worth every penny. The interior restoration brought my classic back to life."</p>
+<p class="font-label-md text-label-md text-primary dark:text-primary-fixed">- Sarah J.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section data-aos="fade-up" class="relative py-section-desktop px-margin-mobile md:px-margin-desktop text-center overflow-hidden reveal">
+<div class="absolute inset-0 bg-primary/80 z-10 mix-blend-multiply"></div>
+<div class="absolute inset-0 w-full h-full bg-cover bg-center z-0" data-alt="A stunning, dramatically lit wide shot of a pristine sports car in a dark studio setting. The car's metallic paint is reflecting single source, sharp strip lighting, emphasizing its sleek curves and perfect finish. The atmosphere is moody, luxurious, and highly professional, suggesting high-end automotive care." style="background-image: url('https://lh3.googleusercontent.com/aida/AP1WRLvXq318RfqZc4hVb3F7Z8N3zLj6DU1SNlySOY1IEkPe3mp9w9rgk27wyDlUhIfiHGpSGqU_MhPYPm0qEqulfAyi_QP5QTnV-CxT3TN4SorKJDn0zBscCKbW-xGCtTk4DL5990lwK0o7aqWBfulNtWiAsSB43ctM24qpss_RTlpyLYcH2yLPhIatibQJOFK3Y8IIIiGtVieR_plMY1uTSJ5IvZX6jikHE9EIkZu3txcyBmk38bOrzW1k330')"></div>
+<div class="relative z-20 max-w-2xl mx-auto glass-panel p-stack-lg rounded-xl">
+<h2 class="font-headline-lg text-headline-lg text-primary dark:text-primary-fixed mb-stack-sm">Give Your Vehicle the Spark It Deserves</h2>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant mb-stack-lg">Book your premium detailing session today.</p>
+<button class="bg-secondary text-on-secondary px-8 py-3 rounded-lg font-label-md text-label-md hover:scale-[1.02] transition-transform duration-300 shadow-[0_0_20px_rgba(0,105,113,0.6)]">Schedule Now</button>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full bg-primary text-on-primary font-body-md pt-section-desktop pb-stack-lg px-margin-desktop border-t border-white/10 mt-auto relative overflow-hidden">
+    <!-- Background accents -->
+    <div class="absolute top-0 left-1/4 w-96 h-96 bg-secondary/10 rounded-full blur-[100px] pointer-events-none"></div>
+    <div class="absolute bottom-0 right-1/4 w-96 h-96 bg-secondary-container/10 rounded-full blur-[100px] pointer-events-none"></div>
+
+    <div class="max-w-screen-2xl mx-auto relative z-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter mb-section-mobile">
+        <!-- Brand -->
+        <div class="flex flex-col gap-4">
+            <div class="flex items-center gap-3">
+                <div class="w-12 h-12 bg-secondary rounded-xl flex items-center justify-center shadow-lg">
+                    <span class="material-symbols-outlined text-on-secondary text-2xl">directions_car</span>
+                </div>
+                <div class="font-headline-lg text-white">SparkShine</div>
+            </div>
+            <p class="text-on-primary/80 font-body-md leading-relaxed mt-2">
+                Elevating automotive perfection through meticulous detailing, advanced paint correction, and premium ceramic coatings.
+            </p>
+            <div class="flex gap-4 mt-2">
+                <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary hover:text-on-secondary transition-colors text-white">
+                    <span class="material-symbols-outlined text-[20px]">photo_camera</span>
+                </a>
+                <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary hover:text-on-secondary transition-colors text-white">
+                    <span class="material-symbols-outlined text-[20px]">play_arrow</span>
+                </a>
+                <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary hover:text-on-secondary transition-colors text-white">
+                    <span class="material-symbols-outlined text-[20px]">chat</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="flex flex-col gap-4 lg:ml-8">
+            <h3 class="font-headline-md text-secondary-fixed text-lg">Quick Links</h3>
+            <ul class="flex flex-col gap-3">
+                <li><a href="index.html" class="text-on-primary/80 hover:text-secondary-fixed hover:translate-x-1 inline-block transition-all">Home</a></li>
+                <li><a href="services.html" class="text-on-primary/80 hover:text-secondary-fixed hover:translate-x-1 inline-block transition-all">Our Services</a></li>
+                <li><a href="gallery.html" class="text-on-primary/80 hover:text-secondary-fixed hover:translate-x-1 inline-block transition-all">Gallery & Work</a></li>
+                <li><a href="blog.html" class="text-on-primary/80 hover:text-secondary-fixed hover:translate-x-1 inline-block transition-all">Detailing Blog</a></li>
+                <li><a href="contact.html" class="text-on-primary/80 hover:text-secondary-fixed hover:translate-x-1 inline-block transition-all">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <!-- Services -->
+        <div class="flex flex-col gap-4">
+            <h3 class="font-headline-md text-secondary-fixed text-lg">Our Services</h3>
+            <ul class="flex flex-col gap-3">
+                <li><a href="services.html" class="text-on-primary/80 hover:text-secondary-fixed hover:translate-x-1 inline-block transition-all">Paint Correction</a></li>
+                <li><a href="services.html" class="text-on-primary/80 hover:text-secondary-fixed hover:translate-x-1 inline-block transition-all">Ceramic Coating</a></li>
+                <li><a href="services.html" class="text-on-primary/80 hover:text-secondary-fixed hover:translate-x-1 inline-block transition-all">Interior Restoration</a></li>
+                <li><a href="services.html" class="text-on-primary/80 hover:text-secondary-fixed hover:translate-x-1 inline-block transition-all">Engine Bay Detailing</a></li>
+                <li><a href="services.html" class="text-on-primary/80 hover:text-secondary-fixed hover:translate-x-1 inline-block transition-all">Headlight Restoration</a></li>
+            </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="flex flex-col gap-4">
+            <h3 class="font-headline-md text-secondary-fixed text-lg">Contact Us</h3>
+            <ul class="flex flex-col gap-4">
+                <li class="flex items-start gap-3">
+                    <span class="material-symbols-outlined text-secondary-fixed mt-1">location_on</span>
+                    <span class="text-on-primary/80">123 Premium Wash Drive<br>Beverly Hills, CA 90210</span>
+                </li>
+                <li class="flex items-center gap-3">
+                    <span class="material-symbols-outlined text-secondary-fixed">phone</span>
+                    <span class="text-on-primary/80">(555) 123-4567</span>
+                </li>
+                <li class="flex items-center gap-3">
+                    <span class="material-symbols-outlined text-secondary-fixed">mail</span>
+                    <span class="text-on-primary/80">hello@sparkshine.com</span>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="max-w-screen-2xl mx-auto pt-stack-lg border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 relative z-10">
+        <div class="text-on-primary/60 text-sm">
+            © 2024 SparkShine Professional Detailing. All rights reserved.
+        </div>
+        <div class="flex flex-wrap justify-center gap-6">
+            <a href="#" class="text-on-primary/60 hover:text-white text-sm transition-colors">Privacy Policy</a>
+            <a href="#" class="text-on-primary/60 hover:text-white text-sm transition-colors">Terms of Service</a>
+            <a href="#" class="text-on-primary/60 hover:text-white text-sm transition-colors">Sitemap</a>
+        </div>
+    </div>
+</footer>
+<script>
+        // Scroll Reveal Logic
+        document.addEventListener('DOMContentLoaded', () => {
+            const reveals = document.querySelectorAll('.reveal');
+
+            const revealOnScroll = () => {
+                const windowHeight = window.innerHeight;
+                const elementVisible = 150;
+
+                reveals.forEach((reveal) => {
+                    const elementTop = reveal.getBoundingClientRect().top;
+                    if (elementTop < windowHeight - elementVisible) {
+                        reveal.classList.add('active');
+                    }
+                });
+            };
+
+            window.addEventListener('scroll', revealOnScroll);
+            revealOnScroll(); // Trigger on load
+            
+            // Simple parallax effect
+            window.addEventListener('scroll', () => {
+                const parallaxImages = document.querySelectorAll('.fixed-bg');
+                parallaxImages.forEach(img => {
+                    const rect = img.parentElement.getBoundingClientRect();
+                    const windowHeight = window.innerHeight;
+                    if (rect.top <= windowHeight && rect.bottom >= 0) {
+                        const offset = (rect.top - windowHeight / 2) * -0.2;
+                        img.style.transform = `translateY(${offset}px) scale(1.2)`;
+                    }
+                });
+            });
+        });
+    </script>
+<script>
+    const themeToggleBtns = document.querySelectorAll('[data-icon="light_mode"]');
+    const html = document.documentElement;
+    if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        html.classList.add('dark');
+    } else {
+        html.classList.remove('dark');
+    }
+
+    themeToggleBtns.forEach(btn => {
+        btn.addEventListener('click', function() {
+            html.classList.toggle('dark');
+            if (html.classList.contains('dark')) {
+                localStorage.theme = 'dark';
+            } else {
+                localStorage.theme = 'light';
+            }
+        });
+    });
+</script>
+<script>
+    const rtlToggleBtns = document.querySelectorAll('[data-action="toggle_rtl"]');
+    if (localStorage.rtl === 'true') {
+        document.documentElement.dir = 'rtl';
+    } else {
+        document.documentElement.dir = 'ltr';
+    }
+
+    rtlToggleBtns.forEach(btn => {
+        btn.addEventListener('click', function() {
+            if (document.documentElement.dir === 'rtl') {
+                document.documentElement.dir = 'ltr';
+                localStorage.rtl = 'false';
+            } else {
+                document.documentElement.dir = 'rtl';
+                localStorage.rtl = 'true';
+            }
+        });
+    });
+</script>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 800,
+    once: true,
+  });
+</script>
+</body></html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SparkShine Auto Detailing</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Poppins:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "secondary-fixed": "#88f3ff",
+                      "surface-dim": "#dad7f3",
+                      "on-background": "#1a1a2e",
+                      "on-tertiary-fixed-variant": "#723600",
+                      "secondary": "#006971",
+                      "tertiary": "#461f00",
+                      "surface-variant": "#e2e0fc",
+                      "surface-tint": "#3e5f93",
+                      "outline-variant": "#c3c6d1",
+                      "primary-fixed": "#d6e3ff",
+                      "on-tertiary-container": "#ff8d31",
+                      "surface-container-lowest": "#ffffff",
+                      "tertiary-fixed-dim": "#ffb786",
+                      "on-tertiary-fixed": "#311300",
+                      "surface-bright": "#fcf8ff",
+                      "tertiary-container": "#673000",
+                      "surface": "#fcf8ff",
+                      "surface-container-highest": "#e2e0fc",
+                      "tertiary-fixed": "#ffdcc6",
+                      "inverse-primary": "#aac7ff",
+                      "surface-container-high": "#e8e5ff",
+                      "on-secondary": "#ffffff",
+                      "on-error-container": "#93000a",
+                      "inverse-on-surface": "#f2efff",
+                      "on-surface-variant": "#43474f",
+                      "error-container": "#ffdad6",
+                      "surface-container": "#efecff",
+                      "on-surface": "#1a1a2e",
+                      "on-secondary-container": "#006a72",
+                      "secondary-fixed-dim": "#3ed9e9",
+                      "outline": "#747780",
+                      "error": "#ba1a1a",
+                      "primary-container": "#1b3f72",
+                      "on-primary-fixed": "#001b3e",
+                      "inverse-surface": "#2f2e43",
+                      "secondary-container": "#5aedfd",
+                      "on-secondary-fixed": "#001f23",
+                      "on-secondary-fixed-variant": "#004f56",
+                      "background": "#fcf8ff",
+                      "on-primary": "#ffffff",
+                      "surface-container-low": "#f5f2ff",
+                      "on-primary-fixed-variant": "#24477a",
+                      "on-tertiary": "#ffffff",
+                      "on-error": "#ffffff",
+                      "primary-fixed-dim": "#aac7ff",
+                      "on-primary-container": "#8cace5",
+                      "primary": "#002957"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "section-mobile": "48px",
+                      "stack-lg": "32px",
+                      "stack-md": "16px",
+                      "gutter": "24px",
+                      "margin-mobile": "20px",
+                      "margin-desktop": "64px",
+                      "section-desktop": "96px",
+                      "stack-sm": "8px"
+              },
+              "fontFamily": {
+                      "body-lg": ["Inter"],
+                      "body-md": ["Inter"],
+                      "label-md": ["Inter"],
+                      "display-lg": ["Poppins"],
+                      "display-lg-mobile": ["Poppins"],
+                      "headline-lg": ["Poppins"],
+                      "headline-md": ["Poppins"]
+              },
+              "fontSize": {
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "display-lg": ["56px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "display-lg-mobile": ["36px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                      "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                      "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .animate-fade-in-up { animation: fadeInUp 1s ease-out forwards; opacity: 0; transform: translateY(20px); }
+        .animate-zoom-in { animation: zoomIn 1.5s ease-out forwards; }
+        @keyframes fadeInUp { to { opacity: 1; transform: translateY(0); } }
+        @keyframes zoomIn { from { transform: scale(1.05); } to { transform: scale(1); } }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .animate-float { animation: float 3s ease-in-out infinite; }
+        
+        .observe-fade-up { opacity: 0; transform: translateY(30px); transition: opacity 0.8s ease-out, transform 0.8s ease-out; }
+        .observe-fade-up.is-visible { opacity: 1; transform: translateY(0); }
+    </style>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body class="bg-background text-on-background font-body-md antialiased overflow-x-hidden dark:bg-on-background dark:text-background">
+<nav class="bg-surface/80 dark:bg-inverse-surface/80 dark:bg-on-background/80 backdrop-blur-xl fixed top-0 w-full z-50 shadow-sm border-b border-white/10 flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-screen-2xl mx-auto">
+<div class="font-display-lg text-headline-md tracking-tight text-primary dark:text-primary-fixed">SparkShine</div>
+<div class="hidden xl:flex gap-gutter">
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors font-label-md text-label-md cursor-pointer hover:scale-105 active:scale-95 duration-200" href="index.html">Home</a>
+<a class="text-secondary font-bold border-b-2 border-secondary pb-1 hover:text-secondary transition-colors font-label-md text-label-md cursor-pointer hover:scale-105 active:scale-95 duration-200" href="home2.html">Home 2</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors font-label-md text-label-md cursor-pointer hover:scale-105 active:scale-95 duration-200" href="services.html">Services</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors font-label-md text-label-md cursor-pointer hover:scale-105 active:scale-95 duration-200" href="gallery.html">Gallery</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors font-label-md text-label-md cursor-pointer hover:scale-105 active:scale-95 duration-200" href="blog.html">Blog</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors font-label-md text-label-md cursor-pointer hover:scale-105 active:scale-95 duration-200" href="appointment.html">Booking</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors font-label-md text-label-md cursor-pointer hover:scale-105 active:scale-95 duration-200" href="contact.html">Contact</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="hidden sm:block bg-secondary text-on-secondary px-4 py-2 rounded font-label-md text-label-md hover:scale-105 transition-transform duration-200 shadow-[0_0_15px_rgba(0,105,113,0.3)]">Book Detail</button>
+<span class="hidden xl:block material-symbols-outlined cursor-pointer text-primary dark:text-primary-fixed hover:text-secondary transition-colors" data-icon="light_mode">light_mode</span>
+<span class="hidden xl:block material-symbols-outlined cursor-pointer text-primary dark:text-primary-fixed hover:text-secondary transition-colors ml-2" data-action="toggle_rtl" title="Toggle RTL">translate</span>
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed text-[28px] xl:hidden cursor-pointer ml-2" onclick="document.getElementById('mobileNav').classList.toggle('translate-x-full')">menu</span>
+</div>
+</nav>
+<!-- SideNavBar (Mobile Off-canvas) -->
+<div class="xl:hidden fixed right-0 top-0 h-full w-64 z-[60] bg-surface dark:bg-on-background shadow-xl border-l border-white/10 flex flex-col py-stack-md px-margin-mobile transition-transform duration-300 translate-x-full" id="mobileNav">
+<div class="flex justify-between items-center mb-stack-lg">
+<div>
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed">SparkShine</div>
+<div class="font-label-md text-on-surface-variant dark:text-surface-variant text-sm">Premium Auto Detailing</div>
+</div>
+<span class="material-symbols-outlined text-on-surface dark:text-surface cursor-pointer" onclick="document.getElementById('mobileNav').classList.add('translate-x-full')">close</span>
+</div>
+<div class="flex flex-col gap-2 flex-grow">
+<a class="flex items-center gap-4 text-on-surface-variant dark:text-surface-variant px-4 py-3 hover:bg-surface-container-high dark:bg-inverse-surface dark:hover:bg-primary-container transition-colors duration-200 ease-in-out" href="index.html">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-md">Home</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant dark:text-surface-variant px-4 py-3 hover:bg-surface-container-high dark:bg-inverse-surface dark:hover:bg-primary-container transition-colors duration-200 ease-in-out" href="services.html">
+<span class="material-symbols-outlined">settings_suggest</span>
+<span class="font-label-md">Services</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant dark:text-surface-variant px-4 py-3 hover:bg-surface-container-high dark:bg-inverse-surface dark:hover:bg-primary-container transition-colors duration-200 ease-in-out" href="gallery.html">
+<span class="material-symbols-outlined">auto_awesome</span>
+<span class="font-label-md">Gallery</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant dark:text-surface-variant px-4 py-3 hover:bg-surface-container-high dark:bg-inverse-surface dark:hover:bg-primary-container transition-colors duration-200 ease-in-out" href="blog.html">
+<span class="material-symbols-outlined">edit_note</span>
+<span class="font-label-md">Blog</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant dark:text-surface-variant px-4 py-3 hover:bg-surface-container-high dark:bg-inverse-surface dark:hover:bg-primary-container transition-colors duration-200 ease-in-out" href="appointment.html">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="font-label-md">Booking</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant dark:text-surface-variant px-4 py-3 hover:bg-surface-container-high dark:bg-inverse-surface dark:hover:bg-primary-container transition-colors duration-200 ease-in-out" href="contact.html">
+<span class="material-symbols-outlined">contact_support</span>
+<span class="font-label-md">Contact</span>
+</a>
+</div>
+<button onclick="window.location.href='appointment.html'" class="w-full bg-secondary text-on-secondary py-3 rounded-lg font-label-md mt-auto shadow-md">Book Now</button>
+<div class="flex justify-around mt-stack-md pt-stack-md border-t border-outline-variant/20">
+<a class="flex flex-col items-center text-on-surface-variant dark:text-surface-variant cursor-pointer" data-icon="light_mode">
+<span class="material-symbols-outlined">light_mode</span>
+<span class="text-xs mt-1">Theme</span>
+</a>
+<a class="flex flex-col items-center text-on-surface-variant dark:text-surface-variant cursor-pointer" data-action="toggle_rtl" title="Toggle RTL">
+<span class="material-symbols-outlined">translate</span>
+<span class="text-xs mt-1">Lang</span>
+</a>
+<a class="flex flex-col items-center text-on-surface-variant dark:text-surface-variant" href="signup.html">
+<span class="material-symbols-outlined">login</span>
+<span class="text-xs mt-1">Login</span>
+</a>
+<a class="flex flex-col items-center text-on-surface-variant dark:text-surface-variant" href="register.html">
+<span class="material-symbols-outlined">person_add</span>
+<span class="text-xs mt-1">Sign Up</span>
+</a>
+</div>
+</div>
+<main class="pt-[60px] md:pt-[70px]">
+<!-- Hero Section -->
+<section data-aos="fade-up" class="relative min-h-[921px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0 animate-zoom-in" data-alt="A stunning high-resolution, wide-angle shot of a sleek sports car being meticulously pressure-washed in a modern, brightly lit detailing bay. Thick, luxurious white soap foam cascades down the vehicle's dark, glossy exterior, contrasting sharply with the bright, clean environment. The setting implies a premium, professional service center with bright overhead lighting. The visual style is crisp, high-contrast, and corporate modern, emphasizing pristine cleanliness." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAPdrZRI91g0rsIzxt2qkBjKKVWk4dDFLYumydOfXODaDfOTqZ7Ah2WBSoiNeMGyFm0krzOQDWYMMAJsJu8S25s_GVAIhhrPyV57Q7-Up6F7Qh_EkEyNxE9XkkZSRANk8IqhgPs9k5zRpgDU0WoIk3w_Qou6kJXzkVKz76jqGRVeJ7SxdC8DT_l1Y24m5fZYBiJz6pbqroXo-VImj_4XVMejXzTgCRYDrMrWHTRj5g02dgnq5wmDpuY'); background-size: cover; background-position: center;">
+<div class="absolute inset-0 bg-primary/40 backdrop-blur-[2px]"></div>
+</div>
+<div class="relative z-10 w-full px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto flex flex-col justify-center animate-fade-in-up">
+<div class="max-w-2xl mx-auto text-center bg-surface/90 dark:bg-inverse-surface/90 dark:bg-on-background/90 backdrop-blur-xl p-8 md:p-12 rounded-2xl border border-white/20 shadow-2xl">
+<h1 class="font-display-lg-mobile md:font-display-lg text-primary dark:text-primary-fixed mb-6 leading-tight">Your Car Deserves the Best.</h1>
+<p class="font-body-lg text-on-surface-variant dark:text-surface-variant mb-10">Professional wash &amp; detailing services — book your peak-hour slot today and drive away with showroom perfection.</p>
+<div class="flex flex-col sm:flex-row justify-center gap-4">
+<button class="bg-secondary hover:bg-secondary/90 text-on-secondary px-8 py-4 rounded-lg font-label-md text-center transition-all shadow-[0_0_15px_rgba(0,105,113,0.3)] hover:scale-105">Book Appointment</button>
+<button class="border-2 border-primary text-primary dark:text-primary-fixed hover:bg-primary/5 px-8 py-4 rounded-lg font-label-md text-center transition-all">View Packages</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Wash Packages -->
+<section data-aos="fade-up" class="py-section-desktop px-margin-mobile md:px-margin-desktop bg-surface-container-low dark:bg-inverse-surface">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-primary dark:text-primary-fixed mb-4">Premium Wash Packages</h2>
+<p class="font-body-md text-on-surface-variant dark:text-surface-variant max-w-2xl mx-auto">Select the perfect level of care for your vehicle. All services are performed by certified detailing experts.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Basic -->
+<div class="bg-surface dark:bg-inverse-surface rounded-xl border border-outline-variant/30 shadow-sm p-[32px] flex flex-col transition-transform hover:-translate-y-2">
+<h3 class="font-headline-md text-primary dark:text-primary-fixed mb-2">Basic Wash</h3>
+<div class="font-display-lg-mobile text-on-surface dark:text-surface mb-6">$45</div>
+<ul class="flex-grow space-y-4 mb-8">
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-secondary text-sm">check_circle</span> <span class="font-body-md">Exterior Hand Wash</span></li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-secondary text-sm">check_circle</span> <span class="font-body-md">Wheel Cleaning</span></li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-secondary text-sm">check_circle</span> <span class="font-body-md">Tire Dressing</span></li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-secondary text-sm">check_circle</span> <span class="font-body-md">Window Wipe Down</span></li>
+</ul>
+<button class="w-full border-2 border-primary text-primary dark:text-primary-fixed py-3 rounded-lg font-label-md hover:bg-primary/5 transition-colors">Select Basic</button>
+</div>
+<!-- Premium -->
+<div class="bg-surface dark:bg-inverse-surface rounded-xl border-2 border-secondary shadow-lg p-[32px] flex flex-col relative transform md:-translate-y-4">
+<div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-secondary text-on-secondary px-4 py-1 rounded-full font-label-md text-xs uppercase tracking-wider">Most Popular</div>
+<h3 class="font-headline-md text-primary dark:text-primary-fixed mb-2">Premium Wash</h3>
+<div class="font-display-lg-mobile text-on-surface dark:text-surface mb-6">$85</div>
+<ul class="flex-grow space-y-4 mb-8">
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-secondary text-sm">check_circle</span> <span class="font-body-md">Everything in Basic</span></li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-secondary text-sm">check_circle</span> <span class="font-body-md">Interior Vacuum</span></li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-secondary text-sm">check_circle</span> <span class="font-body-md">Dashboard Wipe Down</span></li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-secondary text-sm">check_circle</span> <span class="font-body-md">Spray Wax Application</span></li>
+</ul>
+<button class="w-full bg-secondary text-on-secondary py-3 rounded-lg font-label-md hover:bg-secondary/90 transition-colors shadow-md">Select Premium</button>
+</div>
+<!-- Full Detail -->
+<div class="bg-surface dark:bg-inverse-surface rounded-xl border border-outline-variant/30 shadow-sm p-[32px] flex flex-col transition-transform hover:-translate-y-2">
+<h3 class="font-headline-md text-primary dark:text-primary-fixed mb-2">Full Detail</h3>
+<div class="font-display-lg-mobile text-on-surface dark:text-surface mb-6">$199</div>
+<ul class="flex-grow space-y-4 mb-8">
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-secondary text-sm">check_circle</span> <span class="font-body-md">Everything in Premium</span></li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-secondary text-sm">check_circle</span> <span class="font-body-md">Deep Carpet Shampoo</span></li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-secondary text-sm">check_circle</span> <span class="font-body-md">Leather Conditioning</span></li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-secondary text-sm">check_circle</span> <span class="font-body-md">Clay Bar Treatment</span></li>
+</ul>
+<button class="w-full border-2 border-primary text-primary dark:text-primary-fixed py-3 rounded-lg font-label-md hover:bg-primary/5 transition-colors">Select Full Detail</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us -->
+<section data-aos="fade-up" class="py-section-desktop px-margin-mobile md:px-margin-desktop bg-surface dark:bg-inverse-surface">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-primary dark:text-primary-fixed mb-4">Why Choose SparkShine</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-stack-lg">
+<div class="flex flex-col items-center text-center p-6">
+<div class="w-16 h-16 rounded-full bg-secondary-container flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-[32px] text-on-secondary-container">eco</span>
+</div>
+<h4 class="font-headline-md text-on-surface dark:text-surface mb-3">Eco-Friendly</h4>
+<p class="font-body-md text-on-surface-variant dark:text-surface-variant">We use biodegradable products that are tough on dirt but gentle on the planet.</p>
+</div>
+<div class="flex flex-col items-center text-center p-6">
+<div class="w-16 h-16 rounded-full bg-secondary-container flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-[32px] text-on-secondary-container">timer</span>
+</div>
+<h4 class="font-headline-md text-on-surface dark:text-surface mb-3">Fast &amp; Efficient</h4>
+<p class="font-body-md text-on-surface-variant dark:text-surface-variant">Optimized processes ensure your car is ready when promised, without compromising quality.</p>
+</div>
+<div class="flex flex-col items-center text-center p-6">
+<div class="w-16 h-16 rounded-full bg-secondary-container flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-[32px] text-on-secondary-container">workspace_premium</span>
+</div>
+<h4 class="font-headline-md text-on-surface dark:text-surface mb-3">Expert Team</h4>
+<p class="font-body-md text-on-surface-variant dark:text-surface-variant">Our technicians are certified professionals with years of high-end detailing experience.</p>
+</div>
+<div class="flex flex-col items-center text-center p-6">
+<div class="w-16 h-16 rounded-full bg-secondary-container flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-[32px] text-on-secondary-container">thumb_up</span>
+</div>
+<h4 class="font-headline-md text-on-surface dark:text-surface mb-3">100% Satisfaction</h4>
+<p class="font-body-md text-on-surface-variant dark:text-surface-variant">We guarantee our work. If you're not thrilled with the shine, we'll make it right.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Detailing Process Visual Guide -->
+<section data-aos="fade-up" class="py-section-desktop px-margin-mobile md:px-margin-desktop bg-surface-container-lowest dark:bg-inverse-surface">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16 observe-fade-up">
+<h2 class="font-headline-lg text-primary dark:text-primary-fixed mb-4">Our Masterclass Detailing Process</h2>
+<p class="font-body-md text-on-surface-variant dark:text-surface-variant max-w-2xl mx-auto">A meticulous step-by-step approach to restore and protect your vehicle.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="bg-surface dark:bg-inverse-surface rounded-xl overflow-hidden shadow-sm border border-outline-variant/30 flex flex-col observe-fade-up" style="transition-delay: 100ms;">
+<img alt="Deep Wash &amp; Decon" class="w-full h-48 object-cover" src="images/deep_wash.png"/>
+<div class="p-6">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-4 text-primary dark:text-primary-fixed font-bold text-xl">1</div>
+<h3 class="font-headline-md text-primary dark:text-primary-fixed mb-2">Deep Wash &amp; Decon</h3>
+<p class="font-body-md text-on-surface-variant dark:text-surface-variant">Thorough foam wash and chemical decontamination to remove embedded dirt and iron particles.</p>
+</div>
+</div>
+<div class="bg-surface dark:bg-inverse-surface rounded-xl overflow-hidden shadow-sm border border-outline-variant/30 flex flex-col observe-fade-up" style="transition-delay: 200ms;">
+<img alt="Polishing" class="w-full h-48 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOdqxO8o2xeTgyIWOZeCJtR8Mp9hZCawxSDUKVDKGJafdC0bXL823_4tJdUi2NlhFG4gQmnpFvfrJ9Xi_8qhlD-EUXdQl3FxeznFl3TBLXvg5x6Gvo6GtUQgjRC37rTzGlt8sxn5ajiy60bmnt2o9nCPR7DKKSSbtxyE1Hq4traDO6LRf8t0qptj6I1X1CYT3kGXYyZ09YJF6fALmz6_ni3K6Oc1uLybs5bkikEzDPfL0Dil-CQhMd"/>
+<div class="p-6">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-4 text-primary dark:text-primary-fixed font-bold text-xl">2</div>
+<h3 class="font-headline-md text-primary dark:text-primary-fixed mb-2">Paint Correction &amp; Polish</h3>
+<p class="font-body-md text-on-surface-variant dark:text-surface-variant">Machine polishing to remove swirls, scratches, and restore true clarity to the clear coat.</p>
+</div>
+</div>
+<div class="bg-surface dark:bg-inverse-surface rounded-xl overflow-hidden shadow-sm border border-outline-variant/30 flex flex-col observe-fade-up" style="transition-delay: 300ms;">
+<img alt="Ceramic Protection" class="w-full h-48 object-cover" src="images/ceramic_protection.png"/>
+<div class="p-6">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-4 text-primary dark:text-primary-fixed font-bold text-xl">3</div>
+<h3 class="font-headline-md text-primary dark:text-primary-fixed mb-2">Ceramic Protection</h3>
+<p class="font-body-md text-on-surface-variant dark:text-surface-variant">Application of a durable ceramic coating to lock in the shine and provide long-lasting hydrophobic protection.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Before & After Transformation -->
+<section data-aos="fade-up" class="py-section-desktop px-margin-mobile md:px-margin-desktop bg-surface-container-low dark:bg-inverse-surface">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16 observe-fade-up">
+<h2 class="font-headline-lg text-primary dark:text-primary-fixed mb-4">The Ultimate Transformation</h2>
+<p class="font-body-md text-on-surface-variant dark:text-surface-variant max-w-2xl mx-auto">Witness the SparkShine difference on premium vehicles.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-0 rounded-2xl overflow-hidden shadow-2xl observe-fade-up group">
+<div class="relative h-64 md:h-[400px] bg-slate-900 flex items-center justify-center overflow-hidden lg:border-r border-white/10">
+<img alt="Before Detailing" class="absolute inset-0 w-full h-full object-cover z-0" src="images/before_paint.png"/>
+<div class="absolute inset-0 bg-black/50 z-10"></div>
+<div class="relative z-20 text-white/80 font-headline-lg tracking-[0.2em] uppercase">Before</div>
+</div>
+<div class="relative h-64 md:h-[400px] overflow-hidden">
+<img alt="After Ceramic Coating" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBU7XRuWzWo5-m6MRzJNikxNpJUR-pDmt3ttvqe2ydBK8XJbF-Q2OR1f7OTkCxT-dGpdwj4_j1RSXzAdM1KcBuTqjCdfW5wvd_wQ37L-Tu_urCjgm2urMZutGB_nmXN3C268Ui-GC6WANKXWTKwm0W940wVSaJFvTbOuHzWbAXIUBMIHs18SgByzQQpTzUAzrgxNfEgR6KeZRmXN5V6WwF9hZxk_Jho6hoMmE6BisAhUhKe-NYG8N9x"/>
+<div class="absolute bottom-6 right-6 z-20 bg-secondary text-on-secondary px-6 py-2 rounded-lg font-label-md shadow-lg shadow-black/20">After SparkShine</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Eco-Shine Commitment -->
+<section data-aos="fade-up" class="py-section-desktop px-margin-mobile md:px-margin-desktop bg-surface dark:bg-inverse-surface overflow-hidden">
+<div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-16">
+<div class="flex-1 observe-fade-up">
+<h2 class="font-headline-lg text-primary dark:text-primary-fixed mb-6">Sustainable Shine, Superior Results</h2>
+<p class="font-body-lg text-on-surface-variant dark:text-surface-variant mb-10">We believe in protecting your vehicle without harming the environment. Our eco-friendly approach ensures top-tier results sustainably.</p>
+<ul class="space-y-8">
+<li class="flex items-start gap-5">
+<div class="w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary text-2xl animate-float" style="animation-delay: 0s;">water_drop</span>
+</div>
+<div>
+<h4 class="font-headline-md text-primary dark:text-primary-fixed text-xl mb-1">Waterless Tech</h4>
+<p class="font-body-md text-on-surface-variant dark:text-surface-variant">Advanced formulas that lift dirt safely with minimal water usage.</p>
+</div>
+</li>
+<li class="flex items-start gap-5">
+<div class="w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary text-2xl animate-float" style="animation-delay: 0.5s;">eco</span>
+</div>
+<div>
+<h4 class="font-headline-md text-primary dark:text-primary-fixed text-xl mb-1">Biodegradable Soap</h4>
+<p class="font-body-md text-on-surface-variant dark:text-surface-variant">Tough on grime, but breaks down safely in the environment.</p>
+</div>
+</li>
+<li class="flex items-start gap-5">
+<div class="w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary text-2xl animate-float" style="animation-delay: 1s;">recycling</span>
+</div>
+<div>
+<h4 class="font-headline-md text-primary dark:text-primary-fixed text-xl mb-1">Safe Disposal</h4>
+<p class="font-body-md text-on-surface-variant dark:text-surface-variant">All runoff and chemicals are captured and disposed of responsibly.</p>
+</div>
+</li>
+</ul>
+</div>
+<div class="flex-1 w-full observe-fade-up relative" style="transition-delay: 200ms;">
+<div class="absolute inset-0 bg-secondary/5 rounded-3xl transform translate-x-4 translate-y-4"></div>
+<img alt="Eco-Friendly Detailing" class="relative w-full h-auto rounded-3xl shadow-2xl object-cover aspect-[4/3] z-10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgQUO4XC_dU2z7-GPj3kiHp1l2cl-6GAL05xYwzSgZHDnsQI-cWxXym0835bfi4i4dhLrJ43tdrDA2JMc9AlWOHEbM5EUy3iB4OFuMBhgzx80Od7irkq_WFrvuiYwXawDWJUEXszgrJx638ImlgIa_hoYlbBTTGU_rlsfogTPiEjbXdA_sRR-QqS5tDxQPTKQ4T4U4VHnb3xYZe62u_R7eaOVMgXsjmwtiUv8gTHKG8ysr8CnvYC6F"/>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-primary text-on-primary font-body-md pt-section-desktop pb-stack-lg px-margin-desktop border-t border-white/10 mt-auto relative overflow-hidden">
+    <!-- Background accents -->
+    <div class="absolute top-0 left-1/4 w-96 h-96 bg-secondary/10 rounded-full blur-[100px] pointer-events-none"></div>
+    <div class="absolute bottom-0 right-1/4 w-96 h-96 bg-secondary-container/10 rounded-full blur-[100px] pointer-events-none"></div>
+
+    <div class="max-w-screen-2xl mx-auto relative z-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter mb-section-mobile">
+        <!-- Brand -->
+        <div class="flex flex-col gap-4">
+            <div class="flex items-center gap-3">
+                <div class="w-12 h-12 bg-secondary rounded-xl flex items-center justify-center shadow-lg">
+                    <span class="material-symbols-outlined text-on-secondary text-2xl">directions_car</span>
+                </div>
+                <div class="font-headline-lg text-white">SparkShine</div>
+            </div>
+            <p class="text-on-primary/80 font-body-md leading-relaxed mt-2">
+                Elevating automotive perfection through meticulous detailing, advanced paint correction, and premium ceramic coatings.
+            </p>
+            <div class="flex gap-4 mt-2">
+                <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary hover:text-on-secondary transition-colors text-white">
+                    <span class="material-symbols-outlined text-[20px]">photo_camera</span>
+                </a>
+                <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary hover:text-on-secondary transition-colors text-white">
+                    <span class="material-symbols-outlined text-[20px]">play_arrow</span>
+                </a>
+                <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary hover:text-on-secondary transition-colors text-white">
+                    <span class="material-symbols-outlined text-[20px]">chat</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="flex flex-col gap-4 lg:ml-8">
+            <h3 class="font-headline-md text-secondary-fixed text-lg">Quick Links</h3>
+            <ul class="flex flex-col gap-3">
+                <li><a href="index.html" class="text-on-primary/80 hover:text-secondary-fixed hover:translate-x-1 inline-block transition-all">Home</a></li>
+                <li><a href="services.html" class="text-on-primary/80 hover:text-secondary-fixed hover:translate-x-1 inline-block transition-all">Our Services</a></li>
+                <li><a href="gallery.html" class="text-on-primary/80 hover:text-secondary-fixed hover:translate-x-1 inline-block transition-all">Gallery & Work</a></li>
+                <li><a href="blog.html" class="text-on-primary/80 hover:text-secondary-fixed hover:translate-x-1 inline-block transition-all">Detailing Blog</a></li>
+                <li><a href="contact.html" class="text-on-primary/80 hover:text-secondary-fixed hover:translate-x-1 inline-block transition-all">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <!-- Services -->
+        <div class="flex flex-col gap-4">
+            <h3 class="font-headline-md text-secondary-fixed text-lg">Our Services</h3>
+            <ul class="flex flex-col gap-3">
+                <li><a href="services.html" class="text-on-primary/80 hover:text-secondary-fixed hover:translate-x-1 inline-block transition-all">Paint Correction</a></li>
+                <li><a href="services.html" class="text-on-primary/80 hover:text-secondary-fixed hover:translate-x-1 inline-block transition-all">Ceramic Coating</a></li>
+                <li><a href="services.html" class="text-on-primary/80 hover:text-secondary-fixed hover:translate-x-1 inline-block transition-all">Interior Restoration</a></li>
+                <li><a href="services.html" class="text-on-primary/80 hover:text-secondary-fixed hover:translate-x-1 inline-block transition-all">Engine Bay Detailing</a></li>
+                <li><a href="services.html" class="text-on-primary/80 hover:text-secondary-fixed hover:translate-x-1 inline-block transition-all">Headlight Restoration</a></li>
+            </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="flex flex-col gap-4">
+            <h3 class="font-headline-md text-secondary-fixed text-lg">Contact Us</h3>
+            <ul class="flex flex-col gap-4">
+                <li class="flex items-start gap-3">
+                    <span class="material-symbols-outlined text-secondary-fixed mt-1">location_on</span>
+                    <span class="text-on-primary/80">123 Premium Wash Drive<br>Beverly Hills, CA 90210</span>
+                </li>
+                <li class="flex items-center gap-3">
+                    <span class="material-symbols-outlined text-secondary-fixed">phone</span>
+                    <span class="text-on-primary/80">(555) 123-4567</span>
+                </li>
+                <li class="flex items-center gap-3">
+                    <span class="material-symbols-outlined text-secondary-fixed">mail</span>
+                    <span class="text-on-primary/80">hello@sparkshine.com</span>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="max-w-screen-2xl mx-auto pt-stack-lg border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 relative z-10">
+        <div class="text-on-primary/60 text-sm">
+            © 2024 SparkShine Professional Detailing. All rights reserved.
+        </div>
+        <div class="flex flex-wrap justify-center gap-6">
+            <a href="#" class="text-on-primary/60 hover:text-white text-sm transition-colors">Privacy Policy</a>
+            <a href="#" class="text-on-primary/60 hover:text-white text-sm transition-colors">Terms of Service</a>
+            <a href="#" class="text-on-primary/60 hover:text-white text-sm transition-colors">Sitemap</a>
+        </div>
+    </div>
+</footer>
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.observe-fade-up').forEach(el => {
+            observer.observe(el);
+        });
+    });
+</script>
+<script>
+    const themeToggleBtns = document.querySelectorAll('[data-icon="light_mode"]');
+    const html = document.documentElement;
+    if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        html.classList.add('dark');
+    } else {
+        html.classList.remove('dark');
+    }
+
+    themeToggleBtns.forEach(btn => {
+        btn.addEventListener('click', function() {
+            html.classList.toggle('dark');
+            if (html.classList.contains('dark')) {
+                localStorage.theme = 'dark';
+            } else {
+                localStorage.theme = 'light';
+            }
+        });
+    });
+</script>
+<script>
+    const rtlToggleBtns = document.querySelectorAll('[data-action="toggle_rtl"]');
+    if (localStorage.rtl === 'true') {
+        document.documentElement.dir = 'rtl';
+    } else {
+        document.documentElement.dir = 'ltr';
+    }
+
+    rtlToggleBtns.forEach(btn => {
+        btn.addEventListener('click', function() {
+            if (document.documentElement.dir === 'rtl') {
+                document.documentElement.dir = 'ltr';
+                localStorage.rtl = 'false';
+            } else {
+                document.documentElement.dir = 'rtl';
+                localStorage.rtl = 'true';
+            }
+        });
+    });
+</script>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 800,
+    once: true,
+  });
+</script>
+</body></html>
+
+
+
+
+
+
+
+
+
+
+
+
+

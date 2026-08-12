@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SparkShine Auto Detailing - Register</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts & Material Symbols -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Poppins:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed": "#88f3ff",
+                        "surface-dim": "#dad7f3",
+                        "on-background": "#1a1a2e",
+                        "on-tertiary-fixed-variant": "#723600",
+                        "secondary": "#006971",
+                        "tertiary": "#461f00",
+                        "surface-variant": "#e2e0fc",
+                        "surface-tint": "#3e5f93",
+                        "outline-variant": "#c3c6d1",
+                        "primary-fixed": "#d6e3ff",
+                        "on-tertiary-container": "#ff8d31",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb786",
+                        "on-tertiary-fixed": "#311300",
+                        "surface-bright": "#fcf8ff",
+                        "tertiary-container": "#673000",
+                        "surface": "#fcf8ff",
+                        "surface-container-highest": "#e2e0fc",
+                        "tertiary-fixed": "#ffdcc6",
+                        "inverse-primary": "#aac7ff",
+                        "surface-container-high": "#e8e5ff",
+                        "on-secondary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "inverse-on-surface": "#f2efff",
+                        "on-surface-variant": "#43474f",
+                        "error-container": "#ffdad6",
+                        "surface-container": "#efecff",
+                        "on-surface": "#1a1a2e",
+                        "on-secondary-container": "#006a72",
+                        "secondary-fixed-dim": "#3ed9e9",
+                        "outline": "#747780",
+                        "error": "#ba1a1a",
+                        "primary-container": "#1b3f72",
+                        "on-primary-fixed": "#001b3e",
+                        "inverse-surface": "#2f2e43",
+                        "secondary-container": "#5aedfd",
+                        "on-secondary-fixed": "#001f23",
+                        "on-secondary-fixed-variant": "#004f56",
+                        "background": "#fcf8ff",
+                        "on-primary": "#ffffff",
+                        "surface-container-low": "#f5f2ff",
+                        "on-primary-fixed-variant": "#24477a",
+                        "on-tertiary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "primary-fixed-dim": "#aac7ff",
+                        "on-primary-container": "#8cace5",
+                        "primary": "#002957"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "section-mobile": "48px",
+                        "stack-lg": "32px",
+                        "stack-md": "16px",
+                        "gutter": "24px",
+                        "margin-mobile": "20px",
+                        "margin-desktop": "64px",
+                        "section-desktop": "96px",
+                        "stack-sm": "8px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "label-md": ["Inter"],
+                        "display-lg": ["Poppins"],
+                        "display-lg-mobile": ["Poppins"],
+                        "headline-lg": ["Poppins"],
+                        "headline-md": ["Poppins"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "display-lg": ["56px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "display-lg-mobile": ["36px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "1.4", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex items-center justify-center relative py-12 dark:bg-on-background dark:text-background">
+<!-- Navigation -->
+<nav class="bg-surface/80 dark:bg-inverse-surface/80 dark:bg-on-background/80 backdrop-blur-xl fixed top-0 w-full z-50 shadow-sm border-b border-white/10 flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-screen-2xl mx-auto">
+<div class="font-display-lg text-headline-md tracking-tight text-primary dark:text-primary-fixed">SparkShine</div>
+<div class="hidden xl:flex gap-gutter">
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors font-label-md text-label-md cursor-pointer hover:scale-105 active:scale-95 duration-200" href="index.html">Home</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors font-label-md text-label-md cursor-pointer hover:scale-105 active:scale-95 duration-200" href="home2.html">Home 2</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors font-label-md text-label-md cursor-pointer hover:scale-105 active:scale-95 duration-200" href="services.html">Services</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors font-label-md text-label-md cursor-pointer hover:scale-105 active:scale-95 duration-200" href="gallery.html">Gallery</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors font-label-md text-label-md cursor-pointer hover:scale-105 active:scale-95 duration-200" href="blog.html">Blog</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors font-label-md text-label-md cursor-pointer hover:scale-105 active:scale-95 duration-200" href="appointment.html">Booking</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors font-label-md text-label-md cursor-pointer hover:scale-105 active:scale-95 duration-200" href="contact.html">Contact</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="hidden sm:block bg-secondary text-on-secondary px-4 py-2 rounded font-label-md text-label-md hover:scale-105 transition-transform duration-200 shadow-[0_0_15px_rgba(0,105,113,0.3)]">Book Detail</button>
+<span class="hidden xl:block material-symbols-outlined cursor-pointer text-primary dark:text-primary-fixed hover:text-secondary transition-colors" data-icon="light_mode">light_mode</span>
+<span class="hidden xl:block material-symbols-outlined cursor-pointer text-primary dark:text-primary-fixed hover:text-secondary transition-colors ml-2" data-action="toggle_rtl" title="Toggle RTL">translate</span>
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed text-[28px] xl:hidden cursor-pointer ml-2" onclick="document.getElementById('mobileNav').classList.toggle('translate-x-full')">menu</span>
+</div>
+</nav>
+<!-- SideNavBar (Mobile Off-canvas) -->
+<div class="xl:hidden fixed right-0 top-0 h-full w-64 z-[60] bg-surface dark:bg-on-background shadow-xl border-l border-white/10 flex flex-col py-stack-md px-margin-mobile transition-transform duration-300 translate-x-full" id="mobileNav">
+<div class="flex justify-between items-center mb-stack-lg">
+<div>
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed">SparkShine</div>
+<div class="font-label-md text-on-surface-variant dark:text-surface-variant text-sm">Premium Auto Detailing</div>
+</div>
+<span class="material-symbols-outlined text-on-surface dark:text-surface cursor-pointer" onclick="document.getElementById('mobileNav').classList.add('translate-x-full')">close</span>
+</div>
+<div class="flex flex-col gap-2 flex-grow">
+<a class="flex items-center gap-4 text-on-surface-variant dark:text-surface-variant px-4 py-3 hover:bg-surface-container-high dark:bg-inverse-surface dark:hover:bg-primary-container transition-colors duration-200 ease-in-out" href="index.html">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-md">Home</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant dark:text-surface-variant px-4 py-3 hover:bg-surface-container-high dark:bg-inverse-surface dark:hover:bg-primary-container transition-colors duration-200 ease-in-out" href="services.html">
+<span class="material-symbols-outlined">settings_suggest</span>
+<span class="font-label-md">Services</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant dark:text-surface-variant px-4 py-3 hover:bg-surface-container-high dark:bg-inverse-surface dark:hover:bg-primary-container transition-colors duration-200 ease-in-out" href="gallery.html">
+<span class="material-symbols-outlined">auto_awesome</span>
+<span class="font-label-md">Gallery</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant dark:text-surface-variant px-4 py-3 hover:bg-surface-container-high dark:bg-inverse-surface dark:hover:bg-primary-container transition-colors duration-200 ease-in-out" href="blog.html">
+<span class="material-symbols-outlined">edit_note</span>
+<span class="font-label-md">Blog</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant dark:text-surface-variant px-4 py-3 hover:bg-surface-container-high dark:bg-inverse-surface dark:hover:bg-primary-container transition-colors duration-200 ease-in-out" href="appointment.html">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="font-label-md">Booking</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant dark:text-surface-variant px-4 py-3 hover:bg-surface-container-high dark:bg-inverse-surface dark:hover:bg-primary-container transition-colors duration-200 ease-in-out" href="contact.html">
+<span class="material-symbols-outlined">contact_support</span>
+<span class="font-label-md">Contact</span>
+</a>
+</div>
+<button onclick="window.location.href='appointment.html'" class="w-full bg-secondary text-on-secondary py-3 rounded-lg font-label-md mt-auto shadow-md">Book Now</button>
+<div class="flex justify-around mt-stack-md pt-stack-md border-t border-outline-variant/20">
+<a class="flex flex-col items-center text-on-surface-variant dark:text-surface-variant cursor-pointer" data-icon="light_mode">
+<span class="material-symbols-outlined">light_mode</span>
+<span class="text-xs mt-1">Theme</span>
+</a>
+<a class="flex flex-col items-center text-on-surface-variant dark:text-surface-variant cursor-pointer" data-action="toggle_rtl" title="Toggle RTL">
+<span class="material-symbols-outlined">translate</span>
+<span class="text-xs mt-1">Lang</span>
+</a>
+<a class="flex flex-col items-center text-on-surface-variant dark:text-surface-variant" href="signup.html">
+<span class="material-symbols-outlined">login</span>
+<span class="text-xs mt-1">Login</span>
+</a>
+<a class="flex flex-col items-center text-on-surface-variant dark:text-surface-variant" href="register.html">
+<span class="material-symbols-outlined">person_add</span>
+<span class="text-xs mt-1">Sign Up</span>
+</a>
+</div>
+</div>
+
+<!-- Blurred Background Image -->
+<div class="fixed inset-0 z-0 bg-cover bg-center" data-alt="A cinematic, high-resolution photograph of a pristine, modern auto detailing garage. The scene is brightly lit with high-key lighting, reflecting brilliantly off the wet, glossy surface of a dark sports car. The aesthetic is clean, professional, and high-end, utilizing a palette of crisp whites, deep sapphire blues, and subtle glowing cyan accents. Water droplets form perfect beads on the freshly waxed hood." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCWJ3jdeFFQw1YXAO18fS2f89OqxtD4hAhsqv9erzIqLRhShhF-Z3JpsKKFEfqP67XyVQy6P3dlQPxcz_rSjJ3g2yaOVn0mne-s3QcA0kdgJRuOEIb5qBGaZK0PKtPVbSvjkGZYQ8gb0nKGQoDX0YfVdl6f8FfFJ2JxcWHoADIcXBlzBy44PYT_tG_lpvRr6jBizqMhqrBE_Z2VPuH6Wj0BQx1J5QnD_GwbSHlKBxpol9hUlawI6HlP')"></div>
+<div class="fixed inset-0 z-0 bg-primary/20 backdrop-blur-md"></div>
+<!-- Login Card (Level 2: Glassmorphic Overlay) -->
+<div class="relative z-10 w-full max-w-md px-margin-mobile md:px-0 fade-in">
+<div class="bg-surface/80 dark:bg-inverse-surface/80 backdrop-blur-[20px] border border-white/20 rounded-xl shadow-2xl p-stack-lg md:p-[48px] flex flex-col items-center">
+<!-- Brand Identity -->
+<div class="flex flex-col items-center mb-stack-lg">
+<div class="w-16 h-16 bg-primary rounded-xl flex items-center justify-center mb-stack-md shadow-sm">
+<span class="material-symbols-outlined text-secondary-container text-4xl" data-weight="fill" style="font-variation-settings: 'FILL' 1;">directions_car</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-primary dark:text-primary-fixed text-center">SparkShine</h1>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant text-center mt-1">Auto Detailing</p>
+</div>
+<!-- Login Form -->
+<form class="w-full flex flex-col gap-stack-md">
+<!-- Full Name Field -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface dark:text-surface mb-stack-sm" for="name">Full Name</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline-variant">person</span>
+<input class="w-full bg-surface-container-lowest dark:bg-inverse-surface border border-outline-variant rounded-lg py-3 pl-10 pr-4 text-on-surface dark:text-surface placeholder:text-outline focus:outline-none focus:border-secondary-container focus:ring-4 focus:ring-secondary-container/20 transition-all font-body-md text-body-md" id="name" placeholder="John Doe" required="" type="text"/>
+</div>
+</div>
+<!-- Email Field -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface dark:text-surface mb-stack-sm" for="email">Email Address</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline-variant">mail</span>
+<input class="w-full bg-surface-container-lowest dark:bg-inverse-surface border border-outline-variant rounded-lg py-3 pl-10 pr-4 text-on-surface dark:text-surface placeholder:text-outline focus:outline-none focus:border-secondary-container focus:ring-4 focus:ring-secondary-container/20 transition-all font-body-md text-body-md" id="email" placeholder="name@example.com" required="" type="email"/>
+</div>
+</div>
+<!-- Password Field -->
+<div>
+<div class="flex justify-between items-center mb-stack-sm">
+<label class="block font-label-md text-label-md text-on-surface dark:text-surface" for="password">Password</label>
+</div>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline-variant">lock</span>
+<input class="w-full bg-surface-container-lowest dark:bg-inverse-surface border border-outline-variant rounded-lg py-3 pl-10 pr-4 text-on-surface dark:text-surface placeholder:text-outline focus:outline-none focus:border-secondary-container focus:ring-4 focus:ring-secondary-container/20 transition-all font-body-md text-body-md" id="password" placeholder="••••••••" required="" type="password"/>
+</div>
+</div>
+<!-- Confirm Password Field -->
+<div>
+<div class="flex justify-between items-center mb-stack-sm">
+<label class="block font-label-md text-label-md text-on-surface dark:text-surface" for="confirm_password">Confirm Password</label>
+</div>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline-variant">lock_clock</span>
+<input class="w-full bg-surface-container-lowest dark:bg-inverse-surface border border-outline-variant rounded-lg py-3 pl-10 pr-4 text-on-surface dark:text-surface placeholder:text-outline focus:outline-none focus:border-secondary-container focus:ring-4 focus:ring-secondary-container/20 transition-all font-body-md text-body-md" id="confirm_password" placeholder="••••••••" required="" type="password"/>
+</div>
+</div>
+<!-- Submit Button -->
+<button class="w-full mt-stack-md bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md py-3 rounded-lg flex justify-center items-center gap-2 transition-all transform hover:scale-[1.02] active:scale-95 shadow-md" type="submit">
+                    Create Account
+                    <span class="material-symbols-outlined">person_add</span>
+</button>
+</form>
+<!-- Sign Up Link -->
+<div class="mt-stack-lg text-center">
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant">
+                    Already have an account? 
+                    <a class="font-label-md text-label-md text-primary dark:text-primary-fixed hover:text-secondary-container transition-colors" href="signup.html">Sign In</a>
+</p>
+</div>
+</div>
+</div>
+<script>
+    const themeToggleBtns = document.querySelectorAll('[data-icon="light_mode"]');
+    const html = document.documentElement;
+    if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        html.classList.add('dark');
+    } else {
+        html.classList.remove('dark');
+    }
+
+    themeToggleBtns.forEach(btn => {
+        btn.addEventListener('click', function() {
+            html.classList.toggle('dark');
+            if (html.classList.contains('dark')) {
+                localStorage.theme = 'dark';
+            } else {
+                localStorage.theme = 'light';
+            }
+        });
+    });
+</script>
+<script>
+    const rtlToggleBtns = document.querySelectorAll('[data-action="toggle_rtl"]');
+    if (localStorage.rtl === 'true') {
+        document.documentElement.dir = 'rtl';
+    } else {
+        document.documentElement.dir = 'ltr';
+    }
+
+    rtlToggleBtns.forEach(btn => {
+        btn.addEventListener('click', function() {
+            if (document.documentElement.dir === 'rtl') {
+                document.documentElement.dir = 'ltr';
+                localStorage.rtl = 'false';
+            } else {
+                document.documentElement.dir = 'rtl';
+                localStorage.rtl = 'true';
+            }
+        });
+    });
+</script>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 800,
+    once: true,
+  });
+</script>
+</body></html>
+
+
+
+
+
+
+
+
+
+
+
+
