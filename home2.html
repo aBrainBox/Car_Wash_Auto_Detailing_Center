@@ -112,6 +112,11 @@
         @keyframes fadeInUp { to { opacity: 1; transform: translateY(0); } }
         @keyframes zoomIn { from { transform: scale(1.05); } to { transform: scale(1); } }
         
+        @keyframes kenburns {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.1); }
+        }
+
         @keyframes float {
             0% { transform: translateY(0px); }
             50% { transform: translateY(-10px); }
@@ -139,9 +144,9 @@
 <a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors font-label-md text-label-md cursor-pointer hover:scale-105 active:scale-95 duration-200" href="contact.html">Contact</a>
 </div>
 <div class="flex items-center gap-4">
-<a href="register.html" class="hidden sm:block bg-secondary text-on-secondary px-4 py-2 rounded font-label-md text-label-md hover:scale-105 transition-transform duration-200 shadow-[0_0_15px_rgba(0,105,113,0.3)]">Sign Up</a>
 <span class="hidden xl:block material-symbols-outlined cursor-pointer text-primary dark:text-primary-fixed hover:text-secondary transition-colors" data-icon="light_mode">light_mode</span>
-<span class="hidden xl:block material-symbols-outlined cursor-pointer text-primary dark:text-primary-fixed hover:text-secondary transition-colors ml-2" data-action="toggle_rtl" title="Toggle RTL">translate</span>
+<span class="hidden xl:block material-symbols-outlined cursor-pointer text-primary dark:text-primary-fixed hover:text-secondary transition-colors" data-action="toggle_rtl" title="Toggle RTL">language</span>
+<a href="register.html" class="hidden sm:block bg-secondary text-on-secondary px-4 py-2 rounded font-label-md text-label-md hover:scale-105 transition-transform duration-200 shadow-[0_0_15px_rgba(0,105,113,0.3)]">Sign Up</a>
 <span class="material-symbols-outlined text-primary dark:text-primary-fixed text-[28px] xl:hidden cursor-pointer ml-2" onclick="document.getElementById('mobileNav').classList.toggle('translate-x-full')">menu</span>
 </div>
 </nav>
@@ -187,7 +192,7 @@
 <span class="text-xs mt-1">Theme</span>
 </a>
 <a class="flex flex-col items-center text-on-surface-variant dark:text-surface-variant cursor-pointer" data-action="toggle_rtl" title="Toggle RTL">
-<span class="material-symbols-outlined">translate</span>
+<span class="material-symbols-outlined">language</span>
 <span class="text-xs mt-1">Lang</span>
 </a>
 <a class="flex flex-col items-center text-on-surface-variant dark:text-surface-variant" href="signup.html">
@@ -202,18 +207,82 @@
 </div>
 <main class="pt-[60px] md:pt-[70px]">
 <!-- Hero Section -->
-<section data-aos="fade-up" class="relative min-h-[921px] flex items-center overflow-hidden">
-<div class="absolute inset-0 z-0 animate-zoom-in" data-alt="A stunning high-resolution, wide-angle shot of a sleek sports car being meticulously pressure-washed in a modern, brightly lit detailing bay. Thick, luxurious white soap foam cascades down the vehicle's dark, glossy exterior, contrasting sharply with the bright, clean environment. The setting implies a premium, professional service center with bright overhead lighting. The visual style is crisp, high-contrast, and corporate modern, emphasizing pristine cleanliness." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAPdrZRI91g0rsIzxt2qkBjKKVWk4dDFLYumydOfXODaDfOTqZ7Ah2WBSoiNeMGyFm0krzOQDWYMMAJsJu8S25s_GVAIhhrPyV57Q7-Up6F7Qh_EkEyNxE9XkkZSRANk8IqhgPs9k5zRpgDU0WoIk3w_Qou6kJXzkVKz76jqGRVeJ7SxdC8DT_l1Y24m5fZYBiJz6pbqroXo-VImj_4XVMejXzTgCRYDrMrWHTRj5g02dgnq5wmDpuY'); background-size: cover; background-position: center;">
-<div class="absolute inset-0 bg-primary/40 backdrop-blur-[2px]"></div>
+<section data-aos="fade-up" class="relative min-h-[90vh] md:min-h-[921px] flex items-center overflow-hidden flex-col justify-center">
+<div class="absolute inset-0 z-0 animate-[kenburns_20s_ease-out_infinite_alternate]" data-alt="A stunning high-resolution, wide-angle shot of a sleek sports car being meticulously pressure-washed in a modern, brightly lit detailing bay. Thick, luxurious white soap foam cascades down the vehicle's dark, glossy exterior, contrasting sharply with the bright, clean environment. The setting implies a premium, professional service center with bright overhead lighting. The visual style is crisp, high-contrast, and corporate modern, emphasizing pristine cleanliness." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAPdrZRI91g0rsIzxt2qkBjKKVWk4dDFLYumydOfXODaDfOTqZ7Ah2WBSoiNeMGyFm0krzOQDWYMMAJsJu8S25s_GVAIhhrPyV57Q7-Up6F7Qh_EkEyNxE9XkkZSRANk8IqhgPs9k5zRpgDU0WoIk3w_Qou6kJXzkVKz76jqGRVeJ7SxdC8DT_l1Y24m5fZYBiJz6pbqroXo-VImj_4XVMejXzTgCRYDrMrWHTRj5g02dgnq5wmDpuY'); background-size: cover; background-position: center;">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-primary/60 to-primary/30 dark:from-on-background dark:via-[#001b3e]/80 dark:to-transparent"></div>
 </div>
-<div class="relative z-10 w-full px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto flex flex-col justify-center animate-fade-in-up">
-<div class="max-w-2xl mx-auto text-center bg-surface/90 dark:bg-inverse-surface/90 dark:bg-on-background/90 backdrop-blur-xl p-8 md:p-12 rounded-2xl border border-white/20 shadow-2xl">
-<h1 class="font-display-lg-mobile md:font-display-lg text-primary dark:text-primary-fixed mb-6 leading-tight">Your Car Deserves the Best.</h1>
-<p class="font-body-lg text-on-surface-variant dark:text-surface-variant mb-10">Professional wash &amp; detailing services — book your peak-hour slot today and drive away with showroom perfection.</p>
-<div class="flex flex-col sm:flex-row justify-center gap-4">
-<button class="bg-secondary hover:bg-secondary/90 text-on-secondary px-8 py-4 rounded-lg font-label-md text-center transition-all shadow-[0_0_15px_rgba(0,105,113,0.3)] hover:scale-105">Book Appointment</button>
-<button class="border-2 border-primary text-primary dark:text-primary-fixed hover:bg-primary/5 px-8 py-4 rounded-lg font-label-md text-center transition-all">View Packages</button>
+<div class="relative z-10 w-full px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto flex flex-col items-center justify-center text-center mt-20">
+    <h1 class="font-display-lg-mobile md:font-display-lg text-white dark:text-primary-fixed mb-6 leading-tight drop-shadow-2xl animate-[fadeInUp_1s_ease-out_0.2s_both]">Your Car Deserves the Best.</h1>
+    <p class="font-body-lg text-white/90 dark:text-surface-variant mb-10 max-w-2xl drop-shadow-md animate-[fadeInUp_1s_ease-out_0.4s_both]">Professional wash &amp; detailing services — book your peak-hour slot today and drive away with showroom perfection.</p>
+    <div class="flex flex-col sm:flex-row justify-center gap-4 animate-[fadeInUp_1s_ease-out_0.6s_both]">
+        <button class="relative overflow-hidden group bg-secondary hover:bg-secondary/90 text-on-secondary px-10 py-4 rounded-lg font-label-md text-center transition-all shadow-[0_0_20px_rgba(0,194,209,0.4)] hover:shadow-[0_0_30px_rgba(0,194,209,0.7)] hover:-translate-y-1">
+            <span class="relative z-10">Book Appointment</span>
+            <div class="absolute inset-0 bg-white/20 transform scale-x-0 group-hover:scale-x-100 transition-transform origin-left duration-500"></div>
+        </button>
+        <button class="border-2 border-white/50 text-white hover:bg-white/10 dark:border-primary-fixed dark:text-primary-fixed dark:hover:bg-primary-fixed/10 px-10 py-4 rounded-lg font-label-md text-center transition-all backdrop-blur-sm">View Packages</button>
+    </div>
 </div>
+<!-- Trust Bar -->
+<div class="relative z-10 w-full max-w-5xl mx-auto mt-20 mb-10 px-4 animate-[fadeInUp_1s_ease-out_0.8s_both]">
+    <div class="glass-panel bg-surface/20 dark:bg-inverse-surface/20 backdrop-blur-xl border border-white/20 rounded-2xl p-6 shadow-2xl flex flex-wrap justify-center md:justify-between items-center gap-6">
+        <div class="flex items-center gap-3 text-white">
+            <span class="material-symbols-outlined text-secondary">verified</span>
+            <span class="font-label-md">Certified Detailers</span>
+        </div>
+        <div class="flex items-center gap-3 text-white">
+            <span class="material-symbols-outlined text-secondary">thumb_up</span>
+            <span class="font-label-md">100% Satisfaction</span>
+        </div>
+        <div class="flex items-center gap-3 text-white">
+            <span class="material-symbols-outlined text-secondary">workspace_premium</span>
+            <span class="font-label-md">10+ Years Experience</span>
+        </div>
+        <div class="flex items-center gap-3 text-white">
+            <span class="material-symbols-outlined text-secondary">star</span>
+            <span class="font-label-md">5.0 Rated Service</span>
+        </div>
+    </div>
+</div>
+</section>
+<!-- The SparkShine Standard -->
+<section data-aos="fade-up" class="py-section-mobile md:py-section-desktop px-margin-mobile md:px-margin-desktop bg-surface dark:bg-on-background max-w-screen-2xl mx-auto w-full">
+<div class="text-center mb-stack-lg reveal">
+<h2 class="font-headline-lg text-headline-lg text-primary dark:text-primary-fixed">The SparkShine Standard</h2>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant mt-stack-sm">Precision in every detail.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter max-w-7xl mx-auto">
+<!-- Card 1 -->
+<div class="bg-surface dark:bg-inverse-surface rounded-xl border border-surface-variant dark:border-white/10 shadow-lg hover:-translate-y-2 transition-transform duration-300 reveal stagger-1 overflow-hidden flex flex-col">
+    <div class="h-56 w-full overflow-hidden">
+        <img src="precision_polishing.png" alt="Precision Polishing" class="w-full h-full object-cover transform hover:scale-110 transition-transform duration-500">
+    </div>
+    <div class="p-stack-md flex-grow">
+        <span class="material-symbols-outlined text-4xl text-secondary mb-stack-sm" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+        <h3 class="font-headline-md text-headline-md text-primary dark:text-primary-fixed mb-stack-sm">Precision Polishing</h3>
+        <p class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant">Restoring clarity and depth to your clear coat, removing imperfections for a flawless finish.</p>
+    </div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface dark:bg-inverse-surface rounded-xl border border-surface-variant dark:border-white/10 shadow-lg hover:-translate-y-2 transition-transform duration-300 reveal stagger-2 overflow-hidden flex flex-col">
+    <div class="h-56 w-full overflow-hidden">
+        <img src="ceramic_shield.png" alt="Ceramic Shield" class="w-full h-full object-cover transform hover:scale-110 transition-transform duration-500">
+    </div>
+    <div class="p-stack-md flex-grow">
+        <span class="material-symbols-outlined text-4xl text-secondary mb-stack-sm" style="font-variation-settings: 'FILL' 1;">shield</span>
+        <h3 class="font-headline-md text-headline-md text-primary dark:text-primary-fixed mb-stack-sm">Ceramic Shield</h3>
+        <p class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant">Advanced nanoceramic coatings providing years of durable protection and extreme gloss.</p>
+    </div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface dark:bg-inverse-surface rounded-xl border border-surface-variant dark:border-white/10 shadow-lg hover:-translate-y-2 transition-transform duration-300 reveal stagger-3 overflow-hidden flex flex-col">
+    <div class="h-56 w-full overflow-hidden">
+        <img src="interior_mastery.png" alt="Interior Mastery" class="w-full h-full object-cover transform hover:scale-110 transition-transform duration-500">
+    </div>
+    <div class="p-stack-md flex-grow">
+        <span class="material-symbols-outlined text-4xl text-secondary mb-stack-sm" style="font-variation-settings: 'FILL' 1;">chair</span>
+        <h3 class="font-headline-md text-headline-md text-primary dark:text-primary-fixed mb-stack-sm">Interior Mastery</h3>
+        <p class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant">Deep cleaning, conditioning, and protection for all interior surfaces, restoring a factory-fresh feel.</p>
+    </div>
 </div>
 </div>
 </section>
