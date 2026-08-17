@@ -126,44 +126,51 @@ void main() {
 </div>
 <!-- STITCH_SHADER_END:ANIMATION_33 -->
 <script>
-    const themeToggleBtns = document.querySelectorAll('[data-icon="light_mode"]');
-    const html = document.documentElement;
-    if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
-        html.classList.add('dark');
-    } else {
-        html.classList.remove('dark');
-    }
+    (function() {
+        function updateThemeIcons(theme) {
+            const icons = document.querySelectorAll('[data-icon="light_mode"] span');
+            icons.forEach(icon => {
+                icon.textContent = theme === 'light' ? 'dark_mode' : 'light_mode';
+            });
+        }
 
-    themeToggleBtns.forEach(btn => {
-        btn.addEventListener('click', function() {
-            html.classList.toggle('dark');
-            if (html.classList.contains('dark')) {
-                localStorage.theme = 'dark';
-            } else {
-                localStorage.theme = 'light';
-            }
-        });
-    });
-</script>
-<script>
-    const rtlToggleBtns = document.querySelectorAll('[data-action="toggle_rtl"]');
-    if (localStorage.rtl === 'true') {
-        document.documentElement.dir = 'rtl';
-    } else {
-        document.documentElement.dir = 'ltr';
-    }
+        const currentTheme = localStorage.getItem('theme') || 'dark';
+        document.documentElement.setAttribute('data-theme', currentTheme);
+        if (currentTheme === 'light') {
+            document.documentElement.classList.add('light');
+            document.documentElement.classList.remove('dark');
+        } else {
+            document.documentElement.classList.add('dark');
+            document.documentElement.classList.remove('light');
+        }
+        updateThemeIcons(currentTheme);
 
-    rtlToggleBtns.forEach(btn => {
-        btn.addEventListener('click', function() {
-            if (document.documentElement.dir === 'rtl') {
-                document.documentElement.dir = 'ltr';
-                localStorage.rtl = 'false';
-            } else {
-                document.documentElement.dir = 'rtl';
-                localStorage.rtl = 'true';
-            }
+        const themeToggleBtns = document.querySelectorAll('[data-icon="light_mode"]');
+        themeToggleBtns.forEach(btn => {
+            btn.addEventListener('click', function() {
+                const isLight = document.documentElement.classList.contains('light');
+                const newTheme = isLight ? 'dark' : 'light';
+                document.documentElement.setAttribute('data-theme', newTheme);
+                document.documentElement.classList.toggle('light', !isLight);
+                document.documentElement.classList.toggle('dark', isLight);
+                localStorage.setItem('theme', newTheme);
+                updateThemeIcons(newTheme);
+            });
         });
-    });
+
+        const rtlToggleBtns = document.querySelectorAll('[data-action="toggle_rtl"]');
+        rtlToggleBtns.forEach(btn => {
+            btn.addEventListener('click', function() {
+                const currentDir = document.documentElement.dir || 'ltr';
+                const newDir = currentDir === 'rtl' ? 'ltr' : 'rtl';
+                document.documentElement.dir = newDir;
+                localStorage.setItem('rtl', newDir === 'rtl' ? 'true' : 'false');
+            });
+        });
+        if (localStorage.getItem('rtl') === 'true') {
+            document.documentElement.dir = 'rtl';
+        }
+    })();
 </script>
 
 <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>

@@ -3,12 +3,28 @@
 <head>
     <meta charset="utf-8"/>
     <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-    <title>Contact Studio Concierge | SparkShine Auto Detailing</title>
+    <title>Contact Studio Concierge | Shine Auto Detailing</title>
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
     <link rel="stylesheet" href="styles.css"/>
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"/>
     <link rel="icon" type="image/svg+xml" href="favicon.svg"/>
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('theme') || 'dark';
+            document.documentElement.setAttribute('data-theme', savedTheme);
+            if (savedTheme === 'light') {
+                document.documentElement.classList.add('light');
+                document.documentElement.classList.remove('dark');
+            } else {
+                document.documentElement.classList.add('dark');
+                document.documentElement.classList.remove('light');
+            }
+            if (localStorage.getItem('rtl') === 'true') {
+                document.documentElement.dir = 'rtl';
+            }
+        })();
+    </script>
 </head>
 <body class="bg-[#07090E] text-[#F0F4F8] font-inter min-h-screen flex flex-col relative selection:bg-[#00F2FE] selection:text-[#07090E]">
 
@@ -22,7 +38,7 @@
                     <span class="material-symbols-outlined text-[#07090E] font-bold text-2xl">auto_awesome</span>
                 </div>
                 <div class="flex flex-col">
-                    <span class="font-syne font-extrabold text-2xl tracking-tight text-white group-hover:text-[#00F2FE] transition-colors">SPARKSHINE</span>
+                    <span class="font-syne font-extrabold text-2xl tracking-tight text-white group-hover:text-[#00F2FE] transition-colors">SHINE</span>
                     <span class="font-outfit text-[10px] tracking-[0.2em] text-[#00F2FE] uppercase font-semibold">STUDIO CONCIERGE</span>
                 </div>
             </a>
@@ -37,39 +53,56 @@
                 <a class="text-[#00F2FE] font-semibold border-b-2 border-[#00F2FE] pb-1 transition-all" href="contact.html">Contact</a>
             </div>
 
-            <div class="flex items-center gap-4">
-                <button data-icon="light_mode" class="w-10 h-10 rounded-xl glass-input flex items-center justify-center hover:border-[#00F2FE] hover:text-[#00F2FE]">
-                    <span class="material-symbols-outlined text-lg">light_mode</span>
-                </button>
-                <button data-action="toggle_rtl" class="w-10 h-10 rounded-xl glass-input flex items-center justify-center hover:border-[#00F2FE] hover:text-[#00F2FE]">
-                    <span class="material-symbols-outlined text-lg">language</span>
-                </button>
-                <a href="appointment.html" class="hidden sm:inline-flex btn-shimmer bg-gradient-to-r from-[#00F2FE] to-[#4FACFE] text-[#07090E] font-outfit font-bold text-sm px-6 py-2.5 rounded-xl shadow-[0_0_25px_rgba(0,242,254,0.4)]">
-                    BOOK SERVICE
-                </a>
-                <button onclick="document.getElementById('mobileNav').classList.toggle('translate-x-full')" class="lg:hidden w-10 h-10 rounded-xl glass-input flex items-center justify-center text-white">
-                    <span class="material-symbols-outlined">menu</span>
+            <div class="flex items-center gap-2 sm:gap-4">
+                <div class="hidden lg:flex items-center gap-2">
+                    <button data-icon="light_mode" class="w-10 h-10 rounded-xl glass-input flex items-center justify-center hover:border-[#00F2FE] hover:text-[#00F2FE]">
+                        <span class="material-symbols-outlined text-lg">light_mode</span>
+                    </button>
+                    <button data-action="toggle_rtl" class="w-10 h-10 rounded-xl glass-input flex items-center justify-center hover:border-[#00F2FE] hover:text-[#00F2FE]">
+                        <span class="material-symbols-outlined text-lg">language</span>
+                    </button>
+                </div>
+                <button onclick="document.getElementById('mobileNav').classList.toggle('translate-x-full')" class="lg:hidden w-10 h-10 rounded-xl bg-[#00F2FE]/10 border border-[#00F2FE]/40 text-[#00F2FE] flex items-center justify-center hover:bg-[#00F2FE] hover:text-[#07090E] transition-all shadow-[0_0_15px_rgba(0,242,254,0.3)] shrink-0" aria-label="Toggle Navigation Menu">
+                    <svg class="w-6 h-6 stroke-current" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
                 </button>
             </div>
         </div>
     </nav>
 
     <!-- Mobile Drawer -->
-    <div id="mobileNav" class="lg:hidden fixed right-0 top-0 h-full w-72 z-[60] glass-card border-l border-white/10 p-6 flex flex-col transition-transform duration-300 translate-x-full">
-        <div class="flex justify-between items-center mb-8">
-            <span class="font-syne font-bold text-xl text-white">SPARKSHINE</span>
-            <button onclick="document.getElementById('mobileNav').classList.add('translate-x-full')" class="text-white">
-                <span class="material-symbols-outlined">close</span>
-            </button>
+    <div id="mobileNav" class="lg:hidden fixed right-0 top-0 h-full w-72 z-[60] glass-card border-l border-white/10 p-6 flex flex-col justify-between transition-transform duration-300 translate-x-full">
+        <div>
+            <div class="flex justify-between items-center mb-8">
+                <span class="font-syne font-bold text-xl text-white">SHINE</span>
+                <button onclick="document.getElementById('mobileNav').classList.add('translate-x-full')" class="text-white p-1">
+                    <span class="material-symbols-outlined text-2xl">close</span>
+                </button>
+            </div>
+            <div class="flex flex-col gap-3 font-outfit text-base">
+                <a href="index.html" class="text-[#94A3B8] hover:text-white py-2 border-b border-white/5">Home</a>
+                <a href="home2.html" class="text-[#94A3B8] hover:text-white py-2 border-b border-white/5">Home 2</a>
+                <a href="services.html" class="text-[#94A3B8] hover:text-white py-2 border-b border-white/5">Services</a>
+                <a href="gallery.html" class="text-[#94A3B8] hover:text-white py-2 border-b border-white/5">Gallery</a>
+                <a href="blog.html" class="text-[#94A3B8] hover:text-white py-2 border-b border-white/5">Journal</a>
+                <a href="appointment.html" class="text-[#94A3B8] hover:text-white py-2 border-b border-white/5">Booking</a>
+                <a href="contact.html" class="text-[#00F2FE] font-semibold py-2 border-b border-white/5">Contact</a>
+            </div>
         </div>
-        <div class="flex flex-col gap-4 font-outfit text-base">
-            <a href="index.html" class="text-[#94A3B8] hover:text-white py-2">Home</a>
-            <a href="home2.html" class="text-[#94A3B8] hover:text-white py-2">Studio</a>
-            <a href="services.html" class="text-[#94A3B8] hover:text-white py-2">Services</a>
-            <a href="gallery.html" class="text-[#94A3B8] hover:text-white py-2">Gallery</a>
-            <a href="blog.html" class="text-[#94A3B8] hover:text-white py-2">Journal</a>
-            <a href="appointment.html" class="text-[#94A3B8] hover:text-white py-2">Booking</a>
-            <a href="contact.html" class="text-[#00F2FE] font-semibold py-2">Contact</a>
+
+        <!-- Mobile Drawer Controls & Actions -->
+        <div class="pt-6 border-t border-white/10 flex flex-col gap-4">
+            <div class="flex items-center justify-between gap-3">
+                <button data-icon="light_mode" class="flex-1 glass-input py-2.5 px-3 rounded-xl flex items-center justify-center gap-2 text-xs font-bold hover:border-[#00F2FE] transition-all">
+                    <span class="material-symbols-outlined text-base">light_mode</span>
+                    <span>Theme</span>
+                </button>
+                <button data-action="toggle_rtl" class="flex-1 glass-input py-2.5 px-3 rounded-xl flex items-center justify-center gap-2 text-xs font-bold hover:border-[#00F2FE] transition-all">
+                    <span class="material-symbols-outlined text-base">language</span>
+                    <span>Language</span>
+                </button>
+            </div>
         </div>
     </div>
 
@@ -113,7 +146,7 @@
                         <span class="material-symbols-outlined text-2xl">mail</span>
                     </div>
                     <h3 class="font-syne font-bold text-xl text-white mb-2">Direct Concierge Email</h3>
-                    <p class="text-sm text-[#94A3B8]">concierge@sparkshine.com</p>
+                    <p class="text-sm text-[#94A3B8]">concierge@shine.com</p>
                 </div>
             </div>
 
@@ -175,9 +208,42 @@
         </div>
     </div>
 
-    <!-- Footer -->
-    <footer class="bg-[#04060A] border-t border-white/10 py-12 text-center text-[#94A3B8] font-outfit text-sm">
-        <p>© 2026 SparkShine Detailing Studio. All rights reserved.</p>
+    <!-- Global Footer -->
+    <footer class="bg-[#04060A] border-t border-white/10 pt-16 pb-12 font-outfit text-sm text-[#94A3B8]">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+            <div>
+                <div class="font-syne font-extrabold text-2xl text-white mb-4">SHINE</div>
+                <p class="leading-relaxed mb-4">Elevating automotive perfection through meticulous detailing, advanced paint correction, and premium ceramic coatings.</p>
+                <div class="text-xs text-[#00F2FE]">© 2026 Shine Detailing Studio. All rights reserved.</div>
+            </div>
+            <div>
+                <h4 class="font-syne font-bold text-white text-base mb-4">QUICK NAVIGATION</h4>
+                <ul class="space-y-2">
+                    <li><a href="index.html" class="hover:text-[#00F2FE] transition-colors">Home</a></li>
+                    <li><a href="home2.html" class="hover:text-[#00F2FE] transition-colors">Home 2</a></li>
+                    <li><a href="services.html" class="hover:text-[#00F2FE] transition-colors">Services &amp; Pricing</a></li>
+                    <li><a href="gallery.html" class="hover:text-[#00F2FE] transition-colors">Before &amp; After Gallery</a></li>
+                    <li><a href="blog.html" class="hover:text-[#00F2FE] transition-colors">Detailing Journal</a></li>
+                    <li><a href="appointment.html" class="hover:text-[#00F2FE] transition-colors">Booking Concierge</a></li>
+                    <li><a href="contact.html" class="hover:text-[#00F2FE] transition-colors">Contact Studio</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-syne font-bold text-white text-base mb-4">STUDIO SERVICES</h4>
+                <ul class="space-y-2">
+                    <li><a href="services.html" class="hover:text-[#00F2FE] transition-colors">Paint Correction</a></li>
+                    <li><a href="services.html" class="hover:text-[#00F2FE] transition-colors">9H Ceramic Shield</a></li>
+                    <li><a href="services.html" class="hover:text-[#00F2FE] transition-colors">Interior Restoration</a></li>
+                    <li><a href="services.html" class="hover:text-[#00F2FE] transition-colors">Engine Bay Detail</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-syne font-bold text-white text-base mb-4">STUDIO CONCIERGE</h4>
+                <p class="mb-2">123 Premium Wash Drive, Beverly Hills, CA</p>
+                <p class="mb-2">Phone: (555) 123-4567</p>
+                <p>Email: concierge@shine.com</p>
+            </div>
+        </div>
     </footer>
 
     <script>
@@ -187,6 +253,44 @@
             modal.classList.remove('hidden');
             modal.classList.add('flex');
         }
+    </script>
+
+    <!-- Theme & RTL Toggles -->
+    <script>
+        (function() {
+            function updateThemeIcons(theme) {
+                const icons = document.querySelectorAll('[data-icon="light_mode"] span');
+                icons.forEach(icon => {
+                    icon.textContent = theme === 'light' ? 'dark_mode' : 'light_mode';
+                });
+            }
+
+            const currentTheme = localStorage.getItem('theme') || 'dark';
+            updateThemeIcons(currentTheme);
+
+            const themeToggleBtns = document.querySelectorAll('[data-icon="light_mode"]');
+            themeToggleBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const isLight = document.documentElement.classList.contains('light');
+                    const newTheme = isLight ? 'dark' : 'light';
+                    document.documentElement.setAttribute('data-theme', newTheme);
+                    document.documentElement.classList.toggle('light', !isLight);
+                    document.documentElement.classList.toggle('dark', isLight);
+                    localStorage.setItem('theme', newTheme);
+                    updateThemeIcons(newTheme);
+                });
+            });
+
+            const rtlToggleBtns = document.querySelectorAll('[data-action="toggle_rtl"]');
+            rtlToggleBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const currentDir = document.documentElement.dir || 'ltr';
+                    const newDir = currentDir === 'rtl' ? 'ltr' : 'rtl';
+                    document.documentElement.dir = newDir;
+                    localStorage.setItem('rtl', newDir === 'rtl' ? 'true' : 'false');
+                });
+            });
+        })();
     </script>
 
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
