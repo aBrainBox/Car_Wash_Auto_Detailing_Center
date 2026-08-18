@@ -69,7 +69,7 @@
                 <a href="appointment.html" class="hidden xl:inline-flex btn-shimmer bg-gradient-to-r from-[#00F2FE] to-[#4FACFE] text-[#07090E] font-outfit font-bold text-xs sm:text-sm px-5 py-2.5 rounded-xl shadow-[0_0_25px_rgba(0,242,254,0.4)] hover:shadow-[0_0_35px_rgba(0,242,254,0.7)] transition-all transform hover:-translate-y-0.5">
                     BOOK STUDIO
                 </a>
-                <button onclick="document.getElementById('mobileNav').classList.toggle('translate-x-full')" class="xl:hidden w-10 h-10 rounded-xl bg-[#00F2FE]/10 border border-[#00F2FE]/40 text-[#00F2FE] flex items-center justify-center hover:bg-[#00F2FE] hover:text-[#07090E] transition-all shadow-[0_0_15px_rgba(0,242,254,0.3)] shrink-0" aria-label="Toggle Navigation Menu">
+                <button onclick="toggleMobileMenu()" class="xl:hidden w-10 h-10 rounded-xl bg-[#00F2FE]/10 border border-[#00F2FE]/40 text-[#00F2FE] flex items-center justify-center hover:bg-[#00F2FE] hover:text-[#07090E] transition-all shadow-[0_0_15px_rgba(0,242,254,0.3)] shrink-0" aria-label="Toggle Navigation Menu">
                     <svg class="w-6 h-6 stroke-current" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
                     </svg>
@@ -78,23 +78,26 @@
         </div>
     </nav>
 
+        <!-- Mobile Drawer Backdrop Overlay -->
+    <div id="mobileNavOverlay" onclick="closeMobileMenu()" class="xl:hidden fixed inset-0 bg-black/60 backdrop-blur-sm z-[55] opacity-0 pointer-events-none transition-opacity duration-300"></div>
+
     <!-- Mobile Drawer -->
     <div id="mobileNav" class="xl:hidden fixed right-0 top-0 h-full w-72 z-[60] glass-card border-l border-white/10 p-6 flex flex-col justify-between transition-transform duration-300 translate-x-full">
         <div>
             <div class="flex justify-between items-center mb-8">
                 <span class="font-syne font-bold text-xl text-white">SHINE</span>
-                <button onclick="document.getElementById('mobileNav').classList.add('translate-x-full')" class="text-white p-1">
-                    <span class="material-symbols-outlined text-2xl">close</span>
+                <button onclick="closeMobileMenu()" class="text-white p-2 rounded-lg hover:bg-white/10 transition-colors cursor-pointer" aria-label="Close Menu">
+                    <span class="material-symbols-outlined text-2xl block">close</span>
                 </button>
             </div>
             <div class="flex flex-col gap-3 font-outfit text-base">
-                <a href="index.html" class="text-[#94A3B8] hover:text-white py-2 border-b border-white/5">Home</a>
-                <a href="home2.html" class="text-[#00F2FE] font-semibold py-2 border-b border-white/5">Home 2</a>
-                <a href="services.html" class="text-[#94A3B8] hover:text-white py-2 border-b border-white/5">Services</a>
-                <a href="gallery.html" class="text-[#94A3B8] hover:text-white py-2 border-b border-white/5">Gallery</a>
-                <a href="blog.html" class="text-[#94A3B8] hover:text-white py-2 border-b border-white/5">Journal</a>
-                <a href="appointment.html" class="text-[#94A3B8] hover:text-white py-2 border-b border-white/5">Booking</a>
-                <a href="contact.html" class="text-[#94A3B8] hover:text-white py-2 border-b border-white/5">Contact</a>
+                <a onclick="closeMobileMenu()" href="index.html" class="text-[#94A3B8] hover:text-white py-2 border-b border-white/5">Home</a>
+                <a onclick="closeMobileMenu()" href="home2.html" class="text-[#00F2FE] font-semibold py-2 border-b border-white/5">Home 2</a>
+                <a onclick="closeMobileMenu()" href="services.html" class="text-[#94A3B8] hover:text-white py-2 border-b border-white/5">Services</a>
+                <a onclick="closeMobileMenu()" href="gallery.html" class="text-[#94A3B8] hover:text-white py-2 border-b border-white/5">Gallery</a>
+                <a onclick="closeMobileMenu()" href="blog.html" class="text-[#94A3B8] hover:text-white py-2 border-b border-white/5">Journal</a>
+                <a onclick="closeMobileMenu()" href="appointment.html" class="text-[#94A3B8] hover:text-white py-2 border-b border-white/5">Booking</a>
+                <a onclick="closeMobileMenu()" href="contact.html" class="text-[#94A3B8] hover:text-white py-2 border-b border-white/5">Contact</a>
             </div>
         </div>
 
@@ -110,7 +113,7 @@
                     <span>RTL / LTR</span>
                 </button>
             </div>
-            <a href="appointment.html" class="btn-shimmer bg-gradient-to-r from-[#00F2FE] to-[#4FACFE] text-[#07090E] text-center font-outfit font-bold text-xs py-3 rounded-xl shadow-lg">
+            <a onclick="closeMobileMenu()" href="appointment.html" class="btn-shimmer bg-gradient-to-r from-[#00F2FE] to-[#4FACFE] text-[#07090E] text-center font-outfit font-bold text-xs py-3 rounded-xl shadow-lg">
                 BOOK STUDIO NOW
             </a>
         </div>
@@ -151,7 +154,7 @@
             <!-- Right Showcase Box -->
             <div class="lg:col-span-6 xl:col-span-5 relative" data-aos="fade-left">
                 <div class="glass-card rounded-3xl p-6 relative overflow-hidden border border-[#00F2FE]/30 glow-box-cyan animate-float-slow">
-                    <img src="https://i.pinimg.com/736x/27/dd/2c/27dd2ca27e7142f045b8f0bb51fd93d5.jpg" alt="Studio Facility" class="w-full h-80 object-cover rounded-2xl mb-6 shadow-2xl"/>
+                    <img src="booking_studio_reveal.png" alt="Studio Facility" class="w-full h-80 object-cover rounded-2xl mb-6 shadow-2xl"/>
                     <div class="flex flex-col sm:flex-row justify-between items-start sm:items-end gap-4">
                         <div>
                             <span class="text-xs font-outfit uppercase tracking-widest text-[#00F2FE] font-bold block mb-1">CLIMATE CONTROLLED • 22°C</span>
@@ -219,62 +222,65 @@
         </div>
     </section>
 
-    <!-- Studio Core Pillars Showcase -->
+    <!-- Studio Core Technology Pillars Showcase -->
     <section class="py-16 max-w-7xl mx-auto px-6 w-full">
         <div class="text-center mb-16" data-aos="fade-up">
-            <span class="badge-neon px-4 py-1.5 rounded-full text-xs">MASTER CAPABILITIES</span>
-            <h2 class="font-syne font-extrabold text-3xl sm:text-5xl text-white mt-4">STUDIO EXCELLENCE PILLARS</h2>
-            <p class="text-[#94A3B8] max-w-xl mx-auto mt-3">High-precision care tailored for exotic supercar finishes.</p>
+            <span class="badge-neon px-4 py-1.5 rounded-full text-xs">HIGH-TECH STUDIO EQUIPMENT</span>
+            <h2 class="font-syne font-extrabold text-3xl sm:text-5xl text-white mt-4">ADVANCED STUDIO TECHNOLOGIES</h2>
+            <p class="text-[#94A3B8] max-w-xl mx-auto mt-3">Pioneering clean-room laser scanning, infrared curing, &amp; enclosed transport for rare hypercars.</p>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Tech Card 1 -->
             <div class="glass-card rounded-2xl p-6 flex flex-col justify-between items-center text-center group" data-aos="fade-up" data-aos-delay="100">
                 <div class="flex flex-col items-center w-full">
                     <div class="relative rounded-xl overflow-hidden mb-6 h-52 w-full border border-white/10 shadow-lg">
-                        <img src="paint_correction_card.png" alt="Precision Paint Correction" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"/>
+                        <img src="step3_light_inspection.png" alt="Ultrasonic Surface Scanning" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"/>
                         <div class="absolute top-4 left-4 w-10 h-10 rounded-xl bg-[#00F2FE]/20 backdrop-blur-md border border-[#00F2FE]/40 flex items-center justify-center text-[#00F2FE]">
-                            <span class="material-symbols-outlined text-2xl">auto_awesome</span>
+                            <span class="material-symbols-outlined text-2xl">center_focus_strong</span>
                         </div>
                     </div>
-                    <h3 class="font-syne font-bold text-2xl text-white mb-3 text-center group-hover:text-[#00F2FE] transition-colors">Precision Paint Correction</h3>
-                    <p class="text-[#94A3B8] text-sm leading-relaxed mb-6 text-center">Meticulous multi-stage machine compounding removing up to 99% of surface swirl marks, scratches, and etching.</p>
+                    <h3 class="font-syne font-bold text-2xl text-white mb-3 text-center group-hover:text-[#00F2FE] transition-colors">Ultrasonic Surface Scanning</h3>
+                    <p class="text-[#94A3B8] text-sm leading-relaxed mb-6 text-center">Sub-micron digital laser scanning mapping clear-coat density &amp; surface defect depth prior to machine compounding.</p>
                 </div>
                 <a href="services.html" class="inline-flex items-center justify-center gap-2 text-[#00F2FE] font-outfit font-semibold hover:gap-4 transition-all mx-auto">
-                    <span>EXPLORE CORRECTION</span>
+                    <span>EXPLORE SCANNING TECH</span>
                     <span class="material-symbols-outlined text-sm">arrow_forward</span>
                 </a>
             </div>
 
+            <!-- Tech Card 2 -->
             <div class="glass-card rounded-2xl p-6 flex flex-col justify-between items-center text-center border-[#00F2FE]/30 shadow-[0_0_30px_rgba(0,242,254,0.1)] group" data-aos="fade-up" data-aos-delay="200">
                 <div class="flex flex-col items-center w-full">
                     <div class="relative rounded-xl overflow-hidden mb-6 h-52 w-full border border-[#00F2FE]/20 shadow-lg">
-                        <img src="ceramic_shield_card.png" alt="9H Nanoceramic Shield" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"/>
+                        <img src="step6_infrared_curing.png" alt="Infrared Shortwave Curing" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"/>
                         <div class="absolute top-4 left-4 w-10 h-10 rounded-xl bg-[#00F2FE]/20 backdrop-blur-md border border-[#00F2FE]/40 flex items-center justify-center text-[#00F2FE]">
-                            <span class="material-symbols-outlined text-2xl">shield</span>
+                            <span class="material-symbols-outlined text-2xl">wb_incandescent</span>
                         </div>
                     </div>
-                    <h3 class="font-syne font-bold text-2xl text-white mb-3 text-center group-hover:text-[#00F2FE] transition-colors">9H Nanoceramic Shield</h3>
-                    <p class="text-[#94A3B8] text-sm leading-relaxed mb-6 text-center">Extreme hydrophobic barriers shielding clear coat against UV oxidation, chemical fallout, and grime.</p>
+                    <h3 class="font-syne font-bold text-2xl text-white mb-3 text-center group-hover:text-[#00F2FE] transition-colors">Infrared Shortwave Curing</h3>
+                    <p class="text-[#94A3B8] text-sm leading-relaxed mb-6 text-center">Climate-controlled 22°C clean room equipped with IR thermal lamps for 100% permanent ceramic molecular cross-linking.</p>
                 </div>
                 <a href="services.html" class="inline-flex items-center justify-center gap-2 text-[#00F2FE] font-outfit font-semibold hover:gap-4 transition-all mx-auto">
-                    <span>DISCOVER CERAMIC</span>
+                    <span>DISCOVER CLEAN BAYS</span>
                     <span class="material-symbols-outlined text-sm">arrow_forward</span>
                 </a>
             </div>
 
+            <!-- Tech Card 3 -->
             <div class="glass-card rounded-2xl p-6 flex flex-col justify-between items-center text-center group" data-aos="fade-up" data-aos-delay="300">
                 <div class="flex flex-col items-center w-full">
                     <div class="relative rounded-xl overflow-hidden mb-6 h-52 w-full border border-white/10 shadow-lg">
-                        <img src="interior_mastery_card.png" alt="Bespoke Interior Mastery" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"/>
+                        <img src="booking_concierge_transport.png" alt="White-Glove Enclosed Transport" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"/>
                         <div class="absolute top-4 left-4 w-10 h-10 rounded-xl bg-[#00F2FE]/20 backdrop-blur-md border border-[#00F2FE]/40 flex items-center justify-center text-[#00F2FE]">
-                            <span class="material-symbols-outlined text-2xl">chair</span>
+                            <span class="material-symbols-outlined text-2xl">local_shipping</span>
                         </div>
                     </div>
-                    <h3 class="font-syne font-bold text-2xl text-white mb-3 text-center group-hover:text-[#00F2FE] transition-colors">Bespoke Interior Care</h3>
-                    <p class="text-[#94A3B8] text-sm leading-relaxed mb-6 text-center">Deep steam extraction, fine leather feeding, Alcantara revival, and antimicrobial interior protection.</p>
+                    <h3 class="font-syne font-bold text-2xl text-white mb-3 text-center group-hover:text-[#00F2FE] transition-colors">White-Glove Enclosed Transport</h3>
+                    <p class="text-[#94A3B8] text-sm leading-relaxed mb-6 text-center">GPS-tracked hydraulic enclosed transport for rare exotic hypercars, supercar fleets, and vintage classic vehicles.</p>
                 </div>
-                <a href="services.html" class="inline-flex items-center justify-center gap-2 text-[#00F2FE] font-outfit font-semibold hover:gap-4 transition-all mx-auto">
-                    <span>EXPLORE INTERIOR</span>
+                <a href="appointment.html" class="inline-flex items-center justify-center gap-2 text-[#00F2FE] font-outfit font-semibold hover:gap-4 transition-all mx-auto">
+                    <span>REQUEST TRANSPORT</span>
                     <span class="material-symbols-outlined text-sm">arrow_forward</span>
                 </a>
             </div>
@@ -404,11 +410,12 @@
     <section class="py-24 bg-[#0A0E17] border-t border-white/10">
         <div class="max-w-7xl mx-auto px-6">
             <div class="text-center mb-16" data-aos="fade-up">
-                <span class="badge-neon px-4 py-1.5 rounded-full text-xs">CLIENT REVIEWS</span>
-                <h2 class="font-syne font-extrabold text-3xl sm:text-5xl text-white mt-4">TRUSTED BY COLLECTORS</h2>
+                <span class="badge-neon px-4 py-1.5 rounded-full text-xs">HYPERCAR REVIEWS</span>
+                <h2 class="font-syne font-extrabold text-3xl sm:text-5xl text-white mt-4">TRUSTED BY GLOBAL COLLECTORS</h2>
             </div>
 
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
+                <!-- Review 1 -->
                 <div class="glass-card rounded-2xl p-8 flex flex-col justify-between h-full text-center" data-aos="fade-up" data-aos-delay="100">
                     <div class="flex flex-col items-center">
                         <div class="flex items-center justify-center gap-1 text-[#00F2FE] mb-4">
@@ -419,18 +426,19 @@
                             <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
                         </div>
                         <p class="text-base sm:text-lg text-[#F0F4F8] italic mb-6 leading-relaxed text-center">
-                            "Shine treated my Porsche GT3 RS like a work of art. The paint correction took away every single swirl mark and the ceramic coating gloss is breathtaking."
+                            "The clean-room environment and shortwave infrared curing bay at Shine's Studio 2 are unrivaled. They delivered my Bugatti Chiron Pur Sport with zero optical haze and mirror depth. Truly a scientific masterpiece."
                         </p>
                     </div>
                     <div class="flex flex-col items-center justify-center text-center gap-3 mt-auto pt-4 border-t border-white/10 w-full">
-                        <img src="michael_avatar.png" alt="Michael T." class="w-12 h-12 sm:w-14 sm:h-14 rounded-full object-cover border-2 border-[#00F2FE] shadow-[0_0_15px_rgba(0,242,254,0.4)]"/>
+                        <img src="michael_avatar.png" alt="Alexander V." class="w-12 h-12 sm:w-14 sm:h-14 rounded-full object-cover border-2 border-[#00F2FE] shadow-[0_0_15px_rgba(0,242,254,0.4)]"/>
                         <div class="text-center">
-                            <div class="font-syne font-bold text-white text-base sm:text-lg">Michael T.</div>
-                            <div class="text-xs text-[#94A3B8]">Porsche GT3 RS Owner • Beverly Hills</div>
+                            <div class="font-syne font-bold text-white text-base sm:text-lg">Alexander V.</div>
+                            <div class="text-xs text-[#94A3B8]">Bugatti Chiron Pur Sport Collector • Montecito</div>
                         </div>
                     </div>
                 </div>
 
+                <!-- Review 2 -->
                 <div class="glass-card rounded-2xl p-8 flex flex-col justify-between h-full text-center" data-aos="fade-up" data-aos-delay="200">
                     <div class="flex flex-col items-center">
                         <div class="flex items-center justify-center gap-1 text-[#00F2FE] mb-4">
@@ -441,14 +449,14 @@
                             <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
                         </div>
                         <p class="text-base sm:text-lg text-[#F0F4F8] italic mb-6 leading-relaxed text-center">
-                            "The level of cleanliness and technical knowledge here is insane. Water literally glides off my McLaren now like magic. Worth every dollar."
+                            "Their 360° diagnostic protocol gave me complete confidence before any polishing began on my Regera. The enclosed hydraulic transport and 9H dual-layer nanoceramic protection are second to none!"
                         </p>
                     </div>
                     <div class="flex flex-col items-center justify-center text-center gap-3 mt-auto pt-4 border-t border-white/10 w-full">
-                        <img src="sarah_avatar.png" alt="Sarah J." class="w-12 h-12 sm:w-14 sm:h-14 rounded-full object-cover border-2 border-[#00F2FE] shadow-[0_0_15px_rgba(0,242,254,0.4)]"/>
+                        <img src="sarah_avatar.png" alt="Elena Rostova" class="w-12 h-12 sm:w-14 sm:h-14 rounded-full object-cover border-2 border-[#00F2FE] shadow-[0_0_15px_rgba(0,242,254,0.4)]"/>
                         <div class="text-center">
-                            <div class="font-syne font-bold text-white text-base sm:text-lg">Sarah J.</div>
-                            <div class="text-xs text-[#94A3B8]">McLaren 720S Owner • Malibu</div>
+                            <div class="font-syne font-bold text-white text-base sm:text-lg">Elena Rostova</div>
+                            <div class="text-xs text-[#94A3B8]">Koenigsegg Regera Owner • Newport Beach</div>
                         </div>
                     </div>
                 </div>
@@ -701,5 +709,36 @@
             }
         })();
     </script>
+
+    <!-- Mobile Navigation Logic -->
+    <script>
+        function openMobileMenu() {
+            const nav = document.getElementById('mobileNav');
+            const overlay = document.getElementById('mobileNavOverlay');
+            if (nav) nav.classList.remove('translate-x-full');
+            if (overlay) {
+                overlay.classList.remove('opacity-0', 'pointer-events-none');
+                overlay.classList.add('opacity-100', 'pointer-events-auto');
+            }
+        }
+        function closeMobileMenu() {
+            const nav = document.getElementById('mobileNav');
+            const overlay = document.getElementById('mobileNavOverlay');
+            if (nav) nav.classList.add('translate-x-full');
+            if (overlay) {
+                overlay.classList.remove('opacity-100', 'pointer-events-auto');
+                overlay.classList.add('opacity-0', 'pointer-events-none');
+            }
+        }
+        function toggleMobileMenu() {
+            const nav = document.getElementById('mobileNav');
+            if (nav && nav.classList.contains('translate-x-full')) {
+                openMobileMenu();
+            } else {
+                closeMobileMenu();
+            }
+        }
+    </script>
+
 </body>
 </html>

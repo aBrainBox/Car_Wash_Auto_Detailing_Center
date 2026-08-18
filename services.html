@@ -65,7 +65,7 @@
                 <a href="appointment.html" class="hidden xl:inline-flex btn-shimmer bg-gradient-to-r from-[#00F2FE] to-[#4FACFE] text-[#07090E] font-outfit font-bold text-xs sm:text-sm px-5 py-2.5 rounded-xl shadow-[0_0_25px_rgba(0,242,254,0.4)]">
                     BOOK SERVICE
                 </a>
-                <button onclick="document.getElementById('mobileNav').classList.toggle('translate-x-full')" class="xl:hidden w-10 h-10 rounded-xl bg-[#00F2FE]/10 border border-[#00F2FE]/40 text-[#00F2FE] flex items-center justify-center hover:bg-[#00F2FE] hover:text-[#07090E] transition-all shadow-[0_0_15px_rgba(0,242,254,0.3)] shrink-0" aria-label="Toggle Navigation Menu">
+                <button onclick="toggleMobileMenu()" class="xl:hidden w-10 h-10 rounded-xl bg-[#00F2FE]/10 border border-[#00F2FE]/40 text-[#00F2FE] flex items-center justify-center hover:bg-[#00F2FE] hover:text-[#07090E] transition-all shadow-[0_0_15px_rgba(0,242,254,0.3)] shrink-0" aria-label="Toggle Navigation Menu">
                     <svg class="w-6 h-6 stroke-current" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
                     </svg>
@@ -74,23 +74,26 @@
         </div>
     </nav>
 
+        <!-- Mobile Drawer Backdrop Overlay -->
+    <div id="mobileNavOverlay" onclick="closeMobileMenu()" class="xl:hidden fixed inset-0 bg-black/60 backdrop-blur-sm z-[55] opacity-0 pointer-events-none transition-opacity duration-300"></div>
+
     <!-- Mobile Drawer -->
     <div id="mobileNav" class="xl:hidden fixed right-0 top-0 h-full w-72 z-[60] glass-card border-l border-white/10 p-6 flex flex-col justify-between transition-transform duration-300 translate-x-full">
         <div>
             <div class="flex justify-between items-center mb-8">
                 <span class="font-syne font-bold text-xl text-white">SHINE</span>
-                <button onclick="document.getElementById('mobileNav').classList.add('translate-x-full')" class="text-white p-1">
-                    <span class="material-symbols-outlined text-2xl">close</span>
+                <button onclick="closeMobileMenu()" class="text-white p-2 rounded-lg hover:bg-white/10 transition-colors cursor-pointer" aria-label="Close Menu">
+                    <span class="material-symbols-outlined text-2xl block">close</span>
                 </button>
             </div>
             <div class="flex flex-col gap-3 font-outfit text-base">
-                <a href="index.html" class="text-[#94A3B8] hover:text-white py-2 border-b border-white/5">Home</a>
-                <a href="home2.html" class="text-[#94A3B8] hover:text-white py-2 border-b border-white/5">Home 2</a>
-                <a href="services.html" class="text-[#00F2FE] font-semibold py-2 border-b border-white/5">Services</a>
-                <a href="gallery.html" class="text-[#94A3B8] hover:text-white py-2 border-b border-white/5">Gallery</a>
-                <a href="blog.html" class="text-[#94A3B8] hover:text-white py-2 border-b border-white/5">Journal</a>
-                <a href="appointment.html" class="text-[#94A3B8] hover:text-white py-2 border-b border-white/5">Booking</a>
-                <a href="contact.html" class="text-[#94A3B8] hover:text-white py-2 border-b border-white/5">Contact</a>
+                <a onclick="closeMobileMenu()" href="index.html" class="text-[#94A3B8] hover:text-white py-2 border-b border-white/5">Home</a>
+                <a onclick="closeMobileMenu()" href="home2.html" class="text-[#94A3B8] hover:text-white py-2 border-b border-white/5">Home 2</a>
+                <a onclick="closeMobileMenu()" href="services.html" class="text-[#00F2FE] font-semibold py-2 border-b border-white/5">Services</a>
+                <a onclick="closeMobileMenu()" href="gallery.html" class="text-[#94A3B8] hover:text-white py-2 border-b border-white/5">Gallery</a>
+                <a onclick="closeMobileMenu()" href="blog.html" class="text-[#94A3B8] hover:text-white py-2 border-b border-white/5">Journal</a>
+                <a onclick="closeMobileMenu()" href="appointment.html" class="text-[#94A3B8] hover:text-white py-2 border-b border-white/5">Booking</a>
+                <a onclick="closeMobileMenu()" href="contact.html" class="text-[#94A3B8] hover:text-white py-2 border-b border-white/5">Contact</a>
             </div>
         </div>
 
@@ -106,7 +109,7 @@
                     <span>RTL / LTR</span>
                 </button>
             </div>
-            <a href="appointment.html" class="btn-shimmer bg-gradient-to-r from-[#00F2FE] to-[#4FACFE] text-[#07090E] text-center font-outfit font-bold text-xs py-3 rounded-xl shadow-lg">
+            <a onclick="closeMobileMenu()" href="appointment.html" class="btn-shimmer bg-gradient-to-r from-[#00F2FE] to-[#4FACFE] text-[#07090E] text-center font-outfit font-bold text-xs py-3 rounded-xl shadow-lg">
                 BOOK SERVICE NOW
             </a>
         </div>
@@ -608,5 +611,36 @@
             }
         })();
     </script>
+
+    <!-- Mobile Navigation Logic -->
+    <script>
+        function openMobileMenu() {
+            const nav = document.getElementById('mobileNav');
+            const overlay = document.getElementById('mobileNavOverlay');
+            if (nav) nav.classList.remove('translate-x-full');
+            if (overlay) {
+                overlay.classList.remove('opacity-0', 'pointer-events-none');
+                overlay.classList.add('opacity-100', 'pointer-events-auto');
+            }
+        }
+        function closeMobileMenu() {
+            const nav = document.getElementById('mobileNav');
+            const overlay = document.getElementById('mobileNavOverlay');
+            if (nav) nav.classList.add('translate-x-full');
+            if (overlay) {
+                overlay.classList.remove('opacity-100', 'pointer-events-auto');
+                overlay.classList.add('opacity-0', 'pointer-events-none');
+            }
+        }
+        function toggleMobileMenu() {
+            const nav = document.getElementById('mobileNav');
+            if (nav && nav.classList.contains('translate-x-full')) {
+                openMobileMenu();
+            } else {
+                closeMobileMenu();
+            }
+        }
+    </script>
+
 </body>
 </html>

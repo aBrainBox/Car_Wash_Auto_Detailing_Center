@@ -875,3 +875,49 @@ h1, h2, h3, h4, h5, h6, .font-syne {
     line-height: 1.2 !important;
   }
 }
+
+/* ==========================================================================
+   MOBILE NAVIGATION DRAWER OVERRIDES & TRANSFORM FIXES
+   ========================================================================== */
+#mobileNav {
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+/* Prevent .glass-card:hover translateY(-4px) from overriding slide position */
+#mobileNav.glass-card:hover,
+#mobileNav:hover {
+  transform: none;
+}
+
+#mobileNav.translate-x-full,
+#mobileNav.translate-x-full:hover,
+#mobileNav.translate-x-full:focus {
+  transform: translateX(100%) !important;
+}
+
+#mobileNav:not(.translate-x-full),
+#mobileNav:not(.translate-x-full):hover,
+#mobileNav:not(.translate-x-full):focus {
+  transform: translateX(0) !important;
+}
+
+/* RTL Mode Drawer Positioning & Animation */
+html[dir="rtl"] #mobileNav {
+  right: auto !important;
+  left: 0 !important;
+  border-left: none !important;
+  border-right: 1px solid var(--border-glass) !important;
+}
+
+html[dir="rtl"] #mobileNav.translate-x-full,
+html[dir="rtl"] #mobileNav.translate-x-full:hover,
+html[dir="rtl"] #mobileNav.translate-x-full:focus {
+  transform: translateX(-100%) !important;
+}
+
+html[dir="rtl"] #mobileNav:not(.translate-x-full),
+html[dir="rtl"] #mobileNav:not(.translate-x-full):hover,
+html[dir="rtl"] #mobileNav:not(.translate-x-full):focus {
+  transform: translateX(0) !important;
+}
+
