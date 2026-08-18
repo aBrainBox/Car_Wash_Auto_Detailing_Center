@@ -156,18 +156,30 @@ h1, h2, h3, h4, h5, h6, p, span, a, button, input, div, label {
   background: var(--gradient-cyan);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
+  background-clip: text;
+  display: inline-block;
+  padding-right: 0.15em;
+  padding-left: 0.02em;
 }
 
 .text-gradient-gold {
   background: var(--gradient-gold);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
+  background-clip: text;
+  display: inline-block;
+  padding-right: 0.15em;
+  padding-left: 0.02em;
 }
 
 .text-gradient-chrome {
   background: var(--gradient-chrome);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
+  background-clip: text;
+  display: inline-block;
+  padding-right: 0.15em;
+  padding-left: 0.02em;
 }
 
 /* Glassmorphism System */
@@ -455,10 +467,103 @@ html.light .text-slate-400 {
   color: var(--text-muted) !important;
 }
 
+/* Light Mode Overrides for Electric Cyan & Gold Accent Text */
+html.light .text-\[\#00F2FE\],
+html.light .text-\[\#00f2fe\] {
+  color: #0284c7 !important;
+}
+
+html.light .text-\[\#FFD700\],
+html.light .text-\[\#ffd700\] {
+  color: #d97706 !important;
+}
+
 /* Retain high contrast dark text inside solid cyan/gold filled accent buttons */
 html.light a[class*="from-"]:not(.glass-card):not(.glass-input),
 html.light button[class*="from-"]:not(.glass-card):not(.glass-input) {
   color: #07090e !important;
+}
+
+/* Glass Card Content & Image Text Visibility in Light Mode */
+html.light .glass-card {
+  background: var(--bg-card) !important;
+  border-color: rgba(0, 0, 0, 0.12) !important;
+  color: #0f172a !important;
+}
+
+html.light .glass-card h1,
+html.light .glass-card h2,
+html.light .glass-card h3,
+html.light .glass-card h4,
+html.light .glass-card h5,
+html.light .glass-card h6 {
+  color: #0f172a !important;
+}
+
+html.light .glass-card p {
+  color: #334155 !important;
+}
+
+html.light .glass-card .text-\[\#94A3B8\],
+html.light .glass-card .text-\[\#94a3b8\] {
+  color: #475569 !important;
+}
+
+html.light .glass-card .text-\[\#00F2FE\],
+html.light .glass-card .text-\[\#00f2fe\] {
+  color: #0284c7 !important;
+}
+
+html.light .glass-card .text-\[\#FFD700\],
+html.light .glass-card .text-\[\#ffd700\] {
+  color: #d97706 !important;
+}
+
+/* Glass Buttons (e.g., BOOK ESTIMATE, SELECT ESSENTIAL) Visibility in Light Mode */
+html.light a.glass-card,
+html.light button.glass-card,
+html.light a.glass-input,
+html.light button.glass-input {
+  color: #0f172a !important;
+  background-color: rgba(255, 255, 255, 0.95) !important;
+  border-color: rgba(15, 23, 42, 0.2) !important;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05) !important;
+}
+
+html.light a.glass-card:hover,
+html.light button.glass-card:hover,
+html.light a.glass-input:hover,
+html.light button.glass-input:hover {
+  background-color: #ffffff !important;
+  border-color: #0284c7 !important;
+  color: #0284c7 !important;
+  box-shadow: 0 8px 25px rgba(2, 132, 199, 0.2) !important;
+}
+
+/* Accent Action Icon Button inside Hero Highlight Card in Light Mode */
+html.light .glass-card a.bg-\[\#00F2FE\],
+html.light .glass-card a.bg-\[\#00f2fe\] {
+  background-color: #0284c7 !important;
+  color: #ffffff !important;
+}
+
+html.light .glass-card a.bg-\[\#00F2FE\] span,
+html.light .glass-card a.bg-\[\#00f2fe\] span {
+  color: #ffffff !important;
+}
+
+/* Before/After Overlay Badges in Light Mode */
+html.light .before-after-container div.bg-\[\#07090E\]\/80 {
+  background-color: rgba(255, 255, 255, 0.9) !important;
+  border-color: rgba(0, 0, 0, 0.15) !important;
+}
+
+html.light .before-after-container .text-\[\#00F2FE\] {
+  color: #0284c7 !important;
+}
+
+html.light .before-after-container .text-\[\#FF5252\] {
+  color: #dc2626 !important;
 }
 
 /* Border Light Mode Overrides */
@@ -471,14 +576,127 @@ html.light .divide-white\/10 > * + * {
   border-color: var(--border-glass) !important;
 }
 
-/* Navigation Links & Hover States in Light Mode */
-html.light nav a {
-  color: var(--text-secondary);
+/* Navigation Links, Brand Title, & Control Icons in Light Mode */
+html.light nav,
+html.light .glass-nav {
+  background-color: rgba(255, 255, 255, 0.94) !important;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08) !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05) !important;
 }
 
-html.light nav a.hover\:text-white:hover {
-  color: var(--cyan-primary) !important;
+/* Brand Logo Text in Light Mode */
+html.light nav a span.font-syne,
+html.light nav span.font-syne,
+html.light .glass-nav .font-syne,
+html.light nav a span.text-white {
+  color: #0f172a !important;
 }
+
+html.light nav a span.text-\[\#00F2FE\],
+html.light nav span.text-\[\#00F2FE\] {
+  color: #0284c7 !important;
+}
+
+/* Nav Links & Active State in Light Mode */
+html.light nav div > a:not([class*="btn-shimmer"]):not(.w-10) {
+  color: #334155 !important;
+  font-weight: 500 !important;
+}
+
+html.light nav div > a:not([class*="btn-shimmer"]):not(.w-10):hover {
+  color: #0284c7 !important;
+}
+
+html.light nav div > a.text-\[\#00F2FE\],
+html.light nav div > a.border-\[\#00F2FE\] {
+  color: #0284c7 !important;
+  border-color: #0284c7 !important;
+  font-weight: 700 !important;
+}
+
+/* Control Buttons (Theme & Language Toggle) in Light Mode */
+html.light nav button.glass-input,
+html.light nav button[data-icon="light_mode"],
+html.light nav button[data-action="toggle_rtl"],
+html.light .glass-card button[data-icon="light_mode"] {
+  background-color: rgba(0, 0, 0, 0.05) !important;
+  border-color: rgba(0, 0, 0, 0.15) !important;
+  color: #0f172a !important;
+}
+
+html.light nav button.glass-input:hover,
+html.light nav button[data-icon="light_mode"]:hover,
+html.light nav button[data-action="toggle_rtl"]:hover,
+html.light .glass-card button[data-icon="light_mode"]:hover {
+  background-color: rgba(2, 132, 199, 0.1) !important;
+  border-color: #0284c7 !important;
+  color: #0284c7 !important;
+}
+
+html.light nav button.glass-input span,
+html.light nav button[data-icon="light_mode"] span,
+html.light nav button[data-action="toggle_rtl"] span,
+html.light .glass-card button[data-icon="light_mode"] span {
+  color: #0f172a !important;
+}
+
+html.light nav button.glass-input:hover span,
+html.light nav button[data-icon="light_mode"]:hover span,
+html.light nav button[data-action="toggle_rtl"]:hover span,
+html.light .glass-card button[data-icon="light_mode"]:hover span {
+  color: #0284c7 !important;
+}
+
+/* Hamburger Menu Button in Light Mode */
+html.light nav button.lg\:hidden {
+  background-color: rgba(2, 132, 199, 0.1) !important;
+  border-color: rgba(2, 132, 199, 0.4) !important;
+  color: #0284c7 !important;
+}
+
+html.light nav button.lg\:hidden svg {
+  stroke: #0284c7 !important;
+}
+
+/* Mobile Drawer in Light Mode */
+html.light #mobileNav {
+  background-color: #ffffff !important;
+  border-left: 1px solid rgba(0, 0, 0, 0.1) !important;
+  box-shadow: -10px 0 40px rgba(0, 0, 0, 0.15) !important;
+}
+
+html.light #mobileNav span.font-syne {
+  color: #0f172a !important;
+}
+
+html.light #mobileNav button span.material-symbols-outlined {
+  color: #0f172a !important;
+}
+
+html.light #mobileNav a:not(.btn-shimmer) {
+  color: #334155 !important;
+  border-bottom-color: rgba(0, 0, 0, 0.08) !important;
+}
+
+html.light #mobileNav a.text-\[\#00F2FE\] {
+  color: #0284c7 !important;
+  font-weight: 700 !important;
+}
+
+html.light #mobileNav a:hover:not(.btn-shimmer) {
+  color: #0284c7 !important;
+}
+
+html.light #mobileNav .glass-input {
+  background-color: rgba(0, 0, 0, 0.05) !important;
+  border-color: rgba(0, 0, 0, 0.15) !important;
+  color: #0f172a !important;
+}
+
+html.light #mobileNav .glass-input span {
+  color: #0f172a !important;
+}
+
 
 /* Glass Inputs, Selects, & Textareas in Light Mode */
 html.light .glass-input,
@@ -601,5 +819,59 @@ html.light table tbody tr.hover\:bg-white\/5:hover {
 
   .hidden {
     display: none !important;
+  }
+}
+
+/* Scroll To Top Button System */
+#scrollTopBtn {
+  box-shadow: 0 0 25px rgba(0, 242, 254, 0.35);
+  transition: opacity 0.3s ease, transform 0.3s ease, background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+html.light #scrollTopBtn {
+  background-color: rgba(255, 255, 255, 0.92) !important;
+  border-color: rgba(2, 132, 199, 0.4) !important;
+  color: #0284c7 !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12) !important;
+}
+
+html.light #scrollTopBtn:hover {
+  background-color: #0284c7 !important;
+  color: #ffffff !important;
+  border-color: #0284c7 !important;
+  box-shadow: 0 6px 25px rgba(2, 132, 199, 0.4) !important;
+}
+
+/* Global Heading Overflow & Responsive Scale Protection */
+h1, h2, h3, h4, h5, h6, .font-syne {
+  overflow-wrap: break-word !important;
+  word-wrap: break-word !important;
+  max-width: 100% !important;
+}
+
+/* Glass Card Container Text Safety */
+.glass-card, .glass-input {
+  box-sizing: border-box !important;
+  max-width: 100% !important;
+}
+
+.glass-card *, .glass-input * {
+  max-width: 100%;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
+@media (max-width: 639px) {
+  h1.font-syne, h2.font-syne {
+    font-size: clamp(1.4rem, 6.5vw, 2.2rem) !important;
+    line-height: 1.25 !important;
+    letter-spacing: -0.01em !important;
+  }
+}
+
+@media (min-width: 640px) and (max-width: 1023px) {
+  h1.font-syne, h2.font-syne {
+    font-size: clamp(2rem, 4.5vw, 3rem) !important;
+    line-height: 1.2 !important;
   }
 }

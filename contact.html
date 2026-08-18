@@ -43,7 +43,7 @@
                 </div>
             </a>
 
-            <div class="hidden lg:flex items-center gap-8 font-outfit text-sm font-medium text-[#94A3B8]">
+            <div class="hidden xl:flex items-center gap-8 font-outfit text-sm font-medium text-[#94A3B8]">
                 <a class="hover:text-white transition-colors" href="index.html">Home</a>
                 <a class="hover:text-white transition-colors" href="home2.html">Home 2</a>
                 <a class="hover:text-white transition-colors" href="services.html">Services</a>
@@ -54,15 +54,15 @@
             </div>
 
             <div class="flex items-center gap-2 sm:gap-4">
-                <div class="hidden lg:flex items-center gap-2">
+                <div class="hidden xl:flex items-center gap-2">
                     <button data-icon="light_mode" class="w-10 h-10 rounded-xl glass-input flex items-center justify-center hover:border-[#00F2FE] hover:text-[#00F2FE]">
                         <span class="material-symbols-outlined text-lg">light_mode</span>
                     </button>
                     <button data-action="toggle_rtl" class="w-10 h-10 rounded-xl glass-input flex items-center justify-center hover:border-[#00F2FE] hover:text-[#00F2FE]">
-                        <span class="material-symbols-outlined text-lg">language</span>
+                        <span class="material-symbols-outlined text-lg">swap_horiz</span>
                     </button>
                 </div>
-                <button onclick="document.getElementById('mobileNav').classList.toggle('translate-x-full')" class="lg:hidden w-10 h-10 rounded-xl bg-[#00F2FE]/10 border border-[#00F2FE]/40 text-[#00F2FE] flex items-center justify-center hover:bg-[#00F2FE] hover:text-[#07090E] transition-all shadow-[0_0_15px_rgba(0,242,254,0.3)] shrink-0" aria-label="Toggle Navigation Menu">
+                <button onclick="document.getElementById('mobileNav').classList.toggle('translate-x-full')" class="xl:hidden w-10 h-10 rounded-xl bg-[#00F2FE]/10 border border-[#00F2FE]/40 text-[#00F2FE] flex items-center justify-center hover:bg-[#00F2FE] hover:text-[#07090E] transition-all shadow-[0_0_15px_rgba(0,242,254,0.3)] shrink-0" aria-label="Toggle Navigation Menu">
                     <svg class="w-6 h-6 stroke-current" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
                     </svg>
@@ -72,7 +72,7 @@
     </nav>
 
     <!-- Mobile Drawer -->
-    <div id="mobileNav" class="lg:hidden fixed right-0 top-0 h-full w-72 z-[60] glass-card border-l border-white/10 p-6 flex flex-col justify-between transition-transform duration-300 translate-x-full">
+    <div id="mobileNav" class="xl:hidden fixed right-0 top-0 h-full w-72 z-[60] glass-card border-l border-white/10 p-6 flex flex-col justify-between transition-transform duration-300 translate-x-full">
         <div>
             <div class="flex justify-between items-center mb-8">
                 <span class="font-syne font-bold text-xl text-white">SHINE</span>
@@ -99,10 +99,13 @@
                     <span>Theme</span>
                 </button>
                 <button data-action="toggle_rtl" class="flex-1 glass-input py-2.5 px-3 rounded-xl flex items-center justify-center gap-2 text-xs font-bold hover:border-[#00F2FE] transition-all">
-                    <span class="material-symbols-outlined text-base">language</span>
-                    <span>Language</span>
+                    <span class="material-symbols-outlined text-base">swap_horiz</span>
+                    <span>RTL / LTR</span>
                 </button>
             </div>
+            <a href="appointment.html" class="btn-shimmer bg-gradient-to-r from-[#00F2FE] to-[#4FACFE] text-[#07090E] text-center font-outfit font-bold text-xs py-3 rounded-xl shadow-lg">
+                BOOK SESSION NOW
+            </a>
         </div>
     </div>
 
@@ -212,7 +215,15 @@
     <footer class="bg-[#04060A] border-t border-white/10 pt-16 pb-12 font-outfit text-sm text-[#94A3B8]">
         <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
             <div>
-                <div class="font-syne font-extrabold text-2xl text-white mb-4">SHINE</div>
+                <a href="index.html" class="flex items-center gap-3 mb-4 group cursor-pointer inline-flex">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-[#00F2FE] to-[#4FACFE] flex items-center justify-center shadow-[0_0_20px_rgba(0,242,254,0.4)] group-hover:scale-110 transition-transform shrink-0">
+                        <span class="material-symbols-outlined text-[#07090E] font-bold text-2xl">auto_awesome</span>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-syne font-extrabold text-2xl tracking-tight text-white group-hover:text-[#00F2FE] transition-colors">SHINE</span>
+                        <span class="font-outfit text-[9px] tracking-[0.2em] text-[#00F2FE] uppercase font-semibold">ULTRA-LUXURY DETAILING</span>
+                    </div>
+                </a>
                 <p class="leading-relaxed mb-4">Elevating automotive perfection through meticulous detailing, advanced paint correction, and premium ceramic coatings.</p>
                 <div class="text-xs text-[#00F2FE]">© 2026 Shine Detailing Studio. All rights reserved.</div>
             </div>
@@ -295,5 +306,26 @@
 
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>AOS.init({ duration: 800, once: true });</script>
+    <!-- Floating Scroll To Top Button -->
+    <button id="scrollTopBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="fixed bottom-6 right-6 z-50 w-12 h-12 rounded-2xl bg-[#07090E]/80 backdrop-blur-md border border-[#00F2FE]/40 text-[#00F2FE] flex items-center justify-center hover:bg-[#00F2FE] hover:text-[#07090E] transition-all duration-300 shadow-[0_0_20px_rgba(0,242,254,0.3)] opacity-0 pointer-events-none translate-y-4" title="Scroll to Top" aria-label="Scroll to Top">
+        <span class="material-symbols-outlined text-2xl font-bold">arrow_upward</span>
+    </button>
+
+    <script>
+        (function() {
+            const scrollTopBtn = document.getElementById('scrollTopBtn');
+            if (scrollTopBtn) {
+                window.addEventListener('scroll', () => {
+                    if (window.scrollY > 300) {
+                        scrollTopBtn.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-4');
+                        scrollTopBtn.classList.add('opacity-100', 'pointer-events-auto', 'translate-y-0');
+                    } else {
+                        scrollTopBtn.classList.remove('opacity-100', 'pointer-events-auto', 'translate-y-0');
+                        scrollTopBtn.classList.add('opacity-0', 'pointer-events-none', 'translate-y-4');
+                    }
+                });
+            }
+        })();
+    </script>
 </body>
 </html>

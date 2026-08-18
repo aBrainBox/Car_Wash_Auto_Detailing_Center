@@ -43,7 +43,7 @@
                 </div>
             </a>
 
-            <div class="hidden lg:flex items-center gap-8 font-outfit text-sm font-medium text-[#94A3B8]">
+            <div class="hidden xl:flex items-center gap-8 font-outfit text-sm font-medium text-[#94A3B8]">
                 <a class="hover:text-white transition-colors" href="index.html">Home</a>
                 <a class="hover:text-white transition-colors" href="home2.html">Home 2</a>
                 <a class="hover:text-white transition-colors" href="services.html">Services</a>
@@ -54,18 +54,18 @@
             </div>
 
             <div class="flex items-center gap-2 sm:gap-4">
-                <div class="hidden lg:flex items-center gap-2">
+                <div class="hidden xl:flex items-center gap-2">
                     <button data-icon="light_mode" class="w-10 h-10 rounded-xl glass-input flex items-center justify-center hover:border-[#00F2FE] hover:text-[#00F2FE]">
                         <span class="material-symbols-outlined text-lg">light_mode</span>
                     </button>
                     <button data-action="toggle_rtl" class="w-10 h-10 rounded-xl glass-input flex items-center justify-center hover:border-[#00F2FE] hover:text-[#00F2FE]">
-                        <span class="material-symbols-outlined text-lg">language</span>
+                        <span class="material-symbols-outlined text-lg">swap_horiz</span>
                     </button>
                 </div>
-                <a href="appointment.html" class="hidden md:inline-flex btn-shimmer bg-gradient-to-r from-[#00F2FE] to-[#4FACFE] text-[#07090E] font-outfit font-bold text-xs sm:text-sm px-5 py-2.5 rounded-xl shadow-[0_0_25px_rgba(0,242,254,0.4)]">
+                <a href="appointment.html" class="hidden xl:inline-flex btn-shimmer bg-gradient-to-r from-[#00F2FE] to-[#4FACFE] text-[#07090E] font-outfit font-bold text-xs sm:text-sm px-5 py-2.5 rounded-xl shadow-[0_0_25px_rgba(0,242,254,0.4)]">
                     BOOK APPOINTMENT
                 </a>
-                <button onclick="document.getElementById('mobileNav').classList.toggle('translate-x-full')" class="lg:hidden w-10 h-10 rounded-xl bg-[#00F2FE]/10 border border-[#00F2FE]/40 text-[#00F2FE] flex items-center justify-center hover:bg-[#00F2FE] hover:text-[#07090E] transition-all shadow-[0_0_15px_rgba(0,242,254,0.3)] shrink-0" aria-label="Toggle Navigation Menu">
+                <button onclick="document.getElementById('mobileNav').classList.toggle('translate-x-full')" class="xl:hidden w-10 h-10 rounded-xl bg-[#00F2FE]/10 border border-[#00F2FE]/40 text-[#00F2FE] flex items-center justify-center hover:bg-[#00F2FE] hover:text-[#07090E] transition-all shadow-[0_0_15px_rgba(0,242,254,0.3)] shrink-0" aria-label="Toggle Navigation Menu">
                     <svg class="w-6 h-6 stroke-current" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
                     </svg>
@@ -75,7 +75,7 @@
     </nav>
 
     <!-- Mobile Drawer -->
-    <div id="mobileNav" class="lg:hidden fixed right-0 top-0 h-full w-72 z-[60] glass-card border-l border-white/10 p-6 flex flex-col justify-between transition-transform duration-300 translate-x-full">
+    <div id="mobileNav" class="xl:hidden fixed right-0 top-0 h-full w-72 z-[60] glass-card border-l border-white/10 p-6 flex flex-col justify-between transition-transform duration-300 translate-x-full">
         <div>
             <div class="flex justify-between items-center mb-8">
                 <span class="font-syne font-bold text-xl text-white">SHINE</span>
@@ -102,8 +102,8 @@
                     <span>Theme</span>
                 </button>
                 <button data-action="toggle_rtl" class="flex-1 glass-input py-2.5 px-3 rounded-xl flex items-center justify-center gap-2 text-xs font-bold hover:border-[#00F2FE] transition-all">
-                    <span class="material-symbols-outlined text-base">language</span>
-                    <span>Language</span>
+                    <span class="material-symbols-outlined text-base">swap_horiz</span>
+                    <span>RTL / LTR</span>
                 </button>
             </div>
             <a href="appointment.html" class="btn-shimmer bg-gradient-to-r from-[#00F2FE] to-[#4FACFE] text-[#07090E] text-center font-outfit font-bold text-xs py-3 rounded-xl shadow-lg">
@@ -135,80 +135,93 @@
     <section class="py-12 max-w-7xl mx-auto px-6 w-full">
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="galleryGrid">
             <!-- Card 1 -->
-            <div class="gallery-card glass-card rounded-2xl overflow-hidden group cursor-pointer" data-category="ceramic" onclick="openLightbox('hero_bg.png', 'Ferrari 488 Pista Ceramic Shield', 'Multi-Stage Correction + Dual-Layer 9H Nanoceramic')" data-aos="fade-up">
+            <div class="gallery-card glass-card rounded-2xl overflow-hidden group cursor-pointer flex flex-col text-center" data-category="ceramic" onclick="openLightbox('hero_bg.png', 'Ferrari 488 Pista Ceramic Shield', 'Multi-Stage Correction + Dual-Layer 9H Nanoceramic')" data-aos="fade-up">
                 <div class="relative overflow-hidden h-72">
                     <img src="hero_bg.png" alt="Ferrari 488" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"/>
                     <div class="absolute inset-0 bg-gradient-to-t from-[#07090E] via-transparent to-transparent opacity-80"></div>
-                    <span class="absolute top-4 left-4 badge-neon px-3 py-1 rounded-md text-xs font-bold">CERAMIC SHIELD</span>
+                    <div class="absolute top-4 left-1/2 -translate-x-1/2 bg-[#07090E]/85 backdrop-blur-md px-3.5 py-1.5 rounded-lg border border-[#00F2FE]/50 text-[#00F2FE] text-xs font-bold shadow-lg tracking-wider">
+                        CERAMIC SHIELD
+                    </div>
                 </div>
-                <div class="p-6">
-                    <h3 class="font-syne font-bold text-xl text-white group-hover:text-[#00F2FE] transition-colors">Ferrari 488 Pista</h3>
-                    <p class="text-xs text-[#94A3B8] mt-1">Multi-Stage Correction + Dual-Layer 9H Nanoceramic</p>
+                <div class="p-6 flex flex-col items-center justify-center text-center">
+                    <h3 class="font-syne font-bold text-xl text-white group-hover:text-[#00F2FE] transition-colors text-center">Ferrari 488 Pista</h3>
+                    <p class="text-xs text-[#CBD5E1] font-medium mt-1.5 text-center leading-relaxed">Multi-Stage Correction + Dual-Layer 9H Nanoceramic</p>
                 </div>
             </div>
 
             <!-- Card 2 -->
-            <div class="gallery-card glass-card rounded-2xl overflow-hidden group cursor-pointer" data-category="paint" onclick="openLightbox('precision_polishing.png', 'Porsche GT3 RS Paint Restoration', '99% Defect Removal & Optical Mirror Jeweling')" data-aos="fade-up" data-aos-delay="100">
+            <div class="gallery-card glass-card rounded-2xl overflow-hidden group cursor-pointer flex flex-col text-center" data-category="paint" onclick="openLightbox('precision_polishing.png', 'Porsche GT3 RS Paint Restoration', '99% Defect Removal & Optical Mirror Jeweling')" data-aos="fade-up" data-aos-delay="100">
                 <div class="relative overflow-hidden h-72">
                     <img src="precision_polishing.png" alt="Porsche GT3" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"/>
                     <div class="absolute inset-0 bg-gradient-to-t from-[#07090E] via-transparent to-transparent opacity-80"></div>
-                    <span class="absolute top-4 left-4 badge-gold px-3 py-1 rounded-md text-xs font-bold">PAINT CORRECTION</span>
+                    <div class="absolute top-4 left-1/2 -translate-x-1/2 bg-[#07090E]/85 backdrop-blur-md px-3.5 py-1.5 rounded-lg border border-[#FFD700]/50 text-[#FFD700] text-xs font-bold shadow-lg tracking-wider">
+                        PAINT CORRECTION
+                    </div>
                 </div>
-                <div class="p-6">
-                    <h3 class="font-syne font-bold text-xl text-white group-hover:text-[#FFD700] transition-colors">Porsche GT3 RS</h3>
-                    <p class="text-xs text-[#94A3B8] mt-1">99% Defect Removal &amp; Optical Mirror Jeweling</p>
+                <div class="p-6 flex flex-col items-center justify-center text-center">
+                    <h3 class="font-syne font-bold text-xl text-white group-hover:text-[#FFD700] transition-colors text-center">Porsche GT3 RS</h3>
+                    <p class="text-xs text-[#CBD5E1] font-medium mt-1.5 text-center leading-relaxed">99% Defect Removal &amp; Optical Mirror Jeweling</p>
                 </div>
             </div>
 
             <!-- Card 3 -->
-            <div class="gallery-card glass-card rounded-2xl overflow-hidden group cursor-pointer" data-category="interior" onclick="openLightbox('interior_mastery.png', 'Aston Martin Vantage Cabin', 'Deep Steam Sanitization & Alcantara Revival')" data-aos="fade-up" data-aos-delay="200">
+            <div class="gallery-card glass-card rounded-2xl overflow-hidden group cursor-pointer flex flex-col text-center" data-category="interior" onclick="openLightbox('interior_mastery.png', 'Aston Martin Vantage Cabin', 'Deep Steam Sanitization & Alcantara Revival')" data-aos="fade-up" data-aos-delay="200">
                 <div class="relative overflow-hidden h-72">
                     <img src="interior_mastery.png" alt="Aston Martin Interior" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"/>
                     <div class="absolute inset-0 bg-gradient-to-t from-[#07090E] via-transparent to-transparent opacity-80"></div>
-                    <span class="absolute top-4 left-4 badge-neon px-3 py-1 rounded-md text-xs font-bold">INTERIOR MASTERY</span>
+                    <div class="absolute top-4 left-1/2 -translate-x-1/2 bg-[#07090E]/85 backdrop-blur-md px-3.5 py-1.5 rounded-lg border border-[#00F2FE]/50 text-[#00F2FE] text-xs font-bold shadow-lg tracking-wider">
+                        INTERIOR MASTERY
+                    </div>
                 </div>
-                <div class="p-6">
-                    <h3 class="font-syne font-bold text-xl text-white group-hover:text-[#00F2FE] transition-colors">Aston Martin Vantage</h3>
-                    <p class="text-xs text-[#94A3B8] mt-1">Deep Steam Sanitization &amp; Alcantara Revival</p>
+                <div class="p-6 flex flex-col items-center justify-center text-center">
+                    <h3 class="font-syne font-bold text-xl text-white group-hover:text-[#00F2FE] transition-colors text-center">Aston Martin Vantage</h3>
+                    <p class="text-xs text-[#CBD5E1] font-medium mt-1.5 text-center leading-relaxed">Deep Steam Sanitization &amp; Alcantara Revival</p>
                 </div>
             </div>
 
             <!-- Card 4 -->
-            <div class="gallery-card glass-card rounded-2xl overflow-hidden group cursor-pointer" data-category="ceramic" onclick="openLightbox('ceramic_shield.png', 'Lamborghini Huracan STO', '9H Nanoceramic hydrophobic paint shield')" data-aos="fade-up" data-aos-delay="300">
+            <div class="gallery-card glass-card rounded-2xl overflow-hidden group cursor-pointer flex flex-col text-center" data-category="ceramic" onclick="openLightbox('ceramic_shield.png', 'Lamborghini Huracan STO', '9H Nanoceramic hydrophobic paint shield')" data-aos="fade-up" data-aos-delay="300">
                 <div class="relative overflow-hidden h-72">
                     <img src="ceramic_shield.png" alt="Lamborghini STO" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"/>
                     <div class="absolute inset-0 bg-gradient-to-t from-[#07090E] via-transparent to-transparent opacity-80"></div>
-                    <span class="absolute top-4 left-4 badge-neon px-3 py-1 rounded-md text-xs font-bold">CERAMIC SHIELD</span>
+                    <div class="absolute top-4 left-1/2 -translate-x-1/2 bg-[#07090E]/85 backdrop-blur-md px-3.5 py-1.5 rounded-lg border border-[#00F2FE]/50 text-[#00F2FE] text-xs font-bold shadow-lg tracking-wider">
+                        CERAMIC SHIELD
+                    </div>
                 </div>
-                <div class="p-6">
-                    <h3 class="font-syne font-bold text-xl text-white group-hover:text-[#00F2FE] transition-colors">Lamborghini Huracán STO</h3>
-                    <p class="text-xs text-[#94A3B8] mt-1">9H Nanoceramic Hydrophobic Paint Shield</p>
+                <div class="p-6 flex flex-col items-center justify-center text-center">
+                    <h3 class="font-syne font-bold text-xl text-white group-hover:text-[#00F2FE] transition-colors text-center">Lamborghini Huracán STO</h3>
+                    <p class="text-xs text-[#CBD5E1] font-medium mt-1.5 text-center leading-relaxed">9H Nanoceramic Hydrophobic Paint Shield</p>
                 </div>
             </div>
 
             <!-- Card 5 -->
-            <div class="gallery-card glass-card rounded-2xl overflow-hidden group cursor-pointer" data-category="paint" onclick="openLightbox('images/before_paint.png', 'BMW M4 Competition', 'Multi-stage paint correction & swirl removal')" data-aos="fade-up" data-aos-delay="400">
+            <div class="gallery-card glass-card rounded-2xl overflow-hidden group cursor-pointer flex flex-col text-center" data-category="paint" onclick="openLightbox('images/before_paint.png', 'BMW M4 Competition', 'Multi-stage paint correction & swirl removal')" data-aos="fade-up" data-aos-delay="400">
                 <div class="relative overflow-hidden h-72">
                     <img src="images/before_paint.png" alt="BMW M4" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"/>
                     <div class="absolute inset-0 bg-gradient-to-t from-[#07090E] via-transparent to-transparent opacity-80"></div>
-                    <span class="absolute top-4 left-4 badge-gold px-3 py-1 rounded-md text-xs font-bold">PAINT CORRECTION</span>
+                    <div class="absolute top-4 left-1/2 -translate-x-1/2 bg-[#07090E]/85 backdrop-blur-md px-3.5 py-1.5 rounded-lg border border-[#FFD700]/50 text-[#FFD700] text-xs font-bold shadow-lg tracking-wider">
+                        PAINT CORRECTION
+                    </div>
                 </div>
-                <div class="p-6">
-                    <h3 class="font-syne font-bold text-xl text-white group-hover:text-[#FFD700] transition-colors">BMW M4 Competition</h3>
-                    <p class="text-xs text-[#94A3B8] mt-1">Multi-stage Paint Correction &amp; Swirl Removal</p>
+                <div class="p-6 flex flex-col items-center justify-center text-center">
+                    <h3 class="font-syne font-bold text-xl text-white group-hover:text-[#FFD700] transition-colors text-center">BMW M4 Competition</h3>
+                    <p class="text-xs text-[#CBD5E1] font-medium mt-1.5 text-center leading-relaxed">Multi-stage Paint Correction &amp; Swirl Removal</p>
                 </div>
             </div>
 
             <!-- Card 6 -->
-            <div class="gallery-card glass-card rounded-2xl overflow-hidden group cursor-pointer" data-category="interior" onclick="openLightbox('images/insta_interior.png', 'Mercedes-AMG G63 Leather Armor', 'Full cabin steam extraction & matte ceramic protection')" data-aos="fade-up" data-aos-delay="500">
+            <div class="gallery-card glass-card rounded-2xl overflow-hidden group cursor-pointer flex flex-col text-center" data-category="interior" onclick="openLightbox('images/insta_interior.png', 'Mercedes-AMG G63 Leather Armor', 'Full cabin steam extraction & matte ceramic protection')" data-aos="fade-up" data-aos-delay="500">
                 <div class="relative overflow-hidden h-72">
                     <img src="images/insta_interior.png" alt="G63 Interior" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"/>
                     <div class="absolute inset-0 bg-gradient-to-t from-[#07090E] via-transparent to-transparent opacity-80"></div>
-                    <span class="absolute top-4 left-4 badge-neon px-3 py-1 rounded-md text-xs font-bold">INTERIOR MASTERY</span>
+                    <div class="absolute top-4 left-1/2 -translate-x-1/2 bg-[#07090E]/85 backdrop-blur-md px-3.5 py-1.5 rounded-lg border border-[#00F2FE]/50 text-[#00F2FE] text-xs font-bold shadow-lg tracking-wider">
+                        INTERIOR MASTERY
+                    </div>
                 </div>
-                <div class="p-6">
-                    <h3 class="font-syne font-bold text-xl text-white group-hover:text-[#00F2FE] transition-colors">Mercedes-AMG G63</h3>
-                    <p class="text-xs text-[#94A3B8] mt-1">Full Cabin Steam Extraction &amp; Leather Armor</p>
+                <div class="p-6 flex flex-col items-center justify-center text-center">
+                    <h3 class="font-syne font-bold text-xl text-white group-hover:text-[#00F2FE] transition-colors text-center">Mercedes-AMG G63</h3>
+                    <p class="text-xs text-[#CBD5E1] font-medium mt-1.5 text-center leading-relaxed">Full Cabin Steam Extraction &amp; Leather Armor</p>
+                </div>
             </div>
         </div>
     </section>
@@ -216,8 +229,8 @@
     <!-- NEW SECTION 1: Interactive Before & After Transformation Slider -->
     <section class="py-20 max-w-7xl mx-auto px-6 w-full">
         <div class="text-center mb-16" data-aos="fade-up">
-            <span class="badge-gold px-4 py-1.5 rounded-full text-xs">INTERACTIVE COMPARISON</span>
-            <h2 class="font-syne font-extrabold text-3xl sm:text-5xl text-white mt-4">LEATHER CABIN RESTORATION</h2>
+            <span class="badge-neon px-4 py-1.5 rounded-full text-xs">BEFORE & AFTER COMPARISON</span>
+            <h2 class="font-syne font-extrabold text-2xl sm:text-4xl md:text-5xl text-white mt-4 break-words">LEATHER CABIN RESTORATION</h2>
             <p class="text-[#94A3B8] max-w-xl mx-auto mt-3">Drag the slider horizontally to compare aged, cracked leather against steam-hydrated matte feeding.</p>
         </div>
 
@@ -340,7 +353,15 @@
     <footer class="bg-[#04060A] border-t border-white/10 pt-16 pb-12 font-outfit text-sm text-[#94A3B8]">
         <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
             <div>
-                <div class="font-syne font-extrabold text-2xl text-white mb-4">SHINE</div>
+                <a href="index.html" class="flex items-center gap-3 mb-4 group cursor-pointer inline-flex">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-[#00F2FE] to-[#4FACFE] flex items-center justify-center shadow-[0_0_20px_rgba(0,242,254,0.4)] group-hover:scale-110 transition-transform shrink-0">
+                        <span class="material-symbols-outlined text-[#07090E] font-bold text-2xl">auto_awesome</span>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-syne font-extrabold text-2xl tracking-tight text-white group-hover:text-[#00F2FE] transition-colors">SHINE</span>
+                        <span class="font-outfit text-[9px] tracking-[0.2em] text-[#00F2FE] uppercase font-semibold">ULTRA-LUXURY DETAILING</span>
+                    </div>
+                </a>
                 <p class="leading-relaxed mb-4">Elevating automotive perfection through meticulous detailing, advanced paint correction, and premium ceramic coatings.</p>
                 <div class="text-xs text-[#00F2FE]">© 2026 Shine Detailing Studio. All rights reserved.</div>
             </div>
@@ -474,5 +495,26 @@
 
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>AOS.init({ duration: 800, once: true });</script>
+    <!-- Floating Scroll To Top Button -->
+    <button id="scrollTopBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="fixed bottom-6 right-6 z-50 w-12 h-12 rounded-2xl bg-[#07090E]/80 backdrop-blur-md border border-[#00F2FE]/40 text-[#00F2FE] flex items-center justify-center hover:bg-[#00F2FE] hover:text-[#07090E] transition-all duration-300 shadow-[0_0_20px_rgba(0,242,254,0.3)] opacity-0 pointer-events-none translate-y-4" title="Scroll to Top" aria-label="Scroll to Top">
+        <span class="material-symbols-outlined text-2xl font-bold">arrow_upward</span>
+    </button>
+
+    <script>
+        (function() {
+            const scrollTopBtn = document.getElementById('scrollTopBtn');
+            if (scrollTopBtn) {
+                window.addEventListener('scroll', () => {
+                    if (window.scrollY > 300) {
+                        scrollTopBtn.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-4');
+                        scrollTopBtn.classList.add('opacity-100', 'pointer-events-auto', 'translate-y-0');
+                    } else {
+                        scrollTopBtn.classList.remove('opacity-100', 'pointer-events-auto', 'translate-y-0');
+                        scrollTopBtn.classList.add('opacity-0', 'pointer-events-none', 'translate-y-4');
+                    }
+                });
+            }
+        })();
+    </script>
 </body>
 </html>

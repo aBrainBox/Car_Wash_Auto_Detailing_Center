@@ -180,6 +180,27 @@ void main() {
     once: true,
   });
 </script>
+    <!-- Floating Scroll To Top Button -->
+    <button id="scrollTopBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="fixed bottom-6 right-6 z-50 w-12 h-12 rounded-2xl bg-[#07090E]/80 backdrop-blur-md border border-[#00F2FE]/40 text-[#00F2FE] flex items-center justify-center hover:bg-[#00F2FE] hover:text-[#07090E] transition-all duration-300 shadow-[0_0_20px_rgba(0,242,254,0.3)] opacity-0 pointer-events-none translate-y-4" title="Scroll to Top" aria-label="Scroll to Top">
+        <span class="material-symbols-outlined text-2xl font-bold">arrow_upward</span>
+    </button>
+
+    <script>
+        (function() {
+            const scrollTopBtn = document.getElementById('scrollTopBtn');
+            if (scrollTopBtn) {
+                window.addEventListener('scroll', () => {
+                    if (window.scrollY > 300) {
+                        scrollTopBtn.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-4');
+                        scrollTopBtn.classList.add('opacity-100', 'pointer-events-auto', 'translate-y-0');
+                    } else {
+                        scrollTopBtn.classList.remove('opacity-100', 'pointer-events-auto', 'translate-y-0');
+                        scrollTopBtn.classList.add('opacity-0', 'pointer-events-none', 'translate-y-4');
+                    }
+                });
+            }
+        })();
+    </script>
 </body>
 </html>
 

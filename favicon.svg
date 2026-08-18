@@ -1,1 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" height="128" viewBox="0 -960 960 960" width="128"><path d="M220-120q-24.75 0-42.375-17.625T160-180v-40h80v40h-20Zm480 0q-24.75 0-42.375-17.625T640-180v-40h80v40h-20ZM120-280v-303q0-28 15.5-51t41.5-33l133-149q13-14 31.5-22t39.5-8h201q21 0 39.5 8t31.5 22l133 149q26 10 41.5 33t15.5 51v303q0 25-17.5 42.5T800-240H160q-25 0-42.5-17.5T120-280Zm80-100h560v-203L642-710H318L199-583v203Zm90-40q17 0 28.5-11.5T330-460q0-17-11.5-28.5T290-500q-17 0-28.5 11.5T250-460q0 17 11.5 28.5T290-420Zm380 0q17 0 28.5-11.5T710-460q0-17-11.5-28.5T670-500q-17 0-28.5 11.5T630-460q0 17 11.5 28.5T670-420Zm-465-90h550v-60H205v60Z" fill="#002957"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="shineGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F2FE" />
+      <stop offset="100%" stop-color="#4FACFE" />
+    </linearGradient>
+  </defs>
+  <!-- Rounded square badge matching header logo -->
+  <rect width="512" height="512" rx="128" fill="url(#shineGrad)" />
+  
+  <!-- Auto Awesome Sparkle Icon (matching auto_awesome symbol) -->
+  <g fill="#07090E">
+    <!-- Main Sparkle -->
+    <path d="M 200 100 Q 200 256 356 256 Q 200 256 200 412 Q 200 256 44 256 Q 200 256 200 100 Z" />
+    <!-- Top-Right Sparkle -->
+    <path d="M 380 70 Q 380 140 450 140 Q 380 140 380 210 Q 380 140 310 140 Q 380 140 380 70 Z" />
+    <!-- Bottom-Right Sparkle -->
+    <path d="M 370 330 Q 370 385 425 385 Q 370 385 370 440 Q 370 385 315 385 Q 370 385 370 330 Z" />
+  </g>
+</svg>

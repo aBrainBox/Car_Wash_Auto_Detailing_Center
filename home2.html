@@ -26,29 +26,29 @@
         })();
     </script>
 </head>
-<body class="bg-[#07090E] text-[#F0F4F8] font-inter min-h-screen flex flex-col relative selection:bg-[#FFD700] selection:text-[#07090E]">
+<body class="bg-[#07090E] text-[#F0F4F8] font-inter min-h-screen flex flex-col relative selection:bg-[#00F2FE] selection:text-[#07090E]">
 
     <!-- Ambient background light orbs -->
-    <div class="orb orb-gold w-[500px] h-[500px] -top-32 -left-32"></div>
+    <div class="orb orb-cyan w-[500px] h-[500px] -top-32 -left-32"></div>
     <div class="orb orb-cyan w-[400px] h-[400px] top-1/2 -right-32"></div>
 
     <!-- Navigation Bar -->
     <nav class="glass-nav fixed top-0 w-full z-50 transition-all duration-300">
         <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
             <a href="index.html" class="flex items-center gap-3 group cursor-pointer">
-                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-[#FFD700] to-[#FF8C00] flex items-center justify-center shadow-[0_0_20px_rgba(255,215,0,0.5)] group-hover:scale-110 transition-transform">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-[#00F2FE] to-[#4FACFE] flex items-center justify-center shadow-[0_0_20px_rgba(0,242,254,0.5)] group-hover:scale-110 transition-transform">
                     <span class="material-symbols-outlined text-[#07090E] font-bold text-2xl">auto_awesome</span>
                 </div>
                 <div class="flex flex-col">
-                    <span class="font-syne font-extrabold text-2xl tracking-tight text-white group-hover:text-[#FFD700] transition-colors">SHINE</span>
-                    <span class="font-outfit text-[10px] tracking-[0.2em] text-[#FFD700] uppercase font-semibold">STUDIO EDITION</span>
+                    <span class="font-syne font-extrabold text-2xl tracking-tight text-white group-hover:text-[#00F2FE] transition-colors">SHINE</span>
+                    <span class="font-outfit text-[10px] tracking-[0.2em] text-[#00F2FE] uppercase font-semibold">ULTRA-LUXURY DETAILING</span>
                 </div>
             </a>
 
             <!-- Desktop Nav Links -->
-            <div class="hidden lg:flex items-center gap-8 font-outfit text-sm font-medium text-[#94A3B8]">
+            <div class="hidden xl:flex items-center gap-8 font-outfit text-sm font-medium text-[#94A3B8]">
                 <a class="hover:text-white transition-colors" href="index.html">Home</a>
-                <a class="text-[#FFD700] font-semibold border-b-2 border-[#FFD700] pb-1 transition-all" href="home2.html">Home 2</a>
+                <a class="text-[#00F2FE] font-semibold border-b-2 border-[#00F2FE] pb-1 transition-all" href="home2.html">Home 2</a>
                 <a class="hover:text-white transition-colors" href="services.html">Services</a>
                 <a class="hover:text-white transition-colors" href="gallery.html">Gallery</a>
                 <a class="hover:text-white transition-colors" href="blog.html">Journal</a>
@@ -58,18 +58,18 @@
 
             <!-- Controls & Action -->
             <div class="flex items-center gap-2 sm:gap-4">
-                <div class="hidden lg:flex items-center gap-2">
-                    <button data-icon="light_mode" class="w-10 h-10 rounded-xl glass-input flex items-center justify-center hover:border-[#FFD700] hover:text-[#FFD700] transition-all" title="Toggle Theme">
+                <div class="hidden xl:flex items-center gap-2">
+                    <button data-icon="light_mode" class="w-10 h-10 rounded-xl glass-input flex items-center justify-center hover:border-[#00F2FE] hover:text-[#00F2FE] transition-all" title="Toggle Theme">
                         <span class="material-symbols-outlined text-lg">light_mode</span>
                     </button>
-                    <button data-action="toggle_rtl" class="w-10 h-10 rounded-xl glass-input flex items-center justify-center hover:border-[#FFD700] hover:text-[#FFD700] transition-all" title="Toggle Direction">
-                        <span class="material-symbols-outlined text-lg">language</span>
+                    <button data-action="toggle_rtl" class="w-10 h-10 rounded-xl glass-input flex items-center justify-center hover:border-[#00F2FE] hover:text-[#00F2FE] transition-all" title="Toggle Direction">
+                        <span class="material-symbols-outlined text-lg">swap_horiz</span>
                     </button>
                 </div>
-                <a href="appointment.html" class="hidden md:inline-flex btn-shimmer bg-gradient-to-r from-[#FFD700] to-[#FF8C00] text-[#07090E] font-outfit font-bold text-xs sm:text-sm px-5 py-2.5 rounded-xl shadow-[0_0_25px_rgba(255,215,0,0.4)] hover:shadow-[0_0_35px_rgba(255,215,0,0.7)] transition-all transform hover:-translate-y-0.5">
+                <a href="appointment.html" class="hidden xl:inline-flex btn-shimmer bg-gradient-to-r from-[#00F2FE] to-[#4FACFE] text-[#07090E] font-outfit font-bold text-xs sm:text-sm px-5 py-2.5 rounded-xl shadow-[0_0_25px_rgba(0,242,254,0.4)] hover:shadow-[0_0_35px_rgba(0,242,254,0.7)] transition-all transform hover:-translate-y-0.5">
                     BOOK STUDIO
                 </a>
-                <button onclick="document.getElementById('mobileNav').classList.toggle('translate-x-full')" class="lg:hidden w-10 h-10 rounded-xl bg-[#FFD700]/10 border border-[#FFD700]/40 text-[#FFD700] flex items-center justify-center hover:bg-[#FFD700] hover:text-[#07090E] transition-all shadow-[0_0_15px_rgba(255,215,0,0.3)] shrink-0" aria-label="Toggle Navigation Menu">
+                <button onclick="document.getElementById('mobileNav').classList.toggle('translate-x-full')" class="xl:hidden w-10 h-10 rounded-xl bg-[#00F2FE]/10 border border-[#00F2FE]/40 text-[#00F2FE] flex items-center justify-center hover:bg-[#00F2FE] hover:text-[#07090E] transition-all shadow-[0_0_15px_rgba(0,242,254,0.3)] shrink-0" aria-label="Toggle Navigation Menu">
                     <svg class="w-6 h-6 stroke-current" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
                     </svg>
@@ -79,7 +79,7 @@
     </nav>
 
     <!-- Mobile Drawer -->
-    <div id="mobileNav" class="lg:hidden fixed right-0 top-0 h-full w-72 z-[60] glass-card border-l border-white/10 p-6 flex flex-col justify-between transition-transform duration-300 translate-x-full">
+    <div id="mobileNav" class="xl:hidden fixed right-0 top-0 h-full w-72 z-[60] glass-card border-l border-white/10 p-6 flex flex-col justify-between transition-transform duration-300 translate-x-full">
         <div>
             <div class="flex justify-between items-center mb-8">
                 <span class="font-syne font-bold text-xl text-white">SHINE</span>
@@ -89,7 +89,7 @@
             </div>
             <div class="flex flex-col gap-3 font-outfit text-base">
                 <a href="index.html" class="text-[#94A3B8] hover:text-white py-2 border-b border-white/5">Home</a>
-                <a href="home2.html" class="text-[#FFD700] font-semibold py-2 border-b border-white/5">Home 2</a>
+                <a href="home2.html" class="text-[#00F2FE] font-semibold py-2 border-b border-white/5">Home 2</a>
                 <a href="services.html" class="text-[#94A3B8] hover:text-white py-2 border-b border-white/5">Services</a>
                 <a href="gallery.html" class="text-[#94A3B8] hover:text-white py-2 border-b border-white/5">Gallery</a>
                 <a href="blog.html" class="text-[#94A3B8] hover:text-white py-2 border-b border-white/5">Journal</a>
@@ -101,16 +101,16 @@
         <!-- Mobile Drawer Controls & Actions -->
         <div class="pt-6 border-t border-white/10 flex flex-col gap-4">
             <div class="flex items-center justify-between gap-3">
-                <button data-icon="light_mode" class="flex-1 glass-input py-2.5 px-3 rounded-xl flex items-center justify-center gap-2 text-xs font-bold hover:border-[#FFD700] transition-all">
+                <button data-icon="light_mode" class="flex-1 glass-input py-2.5 px-3 rounded-xl flex items-center justify-center gap-2 text-xs font-bold hover:border-[#00F2FE] transition-all">
                     <span class="material-symbols-outlined text-base">light_mode</span>
                     <span>Theme</span>
                 </button>
-                <button data-action="toggle_rtl" class="flex-1 glass-input py-2.5 px-3 rounded-xl flex items-center justify-center gap-2 text-xs font-bold hover:border-[#FFD700] transition-all">
-                    <span class="material-symbols-outlined text-base">language</span>
-                    <span>Language</span>
+                <button data-action="toggle_rtl" class="flex-1 glass-input py-2.5 px-3 rounded-xl flex items-center justify-center gap-2 text-xs font-bold hover:border-[#00F2FE] transition-all">
+                    <span class="material-symbols-outlined text-base">swap_horiz</span>
+                    <span>RTL / LTR</span>
                 </button>
             </div>
-            <a href="appointment.html" class="btn-shimmer bg-gradient-to-r from-[#FFD700] to-[#FF8C00] text-[#07090E] text-center font-outfit font-bold text-xs py-3 rounded-xl shadow-lg">
+            <a href="appointment.html" class="btn-shimmer bg-gradient-to-r from-[#00F2FE] to-[#4FACFE] text-[#07090E] text-center font-outfit font-bold text-xs py-3 rounded-xl shadow-lg">
                 BOOK STUDIO NOW
             </a>
         </div>
@@ -123,14 +123,14 @@
         <div class="relative z-10 max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             <!-- Left Content -->
             <div class="lg:col-span-6 xl:col-span-7 flex flex-col items-center lg:items-start text-center lg:text-left hero-content-section" data-aos="fade-right">
-                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full badge-gold mb-6">
-                    <span class="w-2 h-2 rounded-full bg-[#FFD700] animate-ping"></span>
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full badge-neon mb-6">
+                    <span class="w-2 h-2 rounded-full bg-[#00F2FE] animate-ping"></span>
                     <span>HOME 2 • HYPER-CAR DETAILING STUDIO</span>
                 </div>
 
                 <h1 class="font-syne font-extrabold text-3xl sm:text-4xl lg:text-4xl xl:text-[2.75rem] leading-[1.15] mb-6 max-w-lg">
                     THE ULTIMATE<br/>
-                    <span class="text-gradient-gold glow-text-gold">HYPER-CAR</span><br/>
+                    <span class="text-gradient-cyan glow-text-cyan">HYPER-CAR</span><br/>
                     LABORATORY.
                 </h1>
 
@@ -139,10 +139,10 @@
                 </p>
 
                 <div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto hero-buttons-wrapper justify-center lg:justify-start items-center">
-                    <a href="appointment.html" class="btn-shimmer bg-gradient-to-r from-[#FFD700] to-[#FF8C00] text-[#07090E] font-outfit font-bold px-8 py-4 rounded-xl text-center shadow-[0_0_30px_rgba(255,215,0,0.4)] hover:shadow-[0_0_45px_rgba(255,215,0,0.7)] transition-all">
+                    <a href="appointment.html" class="btn-shimmer bg-gradient-to-r from-[#00F2FE] to-[#4FACFE] text-[#07090E] font-outfit font-bold px-8 py-4 rounded-xl text-center shadow-[0_0_30px_rgba(0,242,254,0.4)] hover:shadow-[0_0_45px_rgba(0,242,254,0.7)] transition-all">
                         RESERVE STUDIO BAY
                     </a>
-                    <a href="services.html" class="btn-shimmer glass-card hover:border-[#FFD700] text-white font-outfit font-semibold px-8 py-4 rounded-xl text-center transition-all">
+                    <a href="services.html" class="btn-shimmer glass-card hover:border-[#00F2FE] text-white font-outfit font-semibold px-8 py-4 rounded-xl text-center transition-all">
                         VIEW STUDIO SERVICES
                     </a>
                 </div>
@@ -150,15 +150,15 @@
 
             <!-- Right Showcase Box -->
             <div class="lg:col-span-6 xl:col-span-5 relative" data-aos="fade-left">
-                <div class="glass-card rounded-3xl p-6 relative overflow-hidden border border-[#FFD700]/30 glow-box-gold animate-float-slow">
-                    <img src="hero_bg.png" alt="Studio Facility" class="w-full h-80 object-cover rounded-2xl mb-6 shadow-2xl"/>
-                    <div class="flex justify-between items-end">
+                <div class="glass-card rounded-3xl p-6 relative overflow-hidden border border-[#00F2FE]/30 glow-box-cyan animate-float-slow">
+                    <img src="https://i.pinimg.com/736x/27/dd/2c/27dd2ca27e7142f045b8f0bb51fd93d5.jpg" alt="Studio Facility" class="w-full h-80 object-cover rounded-2xl mb-6 shadow-2xl"/>
+                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-end gap-4">
                         <div>
-                            <span class="text-xs font-outfit uppercase tracking-widest text-[#FFD700] font-bold">CLIMATE CONTROLLED • 22°C</span>
+                            <span class="text-xs font-outfit uppercase tracking-widest text-[#00F2FE] font-bold block mb-1">CLIMATE CONTROLLED • 22°C</span>
                             <h3 class="font-syne font-bold text-xl text-white">Dust-Free Ceramic Clean Bay</h3>
                             <p class="text-sm text-[#94A3B8] mt-1">Infrared Shortwave Curing Array</p>
                         </div>
-                        <a href="gallery.html" class="w-12 h-12 rounded-xl bg-[#FFD700] text-[#07090E] flex items-center justify-center hover:scale-110 transition-transform">
+                        <a href="gallery.html" class="w-12 h-12 rounded-xl bg-[#00F2FE] text-[#07090E] flex items-center justify-center hover:scale-110 transition-transform shrink-0">
                             <span class="material-symbols-outlined">arrow_forward</span>
                         </a>
                     </div>
@@ -171,46 +171,46 @@
     <section class="py-24 max-w-7xl mx-auto px-6 w-full">
         <div class="text-center mb-16" data-aos="fade-up">
             <span class="badge-neon px-4 py-1.5 rounded-full text-xs">INTERACTIVE STUDIO DIAGNOSTICS</span>
-            <h2 class="font-syne font-extrabold text-3xl sm:text-5xl text-white mt-4">360° VEHICLE INSPECTION SIMULATOR</h2>
+            <h2 class="font-syne font-extrabold text-2xl sm:text-4xl md:text-5xl text-white mt-4 break-words">360° VEHICLE INSPECTION SIMULATOR</h2>
             <p class="text-[#94A3B8] max-w-xl mx-auto mt-3">Click any inspection zone below to review our studio diagnostic protocol.</p>
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <!-- Hotspot Buttons -->
             <div class="lg:col-span-4 flex flex-col gap-4">
-                <button onclick="setInspectionZone('hood')" id="btn-hood" class="inspection-btn glass-card p-5 rounded-2xl text-left border-[#FFD700] bg-[#FFD700]/10">
+                <button onclick="setInspectionZone('hood')" id="btn-hood" class="inspection-btn glass-card p-5 rounded-2xl text-left border-[#00F2FE] bg-[#00F2FE]/10">
                     <div class="font-syne font-bold text-white text-lg">1. Front Hood &amp; Fenders</div>
                     <div class="text-xs text-[#94A3B8] mt-1">Ultrasonic paint depth scan (microns)</div>
                 </button>
-                <button onclick="setInspectionZone('ceramic')" id="btn-ceramic" class="inspection-btn glass-card p-5 rounded-2xl text-left hover:border-[#FFD700]">
+                <button onclick="setInspectionZone('ceramic')" id="btn-ceramic" class="inspection-btn glass-card p-5 rounded-2xl text-left hover:border-[#00F2FE]">
                     <div class="font-syne font-bold text-white text-lg">2. Side Panels &amp; Door Swirls</div>
                     <div class="text-xs text-[#94A3B8] mt-1">5000K daylight LED defect mapping</div>
                 </button>
-                <button onclick="setInspectionZone('wheels')" id="btn-wheels" class="inspection-btn glass-card p-5 rounded-2xl text-left hover:border-[#FFD700]">
+                <button onclick="setInspectionZone('wheels')" id="btn-wheels" class="inspection-btn glass-card p-5 rounded-2xl text-left hover:border-[#00F2FE]">
                     <div class="font-syne font-bold text-white text-lg">3. Wheels, Calipers &amp; Arches</div>
                     <div class="text-xs text-[#94A3B8] mt-1">1200°F heat ceramic caliper shield</div>
                 </button>
-                <button onclick="setInspectionZone('interior')" id="btn-interior" class="inspection-btn glass-card p-5 rounded-2xl text-left hover:border-[#FFD700]">
+                <button onclick="setInspectionZone('interior')" id="btn-interior" class="inspection-btn glass-card p-5 rounded-2xl text-left hover:border-[#00F2FE]">
                     <div class="font-syne font-bold text-white text-lg">4. Interior Cabin &amp; Leather</div>
                     <div class="text-xs text-[#94A3B8] mt-1">180°C steam extraction &amp; Alcantara care</div>
                 </button>
             </div>
 
             <!-- Dynamic Display Panel -->
-            <div class="lg:col-span-8 glass-card rounded-3xl p-8 md:p-12 border-[#FFD700]/40 glow-box-gold">
+            <div class="lg:col-span-8 glass-card rounded-3xl p-8 md:p-12 border-[#00F2FE]/40 glow-box-cyan">
                 <div id="zone-display">
-                    <span class="badge-gold px-3 py-1 rounded-md text-xs font-bold">INSPECTION PROTOCOL</span>
+                    <span class="badge-neon px-3 py-1 rounded-md text-xs font-bold">INSPECTION PROTOCOL</span>
                     <h3 class="font-syne font-bold text-3xl text-white mt-3 mb-4">Front Hood &amp; Fenders Protocol</h3>
                     <p class="text-[#94A3B8] leading-relaxed mb-6">
                         The front hood takes direct road debris and UV rays. We utilize ultrasonic paint thickness gauges to measure clear-coat depth (microns) before applying dual-action polishing compounds to eliminate micro-marring without thinning factory clear coat.
                     </p>
-                    <div class="grid grid-cols-2 gap-4 border-t border-white/10 pt-6 text-sm">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 border-t border-white/10 pt-6 text-sm">
                         <div>
-                            <span class="text-[#FFD700] font-bold block">TOOLING &amp; COMPOUND:</span>
+                            <span class="text-[#00F2FE] font-bold block">TOOLING &amp; COMPOUND:</span>
                             <span class="text-white">Rupes BigFoot MarkIII Dual Action</span>
                         </div>
                         <div>
-                            <span class="text-[#FFD700] font-bold block">QUALITY CHECKPOINT:</span>
+                            <span class="text-[#00F2FE] font-bold block">QUALITY CHECKPOINT:</span>
                             <span class="text-white">Sub-micron clear coat verification</span>
                         </div>
                     </div>
@@ -222,58 +222,58 @@
     <!-- Studio Core Pillars Showcase -->
     <section class="py-16 max-w-7xl mx-auto px-6 w-full">
         <div class="text-center mb-16" data-aos="fade-up">
-            <span class="badge-gold px-4 py-1.5 rounded-full text-xs">MASTER CAPABILITIES</span>
+            <span class="badge-neon px-4 py-1.5 rounded-full text-xs">MASTER CAPABILITIES</span>
             <h2 class="font-syne font-extrabold text-3xl sm:text-5xl text-white mt-4">STUDIO EXCELLENCE PILLARS</h2>
             <p class="text-[#94A3B8] max-w-xl mx-auto mt-3">High-precision care tailored for exotic supercar finishes.</p>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div class="glass-card rounded-2xl p-6 flex flex-col justify-between group" data-aos="fade-up" data-aos-delay="100">
-                <div>
-                    <div class="relative rounded-xl overflow-hidden mb-6 h-52 border border-white/10 shadow-lg">
+            <div class="glass-card rounded-2xl p-6 flex flex-col justify-between items-center text-center group" data-aos="fade-up" data-aos-delay="100">
+                <div class="flex flex-col items-center w-full">
+                    <div class="relative rounded-xl overflow-hidden mb-6 h-52 w-full border border-white/10 shadow-lg">
                         <img src="paint_correction_card.png" alt="Precision Paint Correction" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"/>
-                        <div class="absolute top-4 left-4 w-10 h-10 rounded-xl bg-[#FFD700]/20 backdrop-blur-md border border-[#FFD700]/40 flex items-center justify-center text-[#FFD700]">
+                        <div class="absolute top-4 left-4 w-10 h-10 rounded-xl bg-[#00F2FE]/20 backdrop-blur-md border border-[#00F2FE]/40 flex items-center justify-center text-[#00F2FE]">
                             <span class="material-symbols-outlined text-2xl">auto_awesome</span>
                         </div>
                     </div>
-                    <h3 class="font-syne font-bold text-2xl text-white mb-3 group-hover:text-[#FFD700] transition-colors">Precision Paint Correction</h3>
-                    <p class="text-[#94A3B8] text-sm leading-relaxed mb-6">Meticulous multi-stage machine compounding removing up to 99% of surface swirl marks, scratches, and etching.</p>
+                    <h3 class="font-syne font-bold text-2xl text-white mb-3 text-center group-hover:text-[#00F2FE] transition-colors">Precision Paint Correction</h3>
+                    <p class="text-[#94A3B8] text-sm leading-relaxed mb-6 text-center">Meticulous multi-stage machine compounding removing up to 99% of surface swirl marks, scratches, and etching.</p>
                 </div>
-                <a href="services.html" class="inline-flex items-center gap-2 text-[#FFD700] font-outfit font-semibold hover:gap-4 transition-all">
+                <a href="services.html" class="inline-flex items-center justify-center gap-2 text-[#00F2FE] font-outfit font-semibold hover:gap-4 transition-all mx-auto">
                     <span>EXPLORE CORRECTION</span>
                     <span class="material-symbols-outlined text-sm">arrow_forward</span>
                 </a>
             </div>
 
-            <div class="glass-card rounded-2xl p-6 flex flex-col justify-between border-[#FFD700]/30 shadow-[0_0_30px_rgba(255,215,0,0.1)] group" data-aos="fade-up" data-aos-delay="200">
-                <div>
-                    <div class="relative rounded-xl overflow-hidden mb-6 h-52 border border-[#FFD700]/20 shadow-lg">
+            <div class="glass-card rounded-2xl p-6 flex flex-col justify-between items-center text-center border-[#00F2FE]/30 shadow-[0_0_30px_rgba(0,242,254,0.1)] group" data-aos="fade-up" data-aos-delay="200">
+                <div class="flex flex-col items-center w-full">
+                    <div class="relative rounded-xl overflow-hidden mb-6 h-52 w-full border border-[#00F2FE]/20 shadow-lg">
                         <img src="ceramic_shield_card.png" alt="9H Nanoceramic Shield" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"/>
-                        <div class="absolute top-4 left-4 w-10 h-10 rounded-xl bg-[#FFD700]/20 backdrop-blur-md border border-[#FFD700]/40 flex items-center justify-center text-[#FFD700]">
+                        <div class="absolute top-4 left-4 w-10 h-10 rounded-xl bg-[#00F2FE]/20 backdrop-blur-md border border-[#00F2FE]/40 flex items-center justify-center text-[#00F2FE]">
                             <span class="material-symbols-outlined text-2xl">shield</span>
                         </div>
                     </div>
-                    <h3 class="font-syne font-bold text-2xl text-white mb-3 group-hover:text-[#FFD700] transition-colors">9H Nanoceramic Shield</h3>
-                    <p class="text-[#94A3B8] text-sm leading-relaxed mb-6">Extreme hydrophobic barriers shielding clear coat against UV oxidation, chemical fallout, and grime.</p>
+                    <h3 class="font-syne font-bold text-2xl text-white mb-3 text-center group-hover:text-[#00F2FE] transition-colors">9H Nanoceramic Shield</h3>
+                    <p class="text-[#94A3B8] text-sm leading-relaxed mb-6 text-center">Extreme hydrophobic barriers shielding clear coat against UV oxidation, chemical fallout, and grime.</p>
                 </div>
-                <a href="services.html" class="inline-flex items-center gap-2 text-[#FFD700] font-outfit font-semibold hover:gap-4 transition-all">
+                <a href="services.html" class="inline-flex items-center justify-center gap-2 text-[#00F2FE] font-outfit font-semibold hover:gap-4 transition-all mx-auto">
                     <span>DISCOVER CERAMIC</span>
                     <span class="material-symbols-outlined text-sm">arrow_forward</span>
                 </a>
             </div>
 
-            <div class="glass-card rounded-2xl p-6 flex flex-col justify-between group" data-aos="fade-up" data-aos-delay="300">
-                <div>
-                    <div class="relative rounded-xl overflow-hidden mb-6 h-52 border border-white/10 shadow-lg">
+            <div class="glass-card rounded-2xl p-6 flex flex-col justify-between items-center text-center group" data-aos="fade-up" data-aos-delay="300">
+                <div class="flex flex-col items-center w-full">
+                    <div class="relative rounded-xl overflow-hidden mb-6 h-52 w-full border border-white/10 shadow-lg">
                         <img src="interior_mastery_card.png" alt="Bespoke Interior Mastery" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"/>
-                        <div class="absolute top-4 left-4 w-10 h-10 rounded-xl bg-[#FFD700]/20 backdrop-blur-md border border-[#FFD700]/40 flex items-center justify-center text-[#FFD700]">
+                        <div class="absolute top-4 left-4 w-10 h-10 rounded-xl bg-[#00F2FE]/20 backdrop-blur-md border border-[#00F2FE]/40 flex items-center justify-center text-[#00F2FE]">
                             <span class="material-symbols-outlined text-2xl">chair</span>
                         </div>
                     </div>
-                    <h3 class="font-syne font-bold text-2xl text-white mb-3 group-hover:text-[#FFD700] transition-colors">Bespoke Interior Care</h3>
-                    <p class="text-[#94A3B8] text-sm leading-relaxed mb-6">Deep steam extraction, fine leather feeding, Alcantara revival, and antimicrobial interior protection.</p>
+                    <h3 class="font-syne font-bold text-2xl text-white mb-3 text-center group-hover:text-[#00F2FE] transition-colors">Bespoke Interior Care</h3>
+                    <p class="text-[#94A3B8] text-sm leading-relaxed mb-6 text-center">Deep steam extraction, fine leather feeding, Alcantara revival, and antimicrobial interior protection.</p>
                 </div>
-                <a href="services.html" class="inline-flex items-center gap-2 text-[#FFD700] font-outfit font-semibold hover:gap-4 transition-all">
+                <a href="services.html" class="inline-flex items-center justify-center gap-2 text-[#00F2FE] font-outfit font-semibold hover:gap-4 transition-all mx-auto">
                     <span>EXPLORE INTERIOR</span>
                     <span class="material-symbols-outlined text-sm">arrow_forward</span>
                 </a>
@@ -284,48 +284,118 @@
     <!-- Animated 7-Step Master Detail Process Timeline -->
     <section class="py-24 max-w-7xl mx-auto px-6 w-full">
         <div class="text-center mb-16" data-aos="fade-up">
-            <span class="badge-gold px-4 py-1.5 rounded-full text-xs">WORKMANSHIP STEPS</span>
+            <span class="badge-neon px-4 py-1.5 rounded-full text-xs">WORKMANSHIP STEPS</span>
             <h2 class="font-syne font-extrabold text-3xl sm:text-5xl text-white mt-4">OUR 7-STEP MASTER PROCESS</h2>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            <div class="glass-card p-6 rounded-2xl" data-aos="fade-up" data-aos-delay="100">
-                <div class="font-syne font-extrabold text-3xl text-[#00F2FE] mb-2">01</div>
-                <h4 class="font-syne font-bold text-xl text-white mb-2">Decontamination Wash</h4>
-                <p class="text-xs text-[#94A3B8]">pH neutral snow foam wash removing grit, tar, and embedded brake dust particles.</p>
+            <!-- Step 1 -->
+            <div class="glass-card p-5 rounded-2xl flex flex-col justify-between items-center text-center group" data-aos="fade-up" data-aos-delay="100">
+                <div class="w-full">
+                    <div class="relative rounded-xl overflow-hidden mb-4 h-40 w-full border border-white/10 shadow-lg">
+                        <img src="step1_decon_wash.png" alt="Decontamination Wash" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"/>
+                        <div class="absolute top-3 left-3 bg-[#07090E]/80 backdrop-blur-md px-2.5 py-1 rounded-lg border border-[#00F2FE]/40 text-[10px] font-bold text-[#00F2FE]">
+                            STEP 01
+                        </div>
+                    </div>
+                    <h4 class="font-syne font-bold text-lg text-white mb-2 text-center group-hover:text-[#00F2FE] transition-colors">Decontamination Wash</h4>
+                    <p class="text-xs text-[#94A3B8] leading-relaxed text-center">pH neutral snow foam wash removing grit, tar, and embedded brake dust particles.</p>
+                </div>
             </div>
-            <div class="glass-card p-6 rounded-2xl" data-aos="fade-up" data-aos-delay="200">
-                <div class="font-syne font-extrabold text-3xl text-[#00F2FE] mb-2">02</div>
-                <h4 class="font-syne font-bold text-xl text-white mb-2">Clay Bar Cleansing</h4>
-                <p class="text-xs text-[#94A3B8]">Synthetic clay bar glides over paint leaving a silky-smooth surface prior to compounding.</p>
+
+            <!-- Step 2 -->
+            <div class="glass-card p-5 rounded-2xl flex flex-col justify-between items-center text-center group" data-aos="fade-up" data-aos-delay="200">
+                <div class="w-full">
+                    <div class="relative rounded-xl overflow-hidden mb-4 h-40 w-full border border-white/10 shadow-lg">
+                        <img src="step2_clay_bar.png" alt="Clay Bar Cleansing" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"/>
+                        <div class="absolute top-3 left-3 bg-[#07090E]/80 backdrop-blur-md px-2.5 py-1 rounded-lg border border-[#00F2FE]/40 text-[10px] font-bold text-[#00F2FE]">
+                            STEP 02
+                        </div>
+                    </div>
+                    <h4 class="font-syne font-bold text-lg text-white mb-2 text-center group-hover:text-[#00F2FE] transition-colors">Clay Bar Cleansing</h4>
+                    <p class="text-xs text-[#94A3B8] leading-relaxed text-center">Synthetic clay bar glides over paint leaving a silky-smooth surface prior to compounding.</p>
+                </div>
             </div>
-            <div class="glass-card p-6 rounded-2xl" data-aos="fade-up" data-aos-delay="300">
-                <div class="font-syne font-extrabold text-3xl text-[#00F2FE] mb-2">03</div>
-                <h4 class="font-syne font-bold text-xl text-white mb-2">Light Inspection</h4>
-                <p class="text-xs text-[#94A3B8]">5000K daylight LED inspection array reveals hidden swirls, holograms, and scratches.</p>
+
+            <!-- Step 3 -->
+            <div class="glass-card p-5 rounded-2xl flex flex-col justify-between items-center text-center group" data-aos="fade-up" data-aos-delay="300">
+                <div class="w-full">
+                    <div class="relative rounded-xl overflow-hidden mb-4 h-40 w-full border border-white/10 shadow-lg">
+                        <img src="step3_light_inspection.png" alt="Light Inspection" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"/>
+                        <div class="absolute top-3 left-3 bg-[#07090E]/80 backdrop-blur-md px-2.5 py-1 rounded-lg border border-[#00F2FE]/40 text-[10px] font-bold text-[#00F2FE]">
+                            STEP 03
+                        </div>
+                    </div>
+                    <h4 class="font-syne font-bold text-lg text-white mb-2 text-center group-hover:text-[#00F2FE] transition-colors">Light Inspection</h4>
+                    <p class="text-xs text-[#94A3B8] leading-relaxed text-center">5000K daylight LED inspection array reveals hidden swirls, holograms, and scratches.</p>
+                </div>
             </div>
-            <div class="glass-card p-6 rounded-2xl" data-aos="fade-up" data-aos-delay="400">
-                <div class="font-syne font-extrabold text-3xl text-[#00F2FE] mb-2">04</div>
-                <h4 class="font-syne font-bold text-xl text-white mb-2">Paint Correction</h4>
-                <p class="text-xs text-[#94A3B8]">Multi-stage precision polishing restoring maximum depth and mirror reflection.</p>
+
+            <!-- Step 4 -->
+            <div class="glass-card p-5 rounded-2xl flex flex-col justify-between items-center text-center group" data-aos="fade-up" data-aos-delay="400">
+                <div class="w-full">
+                    <div class="relative rounded-xl overflow-hidden mb-4 h-40 w-full border border-white/10 shadow-lg">
+                        <img src="step4_paint_correction.png" alt="Paint Correction" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"/>
+                        <div class="absolute top-3 left-3 bg-[#07090E]/80 backdrop-blur-md px-2.5 py-1 rounded-lg border border-[#00F2FE]/40 text-[10px] font-bold text-[#00F2FE]">
+                            STEP 04
+                        </div>
+                    </div>
+                    <h4 class="font-syne font-bold text-lg text-white mb-2 text-center group-hover:text-[#00F2FE] transition-colors">Paint Correction</h4>
+                    <p class="text-xs text-[#94A3B8] leading-relaxed text-center">Multi-stage precision polishing restoring maximum depth and mirror reflection.</p>
+                </div>
             </div>
-            <div class="glass-card p-6 rounded-2xl" data-aos="fade-up" data-aos-delay="500">
-                <div class="font-syne font-extrabold text-3xl text-[#FFD700] mb-2">05</div>
-                <h4 class="font-syne font-bold text-xl text-white mb-2">Ceramic Coating</h4>
-                <p class="text-xs text-[#94A3B8]">9H Silica (SiO2) nanocoating cross-links with clear coat forming permanent shield.</p>
+
+            <!-- Step 5 -->
+            <div class="glass-card p-5 rounded-2xl flex flex-col justify-between items-center text-center group" data-aos="fade-up" data-aos-delay="500">
+                <div class="w-full">
+                    <div class="relative rounded-xl overflow-hidden mb-4 h-40 w-full border border-white/10 shadow-lg">
+                        <img src="step5_ceramic_coating.png" alt="Ceramic Coating" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"/>
+                        <div class="absolute top-3 left-3 bg-[#07090E]/80 backdrop-blur-md px-2.5 py-1 rounded-lg border border-[#00F2FE]/40 text-[10px] font-bold text-[#00F2FE]">
+                            STEP 05
+                        </div>
+                    </div>
+                    <h4 class="font-syne font-bold text-lg text-white mb-2 text-center group-hover:text-[#00F2FE] transition-colors">Ceramic Coating</h4>
+                    <p class="text-xs text-[#94A3B8] leading-relaxed text-center">9H Silica (SiO2) nanocoating cross-links with clear coat forming permanent shield.</p>
+                </div>
             </div>
-            <div class="glass-card p-6 rounded-2xl" data-aos="fade-up" data-aos-delay="600">
-                <div class="font-syne font-extrabold text-3xl text-[#FFD700] mb-2">06</div>
-                <h4 class="font-syne font-bold text-xl text-white mb-2">Infrared Curing</h4>
-                <p class="text-xs text-[#94A3B8]">Shortwave IR lamps bake the coating to accelerate full molecular hardening.</p>
+
+            <!-- Step 6 -->
+            <div class="glass-card p-5 rounded-2xl flex flex-col justify-between items-center text-center group" data-aos="fade-up" data-aos-delay="600">
+                <div class="w-full">
+                    <div class="relative rounded-xl overflow-hidden mb-4 h-40 w-full border border-white/10 shadow-lg">
+                        <img src="step6_infrared_curing.png" alt="Infrared Curing" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"/>
+                        <div class="absolute top-3 left-3 bg-[#07090E]/80 backdrop-blur-md px-2.5 py-1 rounded-lg border border-[#00F2FE]/40 text-[10px] font-bold text-[#00F2FE]">
+                            STEP 06
+                        </div>
+                    </div>
+                    <h4 class="font-syne font-bold text-lg text-white mb-2 text-center group-hover:text-[#00F2FE] transition-colors">Infrared Curing</h4>
+                    <p class="text-xs text-[#94A3B8] leading-relaxed text-center">Shortwave IR lamps bake the coating to accelerate full molecular hardening.</p>
+                </div>
             </div>
-            <div class="glass-card p-6 rounded-2xl" data-aos="fade-up" data-aos-delay="700">
-                <div class="font-syne font-extrabold text-3xl text-[#FFD700] mb-2">07</div>
-                <h4 class="font-syne font-bold text-xl text-white mb-2">Final QC Sign-off</h4>
-                <p class="text-xs text-[#94A3B8]">Master technician 50-point audit before vehicle handoff with warranty certificate.</p>
+
+            <!-- Step 7 -->
+            <div class="glass-card p-5 rounded-2xl flex flex-col justify-between items-center text-center group" data-aos="fade-up" data-aos-delay="700">
+                <div class="w-full">
+                    <div class="relative rounded-xl overflow-hidden mb-4 h-40 w-full border border-white/10 shadow-lg">
+                        <img src="step7_qc_signoff.png" alt="Final QC Sign-off" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"/>
+                        <div class="absolute top-3 left-3 bg-[#07090E]/80 backdrop-blur-md px-2.5 py-1 rounded-lg border border-[#00F2FE]/40 text-[10px] font-bold text-[#00F2FE]">
+                            STEP 07
+                        </div>
+                    </div>
+                    <h4 class="font-syne font-bold text-lg text-white mb-2 text-center group-hover:text-[#00F2FE] transition-colors">Final QC Sign-off</h4>
+                    <p class="text-xs text-[#94A3B8] leading-relaxed text-center">Master technician 50-point audit before vehicle handoff with warranty certificate.</p>
+                </div>
             </div>
-            <div class="glass-card p-6 rounded-2xl border-[#FFD700] flex items-center justify-center text-center" data-aos="fade-up" data-aos-delay="800">
-                <a href="appointment.html" class="font-syne font-bold text-[#FFD700] hover:underline">RESERVE A BAY NOW &rarr;</a>
+
+            <!-- Action Card -->
+            <div class="glass-card p-6 rounded-2xl border-[#00F2FE] glow-box-cyan flex flex-col items-center justify-center text-center group min-h-[260px]" data-aos="fade-up" data-aos-delay="800">
+                <div class="w-12 h-12 rounded-2xl bg-[#00F2FE]/20 border border-[#00F2FE]/50 text-[#00F2FE] flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                    <span class="material-symbols-outlined text-2xl">auto_awesome</span>
+                </div>
+                <h4 class="font-syne font-bold text-xl text-white mb-3 text-center">READY FOR PERFECTION?</h4>
+                <a href="appointment.html" class="btn-shimmer bg-gradient-to-r from-[#00F2FE] to-[#4FACFE] text-[#07090E] font-outfit font-bold text-xs px-5 py-2.5 rounded-xl shadow-lg hover:shadow-[0_0_20px_rgba(0,242,254,0.5)] transition-all">
+                    RESERVE A BAY NOW &rarr;
+                </a>
             </div>
         </div>
     </section>
@@ -334,49 +404,49 @@
     <section class="py-24 bg-[#0A0E17] border-t border-white/10">
         <div class="max-w-7xl mx-auto px-6">
             <div class="text-center mb-16" data-aos="fade-up">
-                <span class="badge-gold px-4 py-1.5 rounded-full text-xs">CLIENT REVIEWS</span>
+                <span class="badge-neon px-4 py-1.5 rounded-full text-xs">CLIENT REVIEWS</span>
                 <h2 class="font-syne font-extrabold text-3xl sm:text-5xl text-white mt-4">TRUSTED BY COLLECTORS</h2>
             </div>
 
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
-                <div class="glass-card rounded-2xl p-8 flex flex-col justify-between h-full" data-aos="fade-up" data-aos-delay="100">
-                    <div>
-                        <div class="flex items-center gap-1 text-[#FFD700] mb-4">
+                <div class="glass-card rounded-2xl p-8 flex flex-col justify-between h-full text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex flex-col items-center">
+                        <div class="flex items-center justify-center gap-1 text-[#00F2FE] mb-4">
                             <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
                             <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
                             <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
                             <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
                             <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
                         </div>
-                        <p class="text-base sm:text-lg text-[#F0F4F8] italic mb-6 leading-relaxed">
+                        <p class="text-base sm:text-lg text-[#F0F4F8] italic mb-6 leading-relaxed text-center">
                             "Shine treated my Porsche GT3 RS like a work of art. The paint correction took away every single swirl mark and the ceramic coating gloss is breathtaking."
                         </p>
                     </div>
-                    <div class="flex items-center gap-4 mt-auto pt-4 border-t border-white/10">
-                        <img src="michael_avatar.png" alt="Michael T." class="w-12 h-12 sm:w-14 sm:h-14 rounded-full object-cover border-2 border-[#FFD700] shadow-[0_0_15px_rgba(255,215,0,0.4)]"/>
-                        <div>
+                    <div class="flex flex-col items-center justify-center text-center gap-3 mt-auto pt-4 border-t border-white/10 w-full">
+                        <img src="michael_avatar.png" alt="Michael T." class="w-12 h-12 sm:w-14 sm:h-14 rounded-full object-cover border-2 border-[#00F2FE] shadow-[0_0_15px_rgba(0,242,254,0.4)]"/>
+                        <div class="text-center">
                             <div class="font-syne font-bold text-white text-base sm:text-lg">Michael T.</div>
                             <div class="text-xs text-[#94A3B8]">Porsche GT3 RS Owner • Beverly Hills</div>
                         </div>
                     </div>
                 </div>
 
-                <div class="glass-card rounded-2xl p-8 flex flex-col justify-between h-full" data-aos="fade-up" data-aos-delay="200">
-                    <div>
-                        <div class="flex items-center gap-1 text-[#FFD700] mb-4">
+                <div class="glass-card rounded-2xl p-8 flex flex-col justify-between h-full text-center" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex flex-col items-center">
+                        <div class="flex items-center justify-center gap-1 text-[#00F2FE] mb-4">
                             <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
                             <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
                             <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
                             <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
                             <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
                         </div>
-                        <p class="text-base sm:text-lg text-[#F0F4F8] italic mb-6 leading-relaxed">
+                        <p class="text-base sm:text-lg text-[#F0F4F8] italic mb-6 leading-relaxed text-center">
                             "The level of cleanliness and technical knowledge here is insane. Water literally glides off my McLaren now like magic. Worth every dollar."
                         </p>
                     </div>
-                    <div class="flex items-center gap-4 mt-auto pt-4 border-t border-white/10">
-                        <img src="sarah_avatar.png" alt="Sarah J." class="w-12 h-12 sm:w-14 sm:h-14 rounded-full object-cover border-2 border-[#FFD700] shadow-[0_0_15px_rgba(255,215,0,0.4)]"/>
-                        <div>
+                    <div class="flex flex-col items-center justify-center text-center gap-3 mt-auto pt-4 border-t border-white/10 w-full">
+                        <img src="sarah_avatar.png" alt="Sarah J." class="w-12 h-12 sm:w-14 sm:h-14 rounded-full object-cover border-2 border-[#00F2FE] shadow-[0_0_15px_rgba(0,242,254,0.4)]"/>
+                        <div class="text-center">
                             <div class="font-syne font-bold text-white text-base sm:text-lg">Sarah J.</div>
                             <div class="text-xs text-[#94A3B8]">McLaren 720S Owner • Malibu</div>
                         </div>
@@ -386,33 +456,54 @@
         </div>
     </section>
 
+    <!-- Footer Banner Callout -->
+    <section class="py-20 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <div class="glass-card rounded-3xl p-10 md:p-16 text-center border-[#00F2FE]/30 glow-box-cyan">
+                <h2 class="font-syne font-extrabold text-3xl md:text-5xl text-white mb-4">RESERVE YOUR STUDIO BAY TODAY</h2>
+                <p class="text-[#94A3B8] max-w-xl mx-auto text-lg mb-8">Schedule your detailing session with our master technicians.</p>
+                <a href="appointment.html" class="btn-shimmer inline-flex bg-gradient-to-r from-[#00F2FE] to-[#4FACFE] text-[#07090E] font-outfit font-bold text-base px-8 py-4 rounded-xl shadow-[0_0_35px_rgba(0,242,254,0.5)]">
+                    BOOK YOUR APPOINTMENT NOW
+                </a>
+            </div>
+        </div>
+    </section>
+
     <!-- Global Footer -->
     <footer class="bg-[#04060A] border-t border-white/10 pt-16 pb-12 font-outfit text-sm text-[#94A3B8]">
         <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
             <div>
-                <div class="font-syne font-extrabold text-2xl text-white mb-4">SHINE</div>
+                <a href="index.html" class="flex items-center gap-3 mb-4 group cursor-pointer inline-flex">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-[#00F2FE] to-[#4FACFE] flex items-center justify-center shadow-[0_0_20px_rgba(0,242,254,0.4)] group-hover:scale-110 transition-transform shrink-0">
+                        <span class="material-symbols-outlined text-[#07090E] font-bold text-2xl">auto_awesome</span>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-syne font-extrabold text-2xl tracking-tight text-white group-hover:text-[#00F2FE] transition-colors">SHINE</span>
+                        <span class="font-outfit text-[9px] tracking-[0.2em] text-[#00F2FE] uppercase font-semibold">ULTRA-LUXURY DETAILING</span>
+                    </div>
+                </a>
                 <p class="leading-relaxed mb-4">Elevating automotive perfection through meticulous detailing, advanced paint correction, and premium ceramic coatings.</p>
-                <div class="text-xs text-[#FFD700]">© 2026 Shine Detailing Studio. All rights reserved.</div>
+                <div class="text-xs text-[#00F2FE]">© 2026 Shine Detailing Studio. All rights reserved.</div>
             </div>
             <div>
                 <h4 class="font-syne font-bold text-white text-base mb-4">QUICK NAVIGATION</h4>
                 <ul class="space-y-2">
-                    <li><a href="index.html" class="hover:text-[#FFD700] transition-colors">Home</a></li>
-                    <li><a href="home2.html" class="hover:text-[#FFD700] transition-colors">Home 2</a></li>
-                    <li><a href="services.html" class="hover:text-[#FFD700] transition-colors">Services &amp; Pricing</a></li>
-                    <li><a href="gallery.html" class="hover:text-[#FFD700] transition-colors">Before &amp; After Gallery</a></li>
-                    <li><a href="blog.html" class="hover:text-[#FFD700] transition-colors">Detailing Journal</a></li>
-                    <li><a href="appointment.html" class="hover:text-[#FFD700] transition-colors">Booking Concierge</a></li>
-                    <li><a href="contact.html" class="hover:text-[#FFD700] transition-colors">Contact Studio</a></li>
+                    <li><a href="index.html" class="hover:text-[#00F2FE] transition-colors">Home</a></li>
+                    <li><a href="home2.html" class="hover:text-[#00F2FE] transition-colors">Home 2</a></li>
+                    <li><a href="services.html" class="hover:text-[#00F2FE] transition-colors">Services &amp; Pricing</a></li>
+                    <li><a href="gallery.html" class="hover:text-[#00F2FE] transition-colors">Before &amp; After Gallery</a></li>
+                    <li><a href="blog.html" class="hover:text-[#00F2FE] transition-colors">Detailing Journal</a></li>
+                    <li><a href="appointment.html" class="hover:text-[#00F2FE] transition-colors">Booking Concierge</a></li>
+                    <li><a href="contact.html" class="hover:text-[#00F2FE] transition-colors">Contact Studio</a></li>
                 </ul>
             </div>
             <div>
                 <h4 class="font-syne font-bold text-white text-base mb-4">STUDIO SERVICES</h4>
                 <ul class="space-y-2">
-                    <li><a href="services.html" class="hover:text-[#FFD700] transition-colors">Paint Correction</a></li>
-                    <li><a href="services.html" class="hover:text-[#FFD700] transition-colors">9H Ceramic Shield</a></li>
-                    <li><a href="services.html" class="hover:text-[#FFD700] transition-colors">Interior Restoration</a></li>
-                    <li><a href="services.html" class="hover:text-[#FFD700] transition-colors">Engine Bay Detail</a></li>
+                    <li><a href="services.html" class="hover:text-[#00F2FE] transition-colors">Paint Correction</a></li>
+                    <li><a href="services.html" class="hover:text-[#00F2FE] transition-colors">9H Ceramic Shield</a></li>
+                    <li><a href="services.html" class="hover:text-[#00F2FE] transition-colors">Interior Restoration</a></li>
+                    <li><a href="services.html" class="hover:text-[#00F2FE] transition-colors">Engine Bay Detail</a></li>
                 </ul>
             </div>
             <div>
@@ -453,7 +544,7 @@
                     n = n * 0.5 + 0.5;
                     
                     vec3 col1 = vec3(0.04, 0.05, 0.08); 
-                    vec3 col2 = vec3(1.0, 0.84, 0.0);   // Gold accent
+                    vec3 col2 = vec3(0.0, 0.95, 0.99);  // Cyan glow
                     vec3 col3 = vec3(0.2, 0.1, 0.02); 
                     
                     vec3 col = mix(col1, col3, n);
@@ -526,22 +617,22 @@
 
         function setInspectionZone(zone) {
             document.querySelectorAll('.inspection-btn').forEach(btn => {
-                btn.classList.remove('border-[#FFD700]', 'bg-[#FFD700]/10');
+                btn.classList.remove('border-[#00F2FE]', 'bg-[#00F2FE]/10');
             });
-            document.getElementById(`btn-${zone}`).classList.add('border-[#FFD700]', 'bg-[#FFD700]/10');
+            document.getElementById(`btn-${zone}`).classList.add('border-[#00F2FE]', 'bg-[#00F2FE]/10');
 
             const data = zoneData[zone];
             document.getElementById('zone-display').innerHTML = `
-                <span class="badge-gold px-3 py-1 rounded-md text-xs font-bold">INSPECTION PROTOCOL</span>
+                <span class="badge-neon px-3 py-1 rounded-md text-xs font-bold">INSPECTION PROTOCOL</span>
                 <h3 class="font-syne font-bold text-3xl text-white mt-3 mb-4">${data.title}</h3>
                 <p class="text-[#94A3B8] leading-relaxed mb-6">${data.desc}</p>
                 <div class="grid grid-cols-2 gap-4 border-t border-white/10 pt-6 text-sm">
                     <div>
-                        <span class="text-[#FFD700] font-bold block">TOOLING &amp; COMPOUND:</span>
+                        <span class="text-[#00F2FE] font-bold block">TOOLING &amp; COMPOUND:</span>
                         <span class="text-white">${data.tool}</span>
                     </div>
                     <div>
-                        <span class="text-[#FFD700] font-bold block">QUALITY CHECKPOINT:</span>
+                        <span class="text-[#00F2FE] font-bold block">QUALITY CHECKPOINT:</span>
                         <span class="text-white">${data.check}</span>
                     </div>
                 </div>
@@ -589,5 +680,26 @@
 
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>AOS.init({ duration: 800, once: true });</script>
+    <!-- Floating Scroll To Top Button -->
+    <button id="scrollTopBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="fixed bottom-6 right-6 z-50 w-12 h-12 rounded-2xl bg-[#07090E]/80 backdrop-blur-md border border-[#00F2FE]/40 text-[#00F2FE] flex items-center justify-center hover:bg-[#00F2FE] hover:text-[#07090E] transition-all duration-300 shadow-[0_0_20px_rgba(0,242,254,0.3)] opacity-0 pointer-events-none translate-y-4" title="Scroll to Top" aria-label="Scroll to Top">
+        <span class="material-symbols-outlined text-2xl font-bold">arrow_upward</span>
+    </button>
+
+    <script>
+        (function() {
+            const scrollTopBtn = document.getElementById('scrollTopBtn');
+            if (scrollTopBtn) {
+                window.addEventListener('scroll', () => {
+                    if (window.scrollY > 300) {
+                        scrollTopBtn.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-4');
+                        scrollTopBtn.classList.add('opacity-100', 'pointer-events-auto', 'translate-y-0');
+                    } else {
+                        scrollTopBtn.classList.remove('opacity-100', 'pointer-events-auto', 'translate-y-0');
+                        scrollTopBtn.classList.add('opacity-0', 'pointer-events-none', 'translate-y-4');
+                    }
+                });
+            }
+        })();
+    </script>
 </body>
 </html>
