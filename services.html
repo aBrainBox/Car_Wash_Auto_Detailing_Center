@@ -32,14 +32,17 @@
 
     <!-- Navigation Bar -->
     <nav class="glass-nav fixed top-0 w-full z-50 transition-all duration-300">
-        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-            <a href="index.html" class="flex items-center gap-3 group cursor-pointer">
-                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-[#00F2FE] to-[#4FACFE] flex items-center justify-center shadow-[0_0_20px_rgba(0,242,254,0.5)] group-hover:scale-110 transition-transform">
-                    <span class="material-symbols-outlined text-[#07090E] font-bold text-2xl">auto_awesome</span>
+        <div class="max-w-7xl mx-auto px-6 py-2 flex justify-between items-center">
+            <a href="index.html" class="brand-logo-container group">
+                <div class="brand-logo-icon">
+                    <svg class="w-6 h-6 text-[#07090E] fill-current" viewBox="0 0 24 24">
+                        <path d="M12 2L14.2 9.8L22 12L14.2 14.2L12 22L9.8 14.2L2 12L9.8 9.8L12 2Z"/>
+                        <path d="M19 2L20.1 5.9L24 7L20.1 8.1L19 12L17.9 8.1L14 7L17.9 5.9L19 2Z"/>
+                    </svg>
                 </div>
-                <div class="flex flex-col">
-                    <span class="font-syne font-extrabold text-2xl tracking-tight text-white group-hover:text-[#00F2FE] transition-colors">SHINE</span>
-                    <span class="font-outfit text-[10px] tracking-[0.2em] text-[#00F2FE] uppercase font-semibold">STUDIO SERVICES</span>
+                <div class="brand-logo-text-wrap">
+                    <span class="brand-logo-title">SHINE</span>
+                    <span class="brand-logo-subtitle">STUDIO SERVICES</span>
                 </div>
             </a>
 
@@ -81,7 +84,15 @@
     <div id="mobileNav" class="xl:hidden fixed right-0 top-0 h-full w-72 z-[60] glass-card border-l border-white/10 p-6 flex flex-col justify-between transition-transform duration-300 translate-x-full">
         <div>
             <div class="flex justify-between items-center mb-8">
-                <span class="font-syne font-bold text-xl text-white">SHINE</span>
+                <a href="index.html" class="brand-logo-container group">
+                    <div class="brand-logo-icon w-8 h-8 rounded-lg">
+                        <svg class="w-4 h-4 text-[#07090E] fill-current" viewBox="0 0 24 24">
+                            <path d="M12 2L14.2 9.8L22 12L14.2 14.2L12 22L9.8 14.2L2 12L9.8 9.8L12 2Z"/>
+                            <path d="M19 2L20.1 5.9L24 7L20.1 8.1L19 12L17.9 8.1L14 7L17.9 5.9L19 2Z"/>
+                        </svg>
+                    </div>
+                    <span class="brand-logo-title text-xl">SHINE</span>
+                </a>
                 <button onclick="closeMobileMenu()" class="text-white p-2 rounded-lg hover:bg-white/10 transition-colors cursor-pointer" aria-label="Close Menu">
                     <span class="material-symbols-outlined text-2xl block">close</span>
                 </button>
@@ -100,11 +111,11 @@
         <!-- Mobile Drawer Controls & Actions -->
         <div class="pt-6 border-t border-white/10 flex flex-col gap-4">
             <div class="flex items-center justify-between gap-3">
-                <button data-icon="light_mode" class="flex-1 glass-input py-2.5 px-3 rounded-xl flex items-center justify-center gap-2 text-xs font-bold hover:border-[#00F2FE] transition-all">
+                <button data-icon="light_mode" class="flex-1 glass-input py-2.5 px-3 rounded-xl flex items-center justify-center gap-2 text-xs font-bold hover:border-[#00F2FE] transition-all whitespace-nowrap">
                     <span class="material-symbols-outlined text-base">light_mode</span>
                     <span>Theme</span>
                 </button>
-                <button data-action="toggle_rtl" class="flex-1 glass-input py-2.5 px-3 rounded-xl flex items-center justify-center gap-2 text-xs font-bold hover:border-[#00F2FE] transition-all">
+                <button data-action="toggle_rtl" class="flex-1 glass-input py-2.5 px-3 rounded-xl flex items-center justify-center gap-2 text-xs font-bold hover:border-[#00F2FE] transition-all whitespace-nowrap">
                     <span class="material-symbols-outlined text-base">swap_horiz</span>
                     <span>RTL / LTR</span>
                 </button>
@@ -116,7 +127,7 @@
     </div>
 
     <!-- Hero Header -->
-    <section class="pt-36 pb-16 max-w-7xl mx-auto px-6 text-center">
+    <section class="pt-28 pb-16 max-w-7xl mx-auto px-6 text-center">
         <div data-aos="fade-up">
             <span class="badge-neon px-4 py-1.5 rounded-full text-xs">CUSTOM DETAILING SOLUTIONS</span>
             <h1 class="font-syne font-extrabold text-4xl sm:text-6xl text-white mt-4 mb-4">
@@ -264,38 +275,46 @@
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
             <div class="glass-card rounded-2xl p-8 flex gap-6" data-aos="fade-up" data-aos-delay="100">
-                <img src="precision_polishing.png" alt="Paint Correction" class="w-32 h-32 rounded-xl object-cover hidden sm:block"/>
-                <div>
-                    <h3 class="font-syne font-bold text-2xl text-white mb-2">Paint Correction &amp; Swirl Removal</h3>
-                    <p class="text-sm text-[#94A3B8] mb-4">Eliminates spiderweb swirls, buffer holograms, and oxidation using multi-stage dual action polishing.</p>
-                    <div class="text-[#00F2FE] font-syne font-bold">Starting at $299</div>
+                <img src="precision_polishing.png" alt="Paint Correction" class="w-32 h-32 rounded-xl object-cover hidden sm:block shrink-0"/>
+                <div class="flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-syne font-bold text-2xl text-white mb-2">Paint Correction &amp; Swirl Removal</h3>
+                        <p class="text-sm text-[#94A3B8] mb-4">Eliminates spiderweb swirls, buffer holograms, and oxidation using multi-stage dual action polishing.</p>
+                    </div>
+                    <div class="text-[#00F2FE] font-syne font-bold mt-auto pt-2">Starting at $299</div>
                 </div>
             </div>
 
             <div class="glass-card rounded-2xl p-8 flex gap-6" data-aos="fade-up" data-aos-delay="200">
-                <img src="ceramic_shield.png" alt="Ceramic Shield" class="w-32 h-32 rounded-xl object-cover hidden sm:block"/>
-                <div>
-                    <h3 class="font-syne font-bold text-2xl text-white mb-2">9H Nanoceramic Paint Shield</h3>
-                    <p class="text-sm text-[#94A3B8] mb-4">Forms semi-permanent molecular glass shield preventing bird lime etching and chemical damage.</p>
-                    <div class="text-[#00F2FE] font-syne font-bold">Starting at $499</div>
+                <img src="ceramic_shield.png" alt="Ceramic Shield" class="w-32 h-32 rounded-xl object-cover hidden sm:block shrink-0"/>
+                <div class="flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-syne font-bold text-2xl text-white mb-2">9H Nanoceramic Paint Shield</h3>
+                        <p class="text-sm text-[#94A3B8] mb-4">Forms semi-permanent molecular glass shield preventing bird lime etching and chemical damage.</p>
+                    </div>
+                    <div class="text-[#00F2FE] font-syne font-bold mt-auto pt-2">Starting at $499</div>
                 </div>
             </div>
 
             <div class="glass-card rounded-2xl p-8 flex gap-6" data-aos="fade-up" data-aos-delay="300">
-                <img src="interior_mastery.png" alt="Interior Detailing" class="w-32 h-32 rounded-xl object-cover hidden sm:block"/>
-                <div>
-                    <h3 class="font-syne font-bold text-2xl text-white mb-2">Executive Interior Restoration</h3>
-                    <p class="text-sm text-[#94A3B8] mb-4">Hot water carpet extraction, steam sanitization, fine leather conditioning &amp; Alcantara cleaning.</p>
-                    <div class="text-[#00F2FE] font-syne font-bold">Starting at $199</div>
+                <img src="interior_mastery.png" alt="Interior Detailing" class="w-32 h-32 rounded-xl object-cover hidden sm:block shrink-0"/>
+                <div class="flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-syne font-bold text-2xl text-white mb-2">Executive Interior Restoration</h3>
+                        <p class="text-sm text-[#94A3B8] mb-4">Hot water carpet extraction, steam sanitization, fine leather conditioning &amp; Alcantara cleaning.</p>
+                    </div>
+                    <div class="text-[#00F2FE] font-syne font-bold mt-auto pt-2">Starting at $199</div>
                 </div>
             </div>
 
             <div class="glass-card rounded-2xl p-8 flex gap-6" data-aos="fade-up" data-aos-delay="400">
-                <img src="hero_bg.png" alt="Commercial Fleet" class="w-32 h-32 rounded-xl object-cover hidden sm:block"/>
-                <div>
-                    <h3 class="font-syne font-bold text-2xl text-white mb-2">Corporate Fleet Solutions</h3>
-                    <p class="text-sm text-[#94A3B8] mb-4">Scalable recurring maintenance programs for corporate fleets and luxury dealership inventory.</p>
-                    <div class="text-[#FFD700] font-syne font-bold">Custom Quote</div>
+                <img src="hero_bg.png" alt="Commercial Fleet" class="w-32 h-32 rounded-xl object-cover hidden sm:block shrink-0"/>
+                <div class="flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-syne font-bold text-2xl text-white mb-2">Corporate Fleet Solutions</h3>
+                        <p class="text-sm text-[#94A3B8] mb-4">Scalable recurring maintenance programs for corporate fleets and luxury dealership inventory.</p>
+                    </div>
+                    <div class="text-[#FFD700] font-syne font-bold mt-auto pt-2">Custom Quote</div>
                 </div>
             </div>
         </div>
@@ -309,52 +328,56 @@
             <p class="text-[#94A3B8] max-w-xl mx-auto mt-3">Compare surface protection longevity, hydrophobicity, and scratch resistance.</p>
         </div>
 
-        <div class="glass-card rounded-3xl p-6 sm:p-8 overflow-x-auto border-[#00F2FE]/30 glow-box-cyan" data-aos="zoom-in">
-            <table class="w-full text-left font-outfit text-sm">
+        <div class="glass-card rounded-3xl p-4 sm:p-8 overflow-x-auto border-[#00F2FE]/30 glow-box-cyan" data-aos="zoom-in">
+            <div class="text-xs text-[#00F2FE] mb-3 flex items-center gap-1.5 sm:hidden font-bold">
+                <span class="material-symbols-outlined text-base">swipe</span>
+                <span>Scroll sideways to compare full specs</span>
+            </div>
+            <table class="w-full min-w-[720px] text-left font-outfit text-sm">
                 <thead>
                     <tr class="border-b border-white/10 text-xs font-bold text-[#00F2FE] uppercase tracking-wider">
-                        <th class="py-4 px-4">PERFORMANCE METRIC</th>
-                        <th class="py-4 px-4 text-[#94A3B8]">HAND WAX</th>
-                        <th class="py-4 px-4 text-[#94A3B8]">SPRAY SEALANT</th>
-                        <th class="py-4 px-4 text-[#00F2FE]">9H NANOCERAMIC</th>
-                        <th class="py-4 px-4 text-[#FFD700]">SELF-HEALING PPF</th>
+                        <th class="py-4 px-4 whitespace-nowrap">PERFORMANCE METRIC</th>
+                        <th class="py-4 px-4 text-[#94A3B8] whitespace-nowrap">HAND WAX</th>
+                        <th class="py-4 px-4 text-[#94A3B8] whitespace-nowrap">SPRAY SEALANT</th>
+                        <th class="py-4 px-4 text-[#00F2FE] whitespace-nowrap">9H NANOCERAMIC</th>
+                        <th class="py-4 px-4 text-[#FFD700] whitespace-nowrap">SELF-HEALING PPF</th>
                     </tr>
                 </thead>
                 <tbody class="divide-y divide-white/10 text-[#94A3B8]">
                     <tr class="hover:bg-white/5 transition-colors">
-                        <td class="py-4 px-4 font-bold text-white">Durability Guarantee</td>
-                        <td class="py-4 px-4">30 Days</td>
-                        <td class="py-4 px-4">3 Months</td>
-                        <td class="py-4 px-4 font-bold text-[#00F2FE]">5 to 7 Years</td>
-                        <td class="py-4 px-4 font-bold text-[#FFD700]">10-Year Warranty</td>
+                        <td class="py-4 px-4 font-bold text-white whitespace-nowrap">Durability Guarantee</td>
+                        <td class="py-4 px-4 whitespace-nowrap">30 Days</td>
+                        <td class="py-4 px-4 whitespace-nowrap">3 Months</td>
+                        <td class="py-4 px-4 font-bold text-[#00F2FE] whitespace-nowrap">5 to 7 Years</td>
+                        <td class="py-4 px-4 font-bold text-[#FFD700] whitespace-nowrap">10-Year Warranty</td>
                     </tr>
                     <tr class="hover:bg-white/5 transition-colors">
-                        <td class="py-4 px-4 font-bold text-white">Hydrophobic Bead Angle</td>
-                        <td class="py-4 px-4">80° (Low)</td>
-                        <td class="py-4 px-4">95° (Moderate)</td>
-                        <td class="py-4 px-4 font-bold text-[#00F2FE]">118° (Extreme)</td>
-                        <td class="py-4 px-4 font-bold text-[#FFD700]">125° (Super)</td>
+                        <td class="py-4 px-4 font-bold text-white whitespace-nowrap">Hydrophobic Bead Angle</td>
+                        <td class="py-4 px-4 whitespace-nowrap">80° (Low)</td>
+                        <td class="py-4 px-4 whitespace-nowrap">95° (Moderate)</td>
+                        <td class="py-4 px-4 font-bold text-[#00F2FE] whitespace-nowrap">118° (Extreme)</td>
+                        <td class="py-4 px-4 font-bold text-[#FFD700] whitespace-nowrap">125° (Super)</td>
                     </tr>
                     <tr class="hover:bg-white/5 transition-colors">
-                        <td class="py-4 px-4 font-bold text-white">Swirl &amp; Scratch Defense</td>
-                        <td class="py-4 px-4">None</td>
-                        <td class="py-4 px-4">Minor Filling</td>
-                        <td class="py-4 px-4 font-bold text-[#00F2FE]">9H Hardness Shield</td>
-                        <td class="py-4 px-4 font-bold text-[#FFD700]">Self-Healing Heat Membrane</td>
+                        <td class="py-4 px-4 font-bold text-white whitespace-nowrap">Swirl &amp; Scratch Defense</td>
+                        <td class="py-4 px-4 whitespace-nowrap">None</td>
+                        <td class="py-4 px-4 whitespace-nowrap">Minor Filling</td>
+                        <td class="py-4 px-4 font-bold text-[#00F2FE] whitespace-nowrap">9H Hardness Shield</td>
+                        <td class="py-4 px-4 font-bold text-[#FFD700] whitespace-nowrap">Self-Healing Heat Membrane</td>
                     </tr>
                     <tr class="hover:bg-white/5 transition-colors">
-                        <td class="py-4 px-4 font-bold text-white">Acid Rain &amp; Chemical Resistance</td>
-                        <td class="py-4 px-4">Poor</td>
-                        <td class="py-4 px-4">Fair</td>
-                        <td class="py-4 px-4 font-bold text-[#00F2FE]">High Chemical Immunity</td>
-                        <td class="py-4 px-4 font-bold text-[#FFD700]">Maximum Impact Barrier</td>
+                        <td class="py-4 px-4 font-bold text-white whitespace-nowrap">Acid Rain &amp; Chemical Resistance</td>
+                        <td class="py-4 px-4 whitespace-nowrap">Poor</td>
+                        <td class="py-4 px-4 whitespace-nowrap">Fair</td>
+                        <td class="py-4 px-4 font-bold text-[#00F2FE] whitespace-nowrap">High Chemical Immunity</td>
+                        <td class="py-4 px-4 font-bold text-[#FFD700] whitespace-nowrap">Maximum Impact Barrier</td>
                     </tr>
                     <tr class="hover:bg-white/5 transition-colors">
-                        <td class="py-4 px-4 font-bold text-white">Gloss &amp; Reflection Depth</td>
-                        <td class="py-4 px-4">Warm Wax Luster</td>
-                        <td class="py-4 px-4">Clean Shine</td>
-                        <td class="py-4 px-4 font-bold text-[#00F2FE]">Mirror Glass Reflection</td>
-                        <td class="py-4 px-4 font-bold text-[#FFD700]">High-Clear Optical Film</td>
+                        <td class="py-4 px-4 font-bold text-white whitespace-nowrap">Gloss &amp; Reflection Depth</td>
+                        <td class="py-4 px-4 whitespace-nowrap">Warm Wax Luster</td>
+                        <td class="py-4 px-4 whitespace-nowrap">Clean Shine</td>
+                        <td class="py-4 px-4 font-bold text-[#00F2FE] whitespace-nowrap">Mirror Glass Reflection</td>
+                        <td class="py-4 px-4 font-bold text-[#FFD700] whitespace-nowrap">High-Clear Optical Film</td>
                     </tr>
                 </tbody>
             </table>
@@ -444,13 +467,16 @@
     <footer class="bg-[#04060A] border-t border-white/10 pt-16 pb-12 font-outfit text-sm text-[#94A3B8]">
         <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
             <div>
-                <a href="index.html" class="flex items-center gap-3 mb-4 group cursor-pointer inline-flex">
-                    <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-[#00F2FE] to-[#4FACFE] flex items-center justify-center shadow-[0_0_20px_rgba(0,242,254,0.4)] group-hover:scale-110 transition-transform shrink-0">
-                        <span class="material-symbols-outlined text-[#07090E] font-bold text-2xl">auto_awesome</span>
+                <a href="index.html" class="brand-logo-container mb-4 group inline-flex">
+                    <div class="brand-logo-icon">
+                        <svg class="w-6 h-6 text-[#07090E] fill-current" viewBox="0 0 24 24">
+                            <path d="M12 2L14.2 9.8L22 12L14.2 14.2L12 22L9.8 14.2L2 12L9.8 9.8L12 2Z"/>
+                            <path d="M19 2L20.1 5.9L24 7L20.1 8.1L19 12L17.9 8.1L14 7L17.9 5.9L19 2Z"/>
+                        </svg>
                     </div>
-                    <div class="flex flex-col">
-                        <span class="font-syne font-extrabold text-2xl tracking-tight text-white group-hover:text-[#00F2FE] transition-colors">SHINE</span>
-                        <span class="font-outfit text-[9px] tracking-[0.2em] text-[#00F2FE] uppercase font-semibold">ULTRA-LUXURY DETAILING</span>
+                    <div class="brand-logo-text-wrap">
+                        <span class="brand-logo-title">SHINE</span>
+                        <span class="brand-logo-subtitle">STUDIO SERVICES</span>
                     </div>
                 </a>
                 <p class="leading-relaxed mb-4">Elevating automotive perfection through meticulous detailing, advanced paint correction, and premium ceramic coatings.</p>
@@ -554,7 +580,7 @@
     <script>
         (function() {
             function updateThemeIcons(theme) {
-                const icons = document.querySelectorAll('[data-icon="light_mode"] span');
+                const icons = document.querySelectorAll('[data-icon="light_mode"] .material-symbols-outlined');
                 icons.forEach(icon => {
                     icon.textContent = theme === 'light' ? 'dark_mode' : 'light_mode';
                 });

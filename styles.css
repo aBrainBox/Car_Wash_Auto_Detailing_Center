@@ -1,5 +1,5 @@
 /* SparkShine Ultra-Luxury Studio - Custom Design System & Theme Engine */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@600;700;800;900&family=Outfit:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap');
 
 /* ==========================================================================
    THEME VARIABLES (DARK MODE DEFAULT & LIGHT MODE OVERRIDES)
@@ -142,13 +142,24 @@ h1, h2, h3, h4, h5, h6, p, span, a, button, input, div, label {
 
 /* Custom Typography Classes */
 .font-syne {
-  font-family: 'Syne', sans-serif;
+  font-family: 'Syne', 'Orbitron', sans-serif;
+  letter-spacing: 0.02em;
+  line-height: 1.35;
+  overflow: visible;
+}
+.font-orbitron {
+  font-family: 'Orbitron', 'Syne', sans-serif;
+  letter-spacing: 0.02em;
+  line-height: 1.35;
+  overflow: visible;
 }
 .font-outfit {
   font-family: 'Outfit', sans-serif;
+  line-height: 1.5;
 }
 .font-inter {
   font-family: 'Inter', sans-serif;
+  line-height: 1.5;
 }
 
 /* Text Gradients */
@@ -158,8 +169,11 @@ h1, h2, h3, h4, h5, h6, p, span, a, button, input, div, label {
   -webkit-text-fill-color: transparent;
   background-clip: text;
   display: inline-block;
-  padding-right: 0.15em;
+  padding-right: 0.25em;
+  padding-bottom: 0.15em;
   padding-left: 0.02em;
+  line-height: 1.35 !important;
+  overflow: visible !important;
 }
 
 .text-gradient-gold {
@@ -168,8 +182,11 @@ h1, h2, h3, h4, h5, h6, p, span, a, button, input, div, label {
   -webkit-text-fill-color: transparent;
   background-clip: text;
   display: inline-block;
-  padding-right: 0.15em;
+  padding-right: 0.25em;
+  padding-bottom: 0.15em;
   padding-left: 0.02em;
+  line-height: 1.35 !important;
+  overflow: visible !important;
 }
 
 .text-gradient-chrome {
@@ -178,8 +195,11 @@ h1, h2, h3, h4, h5, h6, p, span, a, button, input, div, label {
   -webkit-text-fill-color: transparent;
   background-clip: text;
   display: inline-block;
-  padding-right: 0.15em;
+  padding-right: 0.25em;
+  padding-bottom: 0.15em;
   padding-left: 0.02em;
+  line-height: 1.35 !important;
+  overflow: visible !important;
 }
 
 /* Glassmorphism System */
@@ -205,6 +225,41 @@ h1, h2, h3, h4, h5, h6, p, span, a, button, input, div, label {
   -webkit-backdrop-filter: blur(24px);
   border-bottom: 1px solid var(--border-subtle);
   transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.glass-nav > div {
+  padding-top: 0.5rem !important;
+  padding-bottom: 0.5rem !important;
+}
+
+/* ==========================================================================
+   TYPOGRAPHY HIERARCHY & DESCENDER PROTECTION (HEADINGS WEIGHT <= 600)
+   ========================================================================== */
+h1, h2, h3, h4, h5, h6,
+.font-syne, .font-orbitron {
+  font-weight: 600 !important;
+  letter-spacing: 0.015em;
+  line-height: 1.35 !important;
+  overflow: visible !important;
+  padding-bottom: 0.05em;
+}
+
+h1.font-extrabold, h2.font-extrabold, h3.font-extrabold, h4.font-extrabold,
+h1.font-bold, h2.font-bold, h3.font-bold, h4.font-bold,
+.font-syne.font-extrabold, .font-syne.font-bold,
+.font-orbitron.font-extrabold, .font-orbitron.font-bold {
+  font-weight: 600 !important;
+}
+
+p, .subheading, .subtitle,
+.font-outfit, .font-inter,
+.text-[#94A3B8], .text-[#cbd5e1] {
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.badge-neon, .badge-gold {
+  font-weight: 550 !important;
 }
 
 .glass-input {
@@ -355,33 +410,132 @@ html.light .orb {
 
 /* Badge & Tag Styling */
 .badge-neon {
-  background: rgba(0, 242, 254, 0.12);
-  border: 1px solid rgba(0, 242, 254, 0.4);
+  background: rgba(7, 9, 14, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(0, 242, 254, 0.6);
   color: #00f2fe;
-  font-weight: 600;
-  letter-spacing: 0.05em;
+  font-weight: 700;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
+  box-shadow: 0 0 15px rgba(0, 242, 254, 0.3);
 }
 
 html.light .badge-neon {
-  background: rgba(2, 132, 199, 0.12);
-  border: 1px solid rgba(2, 132, 199, 0.4);
-  color: #0284c7;
+  background: #e0f2fe;
+  border: 1px solid #0284c7;
+  color: #0369a1;
+  box-shadow: 0 2px 10px rgba(2, 132, 199, 0.15);
 }
 
 .badge-gold {
-  background: rgba(255, 215, 0, 0.12);
-  border: 1px solid rgba(255, 215, 0, 0.4);
+  background: rgba(7, 9, 14, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 215, 0, 0.6);
   color: #ffd700;
-  font-weight: 600;
-  letter-spacing: 0.05em;
+  font-weight: 700;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.3);
 }
 
 html.light .badge-gold {
-  background: rgba(217, 119, 6, 0.12);
-  border: 1px solid rgba(217, 119, 6, 0.4);
-  color: #d97706;
+  background: #fef3c7;
+  border: 1px solid #d97706;
+  color: #b45309;
+  box-shadow: 0 2px 10px rgba(217, 119, 6, 0.15);
+}
+
+/* Image Container Overlay Badges (High Contrast in BOTH Light & Dark Themes) */
+.badge-overlay-cyan {
+  background: rgba(7, 9, 14, 0.9) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  border: 1px solid rgba(0, 242, 254, 0.7) !important;
+  color: #00f2fe !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.06em !important;
+  text-transform: uppercase !important;
+  box-shadow: 0 0 18px rgba(0, 242, 254, 0.4) !important;
+}
+
+.badge-overlay-gold {
+  background: rgba(7, 9, 14, 0.9) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  border: 1px solid rgba(255, 215, 0, 0.7) !important;
+  color: #ffd700 !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.06em !important;
+  text-transform: uppercase !important;
+  box-shadow: 0 0 18px rgba(255, 215, 0, 0.4) !important;
+}
+
+/* Custom Brand Logo Component */
+.brand-logo-container {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.85rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.brand-logo-icon {
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 0.85rem;
+  background: linear-gradient(135deg, #00f2fe 0%, #4facfe 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 25px rgba(0, 242, 254, 0.55);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  flex-shrink: 0;
+}
+
+.brand-logo-container:hover .brand-logo-icon {
+  transform: scale(1.06);
+  box-shadow: 0 0 35px rgba(0, 242, 254, 0.85);
+}
+
+.brand-logo-text-wrap {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.brand-logo-title {
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 900;
+  font-size: 1.45rem;
+  letter-spacing: 0.16em;
+  color: #ffffff;
+  line-height: 1;
+  transition: color 0.3s ease;
+}
+
+html.light .brand-logo-title {
+  color: #07090e !important;
+}
+
+.brand-logo-container:hover .brand-logo-title {
+  color: #00f2fe;
+}
+
+.brand-logo-subtitle {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  font-size: 0.625rem;
+  letter-spacing: 0.22em;
+  color: #00f2fe;
+  text-transform: uppercase;
+  margin-top: 0.25rem;
+  line-height: 1;
+}
+
+html.light .brand-logo-subtitle {
+  color: #0284c7 !important;
 }
 
 /* Keyframe Animations */
